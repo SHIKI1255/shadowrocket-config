@@ -5948,12 +5948,67 @@
     {
       "category": "china",
       "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,hzmetro.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,hzmetro.com.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,xmgdjt.com.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,xmgdjt.net.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,mtr.bj.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,mtrsz.com.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
       "rule": "DOMAIN-SUFFIX,bmac.com.cn,DIRECT"
     },
     {
       "category": "china",
       "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
       "rule": "DOMAIN-SUFFIX,cqtk.com.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,cyctapp.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,gzyctyxgs.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,yangct.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,dongguantong.com.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,shanghaipass.com.cn,DIRECT"
     },
     {
       "category": "china",
@@ -16495,12 +16550,67 @@
     {
       "category": "china",
       "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,hzmetro.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,hzmetro.com.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,xmgdjt.com.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,xmgdjt.net.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,mtr.bj.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,mtrsz.com.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
       "rule": "DOMAIN-SUFFIX,bmac.com.cn,DIRECT"
     },
     {
       "category": "china",
       "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
       "rule": "DOMAIN-SUFFIX,cqtk.com.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,cyctapp.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,gzyctyxgs.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,yangct.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,dongguantong.com.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,shanghaipass.com.cn,DIRECT"
     },
     {
       "category": "china",
@@ -27042,12 +27152,67 @@
     {
       "category": "china",
       "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,hzmetro.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,hzmetro.com.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,xmgdjt.com.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,xmgdjt.net.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,mtr.bj.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,mtrsz.com.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
       "rule": "DOMAIN-SUFFIX,bmac.com.cn,DIRECT"
     },
     {
       "category": "china",
       "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
       "rule": "DOMAIN-SUFFIX,cqtk.com.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,cyctapp.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,gzyctyxgs.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,yangct.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,dongguantong.com.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,shanghaipass.com.cn,DIRECT"
     },
     {
       "category": "china",

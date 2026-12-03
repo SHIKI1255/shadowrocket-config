@@ -1,8 +1,8 @@
 {
-  "bundle_sha256": "8f25a095c2317522a9ed8c302ae8b94fd663bce58837de8b77b391dd10855e3e",
-  "provenance_sha256": "78ceca3830be732ef65b851be745c22c27d7f2e2578382038ff040cb6e99255c",
+  "bundle_sha256": "9a92620aebcc23591fde1d1170b7c75b0e26227b04fd50a8ecc7bab71521bd4d",
+  "provenance_sha256": "d78e6e3d0526c12faa12b9981ed4ba75970b76ab7033c1bb3b3e7f6a6e861668",
   "schema_version": 1,
-  "shared_version": "58198d10bb972ea75d9f82fe8576ea030596b8fd500e9cf12f7bb8be4ddbbd15",
+  "shared_version": "c05eb087afa417133a65bc9963aa7edbfe86b679fa81ae0f45921b4e6ae3744d",
   "source_files_sha256": {
     "shared/README.md": "edc5514f674f933d1aca7046f29a2432b9a6f52c696d0f6195a61277aed7b77b",
     "shared/__init__.py": "72d5697377f9b7450ac2fea5bdcdb23d3e38afff30e14470b8c403ccf5496540",
@@ -18,7 +18,7 @@
   },
   "upstreams": {
     "metacubex": {
-      "commit": "d937cf3145c4e086d941df59fe718ae4b583e2a8",
+      "commit": "5cd0bff8713cd111d97cda586078da09d150924f",
       "license": "GPL-3.0",
       "license_commit": "4178770badecb1b349fbcd62c737e0d7a2079729",
       "license_ref": "master",
@@ -26,11 +26,11 @@
       "repo": "MetaCubeX/meta-rules-dat"
     },
     "v2fly": {
-      "commit": "f813b2be01ed574b8ab05a964f5fbb8ac6985a4b",
+      "commit": "ec32dd6051e204b1eee0727b0ddd5bb281f783df",
       "license": "MIT",
       "ref": "master",
       "repo": "v2fly/domain-list-community",
-      "tarball_sha256": "81f23b86c7f9671b0ccbe9edfe6a3658a94eac37d96b64cec37721312a3de560"
+      "tarball_sha256": "e10f744fe01271500d963d5bc74587797a43d223fb48794324bdc8c67f935c07"
     }
   }
 }
