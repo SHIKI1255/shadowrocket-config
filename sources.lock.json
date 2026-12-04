@@ -6,11 +6,11 @@
     },
     "licenses/v2fly.txt": {
       "sha256": "b9d84a22870d3f21c91a4c6e410c9cc51d00902f5233ad0c84011479244bf7d2",
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/ec32dd6051e204b1eee0727b0ddd5bb281f783df/LICENSE"
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/dbc72aba07463d0fa61f5767079969983d7cd80f/LICENSE"
     },
     "snapshots/sources/proxy.txt": {
       "sha256": "2928f5ba53130b9cc509e12354c6b8341a5c47edb72a60cf9b46cdcbff85b889",
-      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/5cd0bff8713cd111d97cda586078da09d150924f/geo/geosite/gfw.list"
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/153578760b18c9f01ad2e60ec98c59534c88c98e/geo/geosite/gfw.list"
     },
     "snapshots/sources/telegram_ip.txt": {
       "sha256": "3ecd072cedf72eceee6961b18a51e37f905d5ce4a656a5d24cf5fea63e6ec651",
@@ -22,12 +22,12 @@
     },
     "snapshots/v2fly/data.json": {
       "sha256": "8b9e87b9e294acd5f2f5684461fef68bdd3756a58a04f166c127e05c92f1379a",
-      "url": "https://codeload.github.com/v2fly/domain-list-community/tar.gz/ec32dd6051e204b1eee0727b0ddd5bb281f783df"
+      "url": "https://codeload.github.com/v2fly/domain-list-community/tar.gz/dbc72aba07463d0fa61f5767079969983d7cd80f"
     }
   },
   "repositories": {
     "metacubex": {
-      "commit": "5cd0bff8713cd111d97cda586078da09d150924f",
+      "commit": "153578760b18c9f01ad2e60ec98c59534c88c98e",
       "license": "GPL-3.0",
       "license_commit": "4178770badecb1b349fbcd62c737e0d7a2079729",
       "license_ref": "master",
@@ -35,11 +35,11 @@
       "repo": "MetaCubeX/meta-rules-dat"
     },
     "v2fly": {
-      "commit": "ec32dd6051e204b1eee0727b0ddd5bb281f783df",
+      "commit": "dbc72aba07463d0fa61f5767079969983d7cd80f",
       "license": "MIT",
       "ref": "master",
       "repo": "v2fly/domain-list-community",
-      "tarball_sha256": "e10f744fe01271500d963d5bc74587797a43d223fb48794324bdc8c67f935c07"
+      "tarball_sha256": "5261ffb39cad4873007c8b2c8432a177e1558b34df008c66456e8db605cb8e94"
     }
   },
   "schema_version": 3
