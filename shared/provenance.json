@@ -14087,24 +14087,9 @@
     {
       "category": "crypto",
       "origins": [
-        "crypto",
-        "proxy"
-      ],
-      "rule": "DOMAIN-SUFFIX,bybit.com,PROXY"
-    },
-    {
-      "category": "crypto",
-      "origins": [
         "crypto"
       ],
-      "rule": "DOMAIN-SUFFIX,bycsi.com,PROXY"
-    },
-    {
-      "category": "crypto",
-      "origins": [
-        "crypto"
-      ],
-      "rule": "DOMAIN-SUFFIX,bytick.com,PROXY"
+      "rule": "DOMAIN-SUFFIX,byabcde.com,PROXY"
     },
     {
       "category": "crypto",
@@ -14118,42 +14103,7 @@
       "origins": [
         "crypto"
       ],
-      "rule": "DOMAIN-SUFFIX,bycbe.com,PROXY"
-    },
-    {
-      "category": "crypto",
-      "origins": [
-        "crypto"
-      ],
-      "rule": "DOMAIN-SUFFIX,bymj.io,PROXY"
-    },
-    {
-      "category": "crypto",
-      "origins": [
-        "crypto"
-      ],
-      "rule": "DOMAIN-SUFFIX,byabcde.com,PROXY"
-    },
-    {
-      "category": "crypto",
-      "origins": [
-        "crypto"
-      ],
       "rule": "DOMAIN-SUFFIX,byapps.net,PROXY"
-    },
-    {
-      "category": "crypto",
-      "origins": [
-        "crypto"
-      ],
-      "rule": "DOMAIN-SUFFIX,byd3c3.com,PROXY"
-    },
-    {
-      "category": "crypto",
-      "origins": [
-        "crypto"
-      ],
-      "rule": "DOMAIN-SUFFIX,bybit.biz,PROXY"
     },
     {
       "category": "crypto",
@@ -14174,7 +14124,43 @@
       "origins": [
         "crypto"
       ],
+      "rule": "DOMAIN-SUFFIX,bybit.biz,PROXY"
+    },
+    {
+      "category": "crypto",
+      "origins": [
+        "crypto"
+      ],
       "rule": "DOMAIN-SUFFIX,bybit.cloud,PROXY"
+    },
+    {
+      "category": "crypto",
+      "origins": [
+        "crypto",
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,bybit.com,PROXY"
+    },
+    {
+      "category": "crypto",
+      "origins": [
+        "crypto"
+      ],
+      "rule": "DOMAIN-SUFFIX,bybit.eu,PROXY"
+    },
+    {
+      "category": "crypto",
+      "origins": [
+        "crypto"
+      ],
+      "rule": "DOMAIN-SUFFIX,bybit.kz,PROXY"
+    },
+    {
+      "category": "crypto",
+      "origins": [
+        "crypto"
+      ],
+      "rule": "DOMAIN-SUFFIX,bybit.org,PROXY"
     },
     {
       "category": "crypto",
@@ -14182,6 +14168,48 @@
         "crypto"
       ],
       "rule": "DOMAIN-SUFFIX,bybitglobal.com,PROXY"
+    },
+    {
+      "category": "crypto",
+      "origins": [
+        "crypto"
+      ],
+      "rule": "DOMAIN-SUFFIX,bycbe.com,PROXY"
+    },
+    {
+      "category": "crypto",
+      "origins": [
+        "crypto"
+      ],
+      "rule": "DOMAIN-SUFFIX,bycsi.com,PROXY"
+    },
+    {
+      "category": "crypto",
+      "origins": [
+        "crypto"
+      ],
+      "rule": "DOMAIN-SUFFIX,byd3c3.com,PROXY"
+    },
+    {
+      "category": "crypto",
+      "origins": [
+        "crypto"
+      ],
+      "rule": "DOMAIN-SUFFIX,bymj.io,PROXY"
+    },
+    {
+      "category": "crypto",
+      "origins": [
+        "crypto"
+      ],
+      "rule": "DOMAIN-SUFFIX,bytick.com,PROXY"
+    },
+    {
+      "category": "crypto",
+      "origins": [
+        "crypto"
+      ],
+      "rule": "DOMAIN-SUFFIX,wsot2022.com,PROXY"
     },
     {
       "category": "crypto",
@@ -143053,24 +143081,9 @@
     {
       "category": "crypto",
       "origins": [
-        "crypto",
-        "proxy"
-      ],
-      "rule": "DOMAIN-SUFFIX,bybit.com,PROXY"
-    },
-    {
-      "category": "crypto",
-      "origins": [
         "crypto"
       ],
-      "rule": "DOMAIN-SUFFIX,bycsi.com,PROXY"
-    },
-    {
-      "category": "crypto",
-      "origins": [
-        "crypto"
-      ],
-      "rule": "DOMAIN-SUFFIX,bytick.com,PROXY"
+      "rule": "DOMAIN-SUFFIX,byabcde.com,PROXY"
     },
     {
       "category": "crypto",
@@ -143084,42 +143097,7 @@
       "origins": [
         "crypto"
       ],
-      "rule": "DOMAIN-SUFFIX,bycbe.com,PROXY"
-    },
-    {
-      "category": "crypto",
-      "origins": [
-        "crypto"
-      ],
-      "rule": "DOMAIN-SUFFIX,bymj.io,PROXY"
-    },
-    {
-      "category": "crypto",
-      "origins": [
-        "crypto"
-      ],
-      "rule": "DOMAIN-SUFFIX,byabcde.com,PROXY"
-    },
-    {
-      "category": "crypto",
-      "origins": [
-        "crypto"
-      ],
       "rule": "DOMAIN-SUFFIX,byapps.net,PROXY"
-    },
-    {
-      "category": "crypto",
-      "origins": [
-        "crypto"
-      ],
-      "rule": "DOMAIN-SUFFIX,byd3c3.com,PROXY"
-    },
-    {
-      "category": "crypto",
-      "origins": [
-        "crypto"
-      ],
-      "rule": "DOMAIN-SUFFIX,bybit.biz,PROXY"
     },
     {
       "category": "crypto",
@@ -143140,7 +143118,43 @@
       "origins": [
         "crypto"
       ],
+      "rule": "DOMAIN-SUFFIX,bybit.biz,PROXY"
+    },
+    {
+      "category": "crypto",
+      "origins": [
+        "crypto"
+      ],
       "rule": "DOMAIN-SUFFIX,bybit.cloud,PROXY"
+    },
+    {
+      "category": "crypto",
+      "origins": [
+        "crypto",
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,bybit.com,PROXY"
+    },
+    {
+      "category": "crypto",
+      "origins": [
+        "crypto"
+      ],
+      "rule": "DOMAIN-SUFFIX,bybit.eu,PROXY"
+    },
+    {
+      "category": "crypto",
+      "origins": [
+        "crypto"
+      ],
+      "rule": "DOMAIN-SUFFIX,bybit.kz,PROXY"
+    },
+    {
+      "category": "crypto",
+      "origins": [
+        "crypto"
+      ],
+      "rule": "DOMAIN-SUFFIX,bybit.org,PROXY"
     },
     {
       "category": "crypto",
@@ -143148,6 +143162,48 @@
         "crypto"
       ],
       "rule": "DOMAIN-SUFFIX,bybitglobal.com,PROXY"
+    },
+    {
+      "category": "crypto",
+      "origins": [
+        "crypto"
+      ],
+      "rule": "DOMAIN-SUFFIX,bycbe.com,PROXY"
+    },
+    {
+      "category": "crypto",
+      "origins": [
+        "crypto"
+      ],
+      "rule": "DOMAIN-SUFFIX,bycsi.com,PROXY"
+    },
+    {
+      "category": "crypto",
+      "origins": [
+        "crypto"
+      ],
+      "rule": "DOMAIN-SUFFIX,byd3c3.com,PROXY"
+    },
+    {
+      "category": "crypto",
+      "origins": [
+        "crypto"
+      ],
+      "rule": "DOMAIN-SUFFIX,bymj.io,PROXY"
+    },
+    {
+      "category": "crypto",
+      "origins": [
+        "crypto"
+      ],
+      "rule": "DOMAIN-SUFFIX,bytick.com,PROXY"
+    },
+    {
+      "category": "crypto",
+      "origins": [
+        "crypto"
+      ],
+      "rule": "DOMAIN-SUFFIX,wsot2022.com,PROXY"
     },
     {
       "category": "crypto",
@@ -272033,24 +272089,9 @@
     {
       "category": "crypto",
       "origins": [
-        "crypto",
-        "proxy"
-      ],
-      "rule": "DOMAIN-SUFFIX,bybit.com,PROXY"
-    },
-    {
-      "category": "crypto",
-      "origins": [
         "crypto"
       ],
-      "rule": "DOMAIN-SUFFIX,bycsi.com,PROXY"
-    },
-    {
-      "category": "crypto",
-      "origins": [
-        "crypto"
-      ],
-      "rule": "DOMAIN-SUFFIX,bytick.com,PROXY"
+      "rule": "DOMAIN-SUFFIX,byabcde.com,PROXY"
     },
     {
       "category": "crypto",
@@ -272064,42 +272105,7 @@
       "origins": [
         "crypto"
       ],
-      "rule": "DOMAIN-SUFFIX,bycbe.com,PROXY"
-    },
-    {
-      "category": "crypto",
-      "origins": [
-        "crypto"
-      ],
-      "rule": "DOMAIN-SUFFIX,bymj.io,PROXY"
-    },
-    {
-      "category": "crypto",
-      "origins": [
-        "crypto"
-      ],
-      "rule": "DOMAIN-SUFFIX,byabcde.com,PROXY"
-    },
-    {
-      "category": "crypto",
-      "origins": [
-        "crypto"
-      ],
       "rule": "DOMAIN-SUFFIX,byapps.net,PROXY"
-    },
-    {
-      "category": "crypto",
-      "origins": [
-        "crypto"
-      ],
-      "rule": "DOMAIN-SUFFIX,byd3c3.com,PROXY"
-    },
-    {
-      "category": "crypto",
-      "origins": [
-        "crypto"
-      ],
-      "rule": "DOMAIN-SUFFIX,bybit.biz,PROXY"
     },
     {
       "category": "crypto",
@@ -272120,7 +272126,43 @@
       "origins": [
         "crypto"
       ],
+      "rule": "DOMAIN-SUFFIX,bybit.biz,PROXY"
+    },
+    {
+      "category": "crypto",
+      "origins": [
+        "crypto"
+      ],
       "rule": "DOMAIN-SUFFIX,bybit.cloud,PROXY"
+    },
+    {
+      "category": "crypto",
+      "origins": [
+        "crypto",
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,bybit.com,PROXY"
+    },
+    {
+      "category": "crypto",
+      "origins": [
+        "crypto"
+      ],
+      "rule": "DOMAIN-SUFFIX,bybit.eu,PROXY"
+    },
+    {
+      "category": "crypto",
+      "origins": [
+        "crypto"
+      ],
+      "rule": "DOMAIN-SUFFIX,bybit.kz,PROXY"
+    },
+    {
+      "category": "crypto",
+      "origins": [
+        "crypto"
+      ],
+      "rule": "DOMAIN-SUFFIX,bybit.org,PROXY"
     },
     {
       "category": "crypto",
@@ -272128,6 +272170,48 @@
         "crypto"
       ],
       "rule": "DOMAIN-SUFFIX,bybitglobal.com,PROXY"
+    },
+    {
+      "category": "crypto",
+      "origins": [
+        "crypto"
+      ],
+      "rule": "DOMAIN-SUFFIX,bycbe.com,PROXY"
+    },
+    {
+      "category": "crypto",
+      "origins": [
+        "crypto"
+      ],
+      "rule": "DOMAIN-SUFFIX,bycsi.com,PROXY"
+    },
+    {
+      "category": "crypto",
+      "origins": [
+        "crypto"
+      ],
+      "rule": "DOMAIN-SUFFIX,byd3c3.com,PROXY"
+    },
+    {
+      "category": "crypto",
+      "origins": [
+        "crypto"
+      ],
+      "rule": "DOMAIN-SUFFIX,bymj.io,PROXY"
+    },
+    {
+      "category": "crypto",
+      "origins": [
+        "crypto"
+      ],
+      "rule": "DOMAIN-SUFFIX,bytick.com,PROXY"
+    },
+    {
+      "category": "crypto",
+      "origins": [
+        "crypto"
+      ],
+      "rule": "DOMAIN-SUFFIX,wsot2022.com,PROXY"
     },
     {
       "category": "crypto",

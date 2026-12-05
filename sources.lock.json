@@ -6,11 +6,11 @@
     },
     "licenses/v2fly.txt": {
       "sha256": "b9d84a22870d3f21c91a4c6e410c9cc51d00902f5233ad0c84011479244bf7d2",
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/e96d9407f8fab68950769407ffcc0b0aa44cc2d2/LICENSE"
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3b638b55da25c985a89e9e00fe124030dea87eab/LICENSE"
     },
     "snapshots/sources/proxy.txt": {
       "sha256": "ffe9b89a343330d1fc1814a2c4fc34e83eb1a5bb012304c0726fdff1494e64ff",
-      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/54d457cd387fbc64e10b66266406389a669c8156/geo/geosite/gfw.list"
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/1f909239a05c9c90b69ec153dfdd20477b9aba44/geo/geosite/gfw.list"
     },
     "snapshots/sources/telegram_ip.txt": {
       "sha256": "3ecd072cedf72eceee6961b18a51e37f905d5ce4a656a5d24cf5fea63e6ec651",
@@ -21,13 +21,13 @@
       "url": "https://openai.com/chatgpt-voice.json"
     },
     "snapshots/v2fly/data.json": {
-      "sha256": "c6a81e163979115daee94f6b7acda629cb421e0be9d3e8c193a049b1ccf8aefe",
-      "url": "https://codeload.github.com/v2fly/domain-list-community/tar.gz/e96d9407f8fab68950769407ffcc0b0aa44cc2d2"
+      "sha256": "91c8d0caaba1f9166c82f30da53b7625330edeef9c101a02a4ccb33a2b53b7a5",
+      "url": "https://codeload.github.com/v2fly/domain-list-community/tar.gz/3b638b55da25c985a89e9e00fe124030dea87eab"
     }
   },
   "repositories": {
     "metacubex": {
-      "commit": "54d457cd387fbc64e10b66266406389a669c8156",
+      "commit": "1f909239a05c9c90b69ec153dfdd20477b9aba44",
       "license": "GPL-3.0",
       "license_commit": "4178770badecb1b349fbcd62c737e0d7a2079729",
       "license_ref": "master",
@@ -35,11 +35,11 @@
       "repo": "MetaCubeX/meta-rules-dat"
     },
     "v2fly": {
-      "commit": "e96d9407f8fab68950769407ffcc0b0aa44cc2d2",
+      "commit": "3b638b55da25c985a89e9e00fe124030dea87eab",
       "license": "MIT",
       "ref": "master",
       "repo": "v2fly/domain-list-community",
-      "tarball_sha256": "e3dc022099a4320b278208a2bab74ee98cec4887e9fbf5d2a240a66c6d902710"
+      "tarball_sha256": "80d4c275e3cd94d33492e117113ce1d1d17b1adb801e7b6b40ed867e7f8d7b4c"
     }
   },
   "schema_version": 3

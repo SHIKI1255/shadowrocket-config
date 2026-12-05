@@ -13232,8 +13232,8 @@
       ]
     },
     "crypto": {
-      "raw_count": 241,
-      "retained_count": 241,
+      "raw_count": 247,
+      "retained_count": 245,
       "rules": [
         "DOMAIN-SUFFIX,asproex.com,PROXY",
         "DOMAIN-SUFFIX,asproexapi.com,PROXY",
@@ -13290,20 +13290,24 @@
         "DOMAIN-SUFFIX,bisq.io,PROXY",
         "DOMAIN-SUFFIX,bisq.network,PROXY",
         "DOMAIN-SUFFIX,bitsquare.io,PROXY",
-        "DOMAIN-SUFFIX,bybit.com,PROXY",
-        "DOMAIN-SUFFIX,bycsi.com,PROXY",
-        "DOMAIN-SUFFIX,bytick.com,PROXY",
-        "DOMAIN-SUFFIX,byapis.com,PROXY",
-        "DOMAIN-SUFFIX,bycbe.com,PROXY",
-        "DOMAIN-SUFFIX,bymj.io,PROXY",
         "DOMAIN-SUFFIX,byabcde.com,PROXY",
+        "DOMAIN-SUFFIX,byapis.com,PROXY",
         "DOMAIN-SUFFIX,byapps.net,PROXY",
-        "DOMAIN-SUFFIX,byd3c3.com,PROXY",
-        "DOMAIN-SUFFIX,bybit.biz,PROXY",
         "DOMAIN-SUFFIX,bybdc6.com,PROXY",
         "DOMAIN-SUFFIX,bybit-global.com,PROXY",
+        "DOMAIN-SUFFIX,bybit.biz,PROXY",
         "DOMAIN-SUFFIX,bybit.cloud,PROXY",
+        "DOMAIN-SUFFIX,bybit.com,PROXY",
+        "DOMAIN-SUFFIX,bybit.eu,PROXY",
+        "DOMAIN-SUFFIX,bybit.kz,PROXY",
+        "DOMAIN-SUFFIX,bybit.org,PROXY",
         "DOMAIN-SUFFIX,bybitglobal.com,PROXY",
+        "DOMAIN-SUFFIX,bycbe.com,PROXY",
+        "DOMAIN-SUFFIX,bycsi.com,PROXY",
+        "DOMAIN-SUFFIX,byd3c3.com,PROXY",
+        "DOMAIN-SUFFIX,bymj.io,PROXY",
+        "DOMAIN-SUFFIX,bytick.com,PROXY",
+        "DOMAIN-SUFFIX,wsot2022.com,PROXY",
         "DOMAIN,bybit-exchange.github.io,PROXY",
         "DOMAIN,bybit.ada.support,PROXY",
         "DOMAIN-SUFFIX,coinone.co.kr,PROXY",
@@ -13477,7 +13481,20 @@
         "DOMAIN-SUFFIX,wintermute.com,PROXY",
         "DOMAIN-SUFFIX,zapper.fi,PROXY"
       ],
-      "skipped": []
+      "skipped": [
+        {
+          "file": "bybit",
+          "line": 21,
+          "reason": "telemetry attribute",
+          "rule": "DOMAIN-SUFFIX,ffbbbdc6d3c353211fe2ba39c9f744cd.com,PROXY"
+        },
+        {
+          "file": "bybit",
+          "line": 22,
+          "reason": "telemetry attribute",
+          "rule": "DOMAIN-SUFFIX,ffe390afd658c19dcbf707e0597b846d.de,PROXY"
+        }
+      ]
     },
     "gemini": {
       "raw_count": 50,
@@ -38274,8 +38291,8 @@
       ]
     },
     "crypto": {
-      "raw_count": 241,
-      "retained_count": 241,
+      "raw_count": 247,
+      "retained_count": 245,
       "rules": [
         "DOMAIN-SUFFIX,asproex.com,PROXY",
         "DOMAIN-SUFFIX,asproexapi.com,PROXY",
@@ -38332,20 +38349,24 @@
         "DOMAIN-SUFFIX,bisq.io,PROXY",
         "DOMAIN-SUFFIX,bisq.network,PROXY",
         "DOMAIN-SUFFIX,bitsquare.io,PROXY",
-        "DOMAIN-SUFFIX,bybit.com,PROXY",
-        "DOMAIN-SUFFIX,bycsi.com,PROXY",
-        "DOMAIN-SUFFIX,bytick.com,PROXY",
-        "DOMAIN-SUFFIX,byapis.com,PROXY",
-        "DOMAIN-SUFFIX,bycbe.com,PROXY",
-        "DOMAIN-SUFFIX,bymj.io,PROXY",
         "DOMAIN-SUFFIX,byabcde.com,PROXY",
+        "DOMAIN-SUFFIX,byapis.com,PROXY",
         "DOMAIN-SUFFIX,byapps.net,PROXY",
-        "DOMAIN-SUFFIX,byd3c3.com,PROXY",
-        "DOMAIN-SUFFIX,bybit.biz,PROXY",
         "DOMAIN-SUFFIX,bybdc6.com,PROXY",
         "DOMAIN-SUFFIX,bybit-global.com,PROXY",
+        "DOMAIN-SUFFIX,bybit.biz,PROXY",
         "DOMAIN-SUFFIX,bybit.cloud,PROXY",
+        "DOMAIN-SUFFIX,bybit.com,PROXY",
+        "DOMAIN-SUFFIX,bybit.eu,PROXY",
+        "DOMAIN-SUFFIX,bybit.kz,PROXY",
+        "DOMAIN-SUFFIX,bybit.org,PROXY",
         "DOMAIN-SUFFIX,bybitglobal.com,PROXY",
+        "DOMAIN-SUFFIX,bycbe.com,PROXY",
+        "DOMAIN-SUFFIX,bycsi.com,PROXY",
+        "DOMAIN-SUFFIX,byd3c3.com,PROXY",
+        "DOMAIN-SUFFIX,bymj.io,PROXY",
+        "DOMAIN-SUFFIX,bytick.com,PROXY",
+        "DOMAIN-SUFFIX,wsot2022.com,PROXY",
         "DOMAIN,bybit-exchange.github.io,PROXY",
         "DOMAIN,bybit.ada.support,PROXY",
         "DOMAIN-SUFFIX,coinone.co.kr,PROXY",
@@ -38519,7 +38540,20 @@
         "DOMAIN-SUFFIX,wintermute.com,PROXY",
         "DOMAIN-SUFFIX,zapper.fi,PROXY"
       ],
-      "skipped": []
+      "skipped": [
+        {
+          "file": "bybit",
+          "line": 21,
+          "reason": "telemetry attribute",
+          "rule": "DOMAIN-SUFFIX,ffbbbdc6d3c353211fe2ba39c9f744cd.com,PROXY"
+        },
+        {
+          "file": "bybit",
+          "line": 22,
+          "reason": "telemetry attribute",
+          "rule": "DOMAIN-SUFFIX,ffe390afd658c19dcbf707e0597b846d.de,PROXY"
+        }
+      ]
     },
     "gemini": {
       "raw_count": 50,
