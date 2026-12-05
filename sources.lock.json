@@ -6,28 +6,28 @@
     },
     "licenses/v2fly.txt": {
       "sha256": "b9d84a22870d3f21c91a4c6e410c9cc51d00902f5233ad0c84011479244bf7d2",
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/dbc72aba07463d0fa61f5767079969983d7cd80f/LICENSE"
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/e96d9407f8fab68950769407ffcc0b0aa44cc2d2/LICENSE"
     },
     "snapshots/sources/proxy.txt": {
-      "sha256": "2928f5ba53130b9cc509e12354c6b8341a5c47edb72a60cf9b46cdcbff85b889",
-      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/153578760b18c9f01ad2e60ec98c59534c88c98e/geo/geosite/gfw.list"
+      "sha256": "ffe9b89a343330d1fc1814a2c4fc34e83eb1a5bb012304c0726fdff1494e64ff",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/54d457cd387fbc64e10b66266406389a669c8156/geo/geosite/gfw.list"
     },
     "snapshots/sources/telegram_ip.txt": {
       "sha256": "3ecd072cedf72eceee6961b18a51e37f905d5ce4a656a5d24cf5fea63e6ec651",
       "url": "https://core.telegram.org/resources/cidr.txt"
     },
     "snapshots/sources/voice.txt": {
-      "sha256": "c2499bc1a900335ded87a383ac06f8ade993e1bc7aae4d7c749b75bfde37e460",
+      "sha256": "b378eb590bb36d8ffa2dbdf057e8d6f803cb5e51abcbb19df026ab3deafe6f66",
       "url": "https://openai.com/chatgpt-voice.json"
     },
     "snapshots/v2fly/data.json": {
-      "sha256": "8b9e87b9e294acd5f2f5684461fef68bdd3756a58a04f166c127e05c92f1379a",
-      "url": "https://codeload.github.com/v2fly/domain-list-community/tar.gz/dbc72aba07463d0fa61f5767079969983d7cd80f"
+      "sha256": "c6a81e163979115daee94f6b7acda629cb421e0be9d3e8c193a049b1ccf8aefe",
+      "url": "https://codeload.github.com/v2fly/domain-list-community/tar.gz/e96d9407f8fab68950769407ffcc0b0aa44cc2d2"
     }
   },
   "repositories": {
     "metacubex": {
-      "commit": "153578760b18c9f01ad2e60ec98c59534c88c98e",
+      "commit": "54d457cd387fbc64e10b66266406389a669c8156",
       "license": "GPL-3.0",
       "license_commit": "4178770badecb1b349fbcd62c737e0d7a2079729",
       "license_ref": "master",
@@ -35,11 +35,11 @@
       "repo": "MetaCubeX/meta-rules-dat"
     },
     "v2fly": {
-      "commit": "dbc72aba07463d0fa61f5767079969983d7cd80f",
+      "commit": "e96d9407f8fab68950769407ffcc0b0aa44cc2d2",
       "license": "MIT",
       "ref": "master",
       "repo": "v2fly/domain-list-community",
-      "tarball_sha256": "5261ffb39cad4873007c8b2c8432a177e1558b34df008c66456e8db605cb8e94"
+      "tarball_sha256": "e3dc022099a4320b278208a2bab74ee98cec4887e9fbf5d2a240a66c6d902710"
     }
   },
   "schema_version": 3
