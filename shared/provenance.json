@@ -1507,6 +1507,27 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,104.42.155.43/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,104.42.63.110/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,104.43.215.119/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,128.203.193.150/32,PROXY,no-resolve"
     },
     {
@@ -1522,6 +1543,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,128.24.89.254/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,13.68.255.10/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -1556,6 +1584,27 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,13.78.136.172/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,13.78.146.221/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,13.78.149.2/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,13.78.198.12/32,PROXY,no-resolve"
     },
     {
@@ -1570,6 +1619,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,13.78.40.185/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,13.87.67.156/32,PROXY,no-resolve"
     },
     {
@@ -1578,6 +1634,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,130.131.193.230/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,130.131.206.175/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -1626,6 +1689,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,132.196.9.237/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,134.138.40.29/32,PROXY,no-resolve"
     },
     {
@@ -1633,7 +1703,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,134.138.48.129/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,134.138.48.132/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,134.138.48.143/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -1654,7 +1738,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,134.138.48.172/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,134.138.48.201/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,134.138.48.219/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -1752,6 +1850,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,134.138.52.182/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,134.138.52.187/32,PROXY,no-resolve"
     },
     {
@@ -1760,6 +1865,41 @@
         "voice"
       ],
       "rule": "IP-CIDR,134.138.52.195/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,134.138.52.196/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,134.138.52.34/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,134.138.52.39/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,134.138.53.169/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,134.138.54.162/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -1801,7 +1941,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,135.225.30.117/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,135.234.25.52/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,135.234.31.158/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -1822,6 +1976,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,138.91.12.232/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,138.91.23.93/32,PROXY,no-resolve"
     },
     {
@@ -1829,7 +1990,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,138.91.5.158/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,157.55.172.231/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,158.158.101.136/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -1941,6 +2116,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,158.158.97.224/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,158.158.98.53/32,PROXY,no-resolve"
     },
     {
@@ -2018,7 +2200,28 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,172.173.107.158/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,172.173.112.116/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,172.173.91.17/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,172.174.28.169/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -2039,6 +2242,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,172.182.194.192/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,172.182.200.81/32,PROXY,no-resolve"
     },
     {
@@ -2053,7 +2263,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,172.182.218.177/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,172.182.234.92/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,172.182.242.191/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -2102,7 +2326,35 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,172.184.99.56/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,172.185.40.54/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,172.196.32.32/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,172.196.33.118/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,172.196.33.128/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -2124,6 +2376,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,172.196.41.217/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,172.196.43.214/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -2158,6 +2417,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,172.196.51.41/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,172.197.201.61/32,PROXY,no-resolve"
     },
     {
@@ -2173,6 +2439,20 @@
         "voice"
       ],
       "rule": "IP-CIDR,172.198.138.218/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,172.198.140.198/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,172.198.141.82/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -2270,7 +2550,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,172.202.74.240/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,172.203.39.49/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,172.204.17.222/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -2299,6 +2593,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,172.204.26.194/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,172.204.27.21/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -2389,6 +2690,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,191.232.196.154/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,191.232.198.181/32,PROXY,no-resolve"
     },
     {
@@ -2424,6 +2732,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,191.235.98.189/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,191.237.250.152/32,PROXY,no-resolve"
     },
     {
@@ -2432,6 +2747,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,191.239.243.128/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,191.239.244.121/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -2459,6 +2781,34 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.105.251.137/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.106.100.130/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.106.124.171/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.106.18.184/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.106.75.64/32,PROXY,no-resolve"
     },
     {
@@ -2466,7 +2816,35 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.106.91.70/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.106.95.162/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.107.200.148/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.11.154.42/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.11.208.248/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -2481,6 +2859,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.110.74.146/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.113.192.132/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -2508,6 +2893,20 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.113.199.85/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.113.202.54/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.113.204.227/32,PROXY,no-resolve"
     },
     {
@@ -2516,6 +2915,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.113.205.18/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.113.206.86/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -2543,6 +2949,20 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.113.211.82/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.113.212.218/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.114.238.60/32,PROXY,no-resolve"
     },
     {
@@ -2564,6 +2984,20 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.118.175.104/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.118.213.80/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.118.36.228/32,PROXY,no-resolve"
     },
     {
@@ -2578,7 +3012,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.12.189.90/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.12.192.217/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.12.207.71/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -2600,6 +3048,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.120.83.0/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.121.2.57/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -2641,6 +3096,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.125.126.67/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.125.138.65/32,PROXY,no-resolve"
     },
     {
@@ -2656,6 +3118,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.127.120.244/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.150.138.21/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -2697,6 +3166,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.165.168.31/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.165.191.7/32,PROXY,no-resolve"
     },
     {
@@ -2711,7 +3187,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.165.42.5/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.165.49.209/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.168.155.177/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -2740,6 +3230,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.168.48.117/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.168.50.80/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -2782,6 +3279,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.169.33.200/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.169.43.124/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -2865,6 +3369,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.194.222.101/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.194.51.26/32,PROXY,no-resolve"
     },
     {
@@ -2873,6 +3384,20 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.195.180.205/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.195.182.161/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.195.182.251/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -2900,7 +3425,28 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.196.192.29/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.196.195.248/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.196.210.182/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.197.176.39/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -2942,6 +3488,20 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.197.236.1/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.197.236.148/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.197.26.229/32,PROXY,no-resolve"
     },
     {
@@ -2950,6 +3510,20 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.197.27.170/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.197.31.14/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.198.64.173/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -2984,6 +3558,20 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.199.242.129/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.199.243.45/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.199.248.42/32,PROXY,no-resolve"
     },
     {
@@ -2991,7 +3579,35 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.199.250.64/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.200.182.97/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.200.215.61/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.200.220.119/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.203.135.202/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -3026,7 +3642,28 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.203.161.63/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.203.168.39/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.203.241.30/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.203.253.103/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -3040,6 +3677,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.206.109.122/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.206.69.234/32,PROXY,no-resolve"
     },
     {
@@ -3047,7 +3691,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.206.77.238/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.206.90.17/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.206.90.96/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -3068,7 +3726,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.207.201.240/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.207.202.126/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.208.195.157/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -3097,6 +3769,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.210.162.43/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.210.209.113/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -3159,6 +3838,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.211.97.222/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.212.202.65/32,PROXY,no-resolve"
     },
     {
@@ -3180,6 +3866,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.212.87.8/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.213.235.219/32,PROXY,no-resolve"
     },
     {
@@ -3187,7 +3880,28 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.213.240.252/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.213.249.68/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.213.73.163/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.214.104.72/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -3222,6 +3936,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.215.184.221/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.215.189.48/32,PROXY,no-resolve"
     },
     {
@@ -3230,6 +3951,20 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.215.211.9/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.215.212.130/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.215.213.37/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -3278,7 +4013,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.215.51.40/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.215.51.56/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.215.66.87/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -3293,6 +4042,20 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.218.28.103/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.218.33.35/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.218.33.36/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -3341,6 +4104,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.219.100.240/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.219.102.5/32,PROXY,no-resolve"
     },
     {
@@ -3383,6 +4153,27 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.219.21.151/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.219.3.248/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.219.51.88/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.219.56.35/32,PROXY,no-resolve"
     },
     {
@@ -3391,6 +4182,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.220.212.87/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.222.121.190/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -3425,6 +4223,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.225.80.254/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.226.102.146/32,PROXY,no-resolve"
     },
     {
@@ -3433,6 +4238,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.226.104.46/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.226.11.145/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -3453,7 +4265,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.226.17.32/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.226.19.149/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.226.2.101/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -3468,6 +4294,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.226.20.169/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.226.20.90/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -3489,6 +4322,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.226.3.47/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.226.32.129/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -3537,6 +4377,20 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.226.43.135/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.226.46.7/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.226.51.38/32,PROXY,no-resolve"
     },
     {
@@ -3545,6 +4399,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.226.52.74/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.226.58.166/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -3593,6 +4454,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.226.90.193/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.229.39.104/32,PROXY,no-resolve"
     },
     {
@@ -3621,7 +4489,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.230.54.10/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.234.111.90/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.235.145.149/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -3649,7 +4531,28 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.237.159.17/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.237.181.163/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.237.207.200/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.240.192.70/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -3691,6 +4594,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.245.11.229/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.245.239.248/32,PROXY,no-resolve"
     },
     {
@@ -3712,7 +4622,28 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.248.204.134/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.25.136.71/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.25.140.215/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.25.144.79/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -3775,6 +4706,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.29.83.156/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.29.94.5/32,PROXY,no-resolve"
     },
     {
@@ -3810,7 +4748,35 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.38.5.158/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.4.36.230/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.41.103.173/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.41.220.129/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.41.223.46/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -3838,6 +4804,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.44.48.204/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.45.59.121/32,PROXY,no-resolve"
     },
     {
@@ -3859,6 +4832,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.50.123.47/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.53.245.54/32,PROXY,no-resolve"
     },
     {
@@ -3867,6 +4847,20 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.55.129.73/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.55.173.90/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.57.67.181/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -3901,7 +4895,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.63.218.125/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.66.44.126/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.67.98.144/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -3916,6 +4924,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.69.27.102/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.69.44.76/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -3943,6 +4958,20 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.70.66.73/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.70.72.196/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.74.221.21/32,PROXY,no-resolve"
     },
     {
@@ -3958,6 +4987,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.78.168.55/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.78.240.51/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -4034,6 +5070,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.89.241.218/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.89.40.149/32,PROXY,no-resolve"
     },
     {
@@ -4090,6 +5133,20 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.92.244.157/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.92.244.176/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.92.245.118/32,PROXY,no-resolve"
     },
     {
@@ -4118,6 +5175,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.97.28.35/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.97.3.92/32,PROXY,no-resolve"
     },
     {
@@ -4126,6 +5190,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.97.4.136/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.97.67.8/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -4160,6 +5231,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,23.100.84.202/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,23.101.123.148/32,PROXY,no-resolve"
     },
     {
@@ -4168,6 +5246,20 @@
         "voice"
       ],
       "rule": "IP-CIDR,23.101.216.138/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,23.101.220.4/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,23.101.222.84/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -4223,7 +5315,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,4.151.164.142/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,4.151.178.112/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,4.151.182.10/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -4286,6 +5392,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,4.193.122.227/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,4.193.188.169/32,PROXY,no-resolve"
     },
     {
@@ -4328,6 +5441,20 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,4.201.106.68/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,4.201.106.74/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,4.201.155.22/32,PROXY,no-resolve"
     },
     {
@@ -4357,6 +5484,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,4.201.73.50/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,4.201.89.247/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -4406,6 +5540,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,4.225.221.123/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,4.228.201.208/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -4482,6 +5623,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,40.124.24.47/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,40.124.7.113/32,PROXY,no-resolve"
     },
     {
@@ -4490,6 +5638,20 @@
         "voice"
       ],
       "rule": "IP-CIDR,40.64.120.63/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,40.74.72.113/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,40.74.72.150/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -4518,6 +5680,27 @@
         "voice"
       ],
       "rule": "IP-CIDR,48.193.41.165/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,48.193.42.115/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,48.193.42.165/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,48.193.43.27/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -4594,6 +5777,20 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,51.11.190.65/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,51.116.210.160/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,51.116.220.101/32,PROXY,no-resolve"
     },
     {
@@ -4623,6 +5820,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,51.116.3.185/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,51.116.81.203/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -4755,7 +5959,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,52.154.179.138/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,52.157.177.65/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,52.157.77.98/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -4784,6 +6002,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,52.173.68.32/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,52.176.127.161/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -4832,6 +6057,27 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,52.188.70.97/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,52.189.110.97/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,52.190.193.191/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,52.190.199.20/32,PROXY,no-resolve"
     },
     {
@@ -4840,6 +6086,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,52.225.92.238/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,52.230.160.227/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -4867,6 +6120,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,52.234.38.201/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,52.234.45.139/32,PROXY,no-resolve"
     },
     {
@@ -4888,6 +6148,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,52.238.209.196/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,52.241.6.99/32,PROXY,no-resolve"
     },
     {
@@ -4902,7 +6169,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,52.243.63.233/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,52.247.69.68/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,52.248.40.170/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -4951,6 +6232,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,57.154.36.159/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,57.154.40.120/32,PROXY,no-resolve"
     },
     {
@@ -4959,6 +6247,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,57.154.42.34/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,57.154.43.65/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -5014,7 +6309,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,68.221.131.157/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,68.221.176.216/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,68.221.193.248/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -5050,6 +6359,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,70.153.147.32/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,70.153.147.7/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -5098,6 +6414,20 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,70.153.185.177/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,70.153.185.178/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,70.153.83.155/32,PROXY,no-resolve"
     },
     {
@@ -5112,7 +6442,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,72.146.30.82/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,72.146.45.116/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,72.146.46.71/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -5147,7 +6491,70 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,74.152.64.238/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,74.152.64.3/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,74.152.65.165/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,74.152.65.198/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,74.152.65.43/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,74.152.65.58/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,74.152.66.182/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,74.152.66.187/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,74.152.66.189/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,74.152.66.229/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -5175,6 +6582,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,74.159.49.46/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,74.159.51.124/32,PROXY,no-resolve"
     },
     {
@@ -5183,6 +6597,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,74.159.51.54/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,74.159.91.163/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -5238,6 +6659,20 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,74.248.139.136/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,74.248.139.85/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,74.248.148.7/32,PROXY,no-resolve"
     },
     {
@@ -5266,7 +6701,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,74.248.32.176/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,74.248.32.218/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,74.248.33.152/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -5308,7 +6757,35 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,74.248.37.11/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,74.248.37.119/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,74.248.39.132/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,74.248.99.89/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,74.249.153.227/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -5392,6 +6869,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,85.211.177.52/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,85.211.179.105/32,PROXY,no-resolve"
     },
     {
@@ -5427,7 +6911,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,85.211.181.198/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,85.211.182.61/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,85.211.183.194/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -5448,6 +6946,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,85.211.197.223/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,85.211.240.84/32,PROXY,no-resolve"
     },
     {
@@ -5462,7 +6967,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,85.211.245.172/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,85.211.245.237/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,85.211.247.42/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -5505,6 +7024,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,9.160.163.154/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,9.160.163.160/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -5575,6 +7101,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,9.205.154.223/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,9.205.158.44/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -5659,6 +7192,55 @@
         "voice"
       ],
       "rule": "IP-CIDR,9.205.250.31/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,9.205.251.250/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,9.205.251.252/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,9.205.27.108/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,9.205.31.157/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,9.205.31.3/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,9.205.88.233/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,9.205.89.33/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -130564,6 +132146,27 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,104.42.155.43/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,104.42.63.110/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,104.43.215.119/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,128.203.193.150/32,PROXY,no-resolve"
     },
     {
@@ -130579,6 +132182,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,128.24.89.254/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,13.68.255.10/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -130613,6 +132223,27 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,13.78.136.172/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,13.78.146.221/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,13.78.149.2/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,13.78.198.12/32,PROXY,no-resolve"
     },
     {
@@ -130627,6 +132258,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,13.78.40.185/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,13.87.67.156/32,PROXY,no-resolve"
     },
     {
@@ -130635,6 +132273,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,130.131.193.230/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,130.131.206.175/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -130683,6 +132328,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,132.196.9.237/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,134.138.40.29/32,PROXY,no-resolve"
     },
     {
@@ -130690,7 +132342,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,134.138.48.129/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,134.138.48.132/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,134.138.48.143/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -130711,7 +132377,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,134.138.48.172/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,134.138.48.201/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,134.138.48.219/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -130809,6 +132489,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,134.138.52.182/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,134.138.52.187/32,PROXY,no-resolve"
     },
     {
@@ -130817,6 +132504,41 @@
         "voice"
       ],
       "rule": "IP-CIDR,134.138.52.195/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,134.138.52.196/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,134.138.52.34/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,134.138.52.39/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,134.138.53.169/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,134.138.54.162/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -130858,7 +132580,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,135.225.30.117/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,135.234.25.52/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,135.234.31.158/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -130879,6 +132615,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,138.91.12.232/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,138.91.23.93/32,PROXY,no-resolve"
     },
     {
@@ -130886,7 +132629,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,138.91.5.158/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,157.55.172.231/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,158.158.101.136/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -130998,6 +132755,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,158.158.97.224/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,158.158.98.53/32,PROXY,no-resolve"
     },
     {
@@ -131075,7 +132839,28 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,172.173.107.158/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,172.173.112.116/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,172.173.91.17/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,172.174.28.169/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -131096,6 +132881,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,172.182.194.192/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,172.182.200.81/32,PROXY,no-resolve"
     },
     {
@@ -131110,7 +132902,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,172.182.218.177/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,172.182.234.92/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,172.182.242.191/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -131159,7 +132965,35 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,172.184.99.56/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,172.185.40.54/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,172.196.32.32/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,172.196.33.118/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,172.196.33.128/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -131181,6 +133015,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,172.196.41.217/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,172.196.43.214/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -131215,6 +133056,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,172.196.51.41/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,172.197.201.61/32,PROXY,no-resolve"
     },
     {
@@ -131230,6 +133078,20 @@
         "voice"
       ],
       "rule": "IP-CIDR,172.198.138.218/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,172.198.140.198/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,172.198.141.82/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -131327,7 +133189,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,172.202.74.240/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,172.203.39.49/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,172.204.17.222/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -131356,6 +133232,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,172.204.26.194/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,172.204.27.21/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -131446,6 +133329,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,191.232.196.154/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,191.232.198.181/32,PROXY,no-resolve"
     },
     {
@@ -131481,6 +133371,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,191.235.98.189/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,191.237.250.152/32,PROXY,no-resolve"
     },
     {
@@ -131489,6 +133386,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,191.239.243.128/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,191.239.244.121/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -131516,6 +133420,34 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.105.251.137/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.106.100.130/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.106.124.171/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.106.18.184/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.106.75.64/32,PROXY,no-resolve"
     },
     {
@@ -131523,7 +133455,35 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.106.91.70/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.106.95.162/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.107.200.148/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.11.154.42/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.11.208.248/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -131538,6 +133498,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.110.74.146/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.113.192.132/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -131565,6 +133532,20 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.113.199.85/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.113.202.54/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.113.204.227/32,PROXY,no-resolve"
     },
     {
@@ -131573,6 +133554,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.113.205.18/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.113.206.86/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -131600,6 +133588,20 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.113.211.82/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.113.212.218/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.114.238.60/32,PROXY,no-resolve"
     },
     {
@@ -131621,6 +133623,20 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.118.175.104/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.118.213.80/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.118.36.228/32,PROXY,no-resolve"
     },
     {
@@ -131635,7 +133651,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.12.189.90/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.12.192.217/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.12.207.71/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -131657,6 +133687,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.120.83.0/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.121.2.57/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -131698,6 +133735,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.125.126.67/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.125.138.65/32,PROXY,no-resolve"
     },
     {
@@ -131713,6 +133757,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.127.120.244/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.150.138.21/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -131754,6 +133805,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.165.168.31/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.165.191.7/32,PROXY,no-resolve"
     },
     {
@@ -131768,7 +133826,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.165.42.5/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.165.49.209/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.168.155.177/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -131797,6 +133869,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.168.48.117/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.168.50.80/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -131839,6 +133918,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.169.33.200/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.169.43.124/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -131922,6 +134008,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.194.222.101/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.194.51.26/32,PROXY,no-resolve"
     },
     {
@@ -131930,6 +134023,20 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.195.180.205/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.195.182.161/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.195.182.251/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -131957,7 +134064,28 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.196.192.29/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.196.195.248/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.196.210.182/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.197.176.39/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -131999,6 +134127,20 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.197.236.1/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.197.236.148/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.197.26.229/32,PROXY,no-resolve"
     },
     {
@@ -132007,6 +134149,20 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.197.27.170/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.197.31.14/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.198.64.173/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -132041,6 +134197,20 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.199.242.129/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.199.243.45/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.199.248.42/32,PROXY,no-resolve"
     },
     {
@@ -132048,7 +134218,35 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.199.250.64/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.200.182.97/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.200.215.61/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.200.220.119/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.203.135.202/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -132083,7 +134281,28 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.203.161.63/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.203.168.39/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.203.241.30/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.203.253.103/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -132097,6 +134316,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.206.109.122/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.206.69.234/32,PROXY,no-resolve"
     },
     {
@@ -132104,7 +134330,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.206.77.238/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.206.90.17/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.206.90.96/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -132125,7 +134365,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.207.201.240/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.207.202.126/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.208.195.157/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -132154,6 +134408,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.210.162.43/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.210.209.113/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -132216,6 +134477,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.211.97.222/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.212.202.65/32,PROXY,no-resolve"
     },
     {
@@ -132237,6 +134505,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.212.87.8/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.213.235.219/32,PROXY,no-resolve"
     },
     {
@@ -132244,7 +134519,28 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.213.240.252/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.213.249.68/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.213.73.163/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.214.104.72/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -132279,6 +134575,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.215.184.221/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.215.189.48/32,PROXY,no-resolve"
     },
     {
@@ -132287,6 +134590,20 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.215.211.9/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.215.212.130/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.215.213.37/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -132335,7 +134652,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.215.51.40/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.215.51.56/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.215.66.87/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -132350,6 +134681,20 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.218.28.103/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.218.33.35/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.218.33.36/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -132398,6 +134743,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.219.100.240/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.219.102.5/32,PROXY,no-resolve"
     },
     {
@@ -132440,6 +134792,27 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.219.21.151/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.219.3.248/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.219.51.88/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.219.56.35/32,PROXY,no-resolve"
     },
     {
@@ -132448,6 +134821,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.220.212.87/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.222.121.190/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -132482,6 +134862,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.225.80.254/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.226.102.146/32,PROXY,no-resolve"
     },
     {
@@ -132490,6 +134877,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.226.104.46/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.226.11.145/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -132510,7 +134904,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.226.17.32/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.226.19.149/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.226.2.101/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -132525,6 +134933,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.226.20.169/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.226.20.90/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -132546,6 +134961,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.226.3.47/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.226.32.129/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -132594,6 +135016,20 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.226.43.135/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.226.46.7/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.226.51.38/32,PROXY,no-resolve"
     },
     {
@@ -132602,6 +135038,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.226.52.74/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.226.58.166/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -132650,6 +135093,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.226.90.193/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.229.39.104/32,PROXY,no-resolve"
     },
     {
@@ -132678,7 +135128,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.230.54.10/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.234.111.90/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.235.145.149/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -132706,7 +135170,28 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.237.159.17/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.237.181.163/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.237.207.200/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.240.192.70/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -132748,6 +135233,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.245.11.229/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.245.239.248/32,PROXY,no-resolve"
     },
     {
@@ -132769,7 +135261,28 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.248.204.134/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.25.136.71/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.25.140.215/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.25.144.79/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -132832,6 +135345,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.29.83.156/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.29.94.5/32,PROXY,no-resolve"
     },
     {
@@ -132867,7 +135387,35 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.38.5.158/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.4.36.230/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.41.103.173/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.41.220.129/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.41.223.46/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -132895,6 +135443,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.44.48.204/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.45.59.121/32,PROXY,no-resolve"
     },
     {
@@ -132916,6 +135471,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.50.123.47/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.53.245.54/32,PROXY,no-resolve"
     },
     {
@@ -132924,6 +135486,20 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.55.129.73/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.55.173.90/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.57.67.181/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -132958,7 +135534,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.63.218.125/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.66.44.126/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.67.98.144/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -132973,6 +135563,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.69.27.102/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.69.44.76/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -133000,6 +135597,20 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.70.66.73/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.70.72.196/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.74.221.21/32,PROXY,no-resolve"
     },
     {
@@ -133015,6 +135626,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.78.168.55/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.78.240.51/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -133091,6 +135709,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.89.241.218/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.89.40.149/32,PROXY,no-resolve"
     },
     {
@@ -133147,6 +135772,20 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.92.244.157/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.92.244.176/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.92.245.118/32,PROXY,no-resolve"
     },
     {
@@ -133175,6 +135814,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.97.28.35/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.97.3.92/32,PROXY,no-resolve"
     },
     {
@@ -133183,6 +135829,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.97.4.136/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.97.67.8/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -133217,6 +135870,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,23.100.84.202/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,23.101.123.148/32,PROXY,no-resolve"
     },
     {
@@ -133225,6 +135885,20 @@
         "voice"
       ],
       "rule": "IP-CIDR,23.101.216.138/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,23.101.220.4/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,23.101.222.84/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -133280,7 +135954,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,4.151.164.142/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,4.151.178.112/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,4.151.182.10/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -133343,6 +136031,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,4.193.122.227/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,4.193.188.169/32,PROXY,no-resolve"
     },
     {
@@ -133385,6 +136080,20 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,4.201.106.68/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,4.201.106.74/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,4.201.155.22/32,PROXY,no-resolve"
     },
     {
@@ -133414,6 +136123,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,4.201.73.50/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,4.201.89.247/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -133463,6 +136179,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,4.225.221.123/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,4.228.201.208/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -133539,6 +136262,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,40.124.24.47/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,40.124.7.113/32,PROXY,no-resolve"
     },
     {
@@ -133547,6 +136277,20 @@
         "voice"
       ],
       "rule": "IP-CIDR,40.64.120.63/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,40.74.72.113/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,40.74.72.150/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -133575,6 +136319,27 @@
         "voice"
       ],
       "rule": "IP-CIDR,48.193.41.165/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,48.193.42.115/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,48.193.42.165/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,48.193.43.27/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -133651,6 +136416,20 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,51.11.190.65/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,51.116.210.160/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,51.116.220.101/32,PROXY,no-resolve"
     },
     {
@@ -133680,6 +136459,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,51.116.3.185/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,51.116.81.203/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -133812,7 +136598,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,52.154.179.138/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,52.157.177.65/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,52.157.77.98/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -133841,6 +136641,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,52.173.68.32/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,52.176.127.161/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -133889,6 +136696,27 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,52.188.70.97/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,52.189.110.97/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,52.190.193.191/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,52.190.199.20/32,PROXY,no-resolve"
     },
     {
@@ -133897,6 +136725,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,52.225.92.238/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,52.230.160.227/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -133924,6 +136759,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,52.234.38.201/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,52.234.45.139/32,PROXY,no-resolve"
     },
     {
@@ -133945,6 +136787,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,52.238.209.196/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,52.241.6.99/32,PROXY,no-resolve"
     },
     {
@@ -133959,7 +136808,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,52.243.63.233/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,52.247.69.68/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,52.248.40.170/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -134008,6 +136871,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,57.154.36.159/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,57.154.40.120/32,PROXY,no-resolve"
     },
     {
@@ -134016,6 +136886,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,57.154.42.34/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,57.154.43.65/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -134071,7 +136948,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,68.221.131.157/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,68.221.176.216/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,68.221.193.248/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -134107,6 +136998,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,70.153.147.32/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,70.153.147.7/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -134155,6 +137053,20 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,70.153.185.177/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,70.153.185.178/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,70.153.83.155/32,PROXY,no-resolve"
     },
     {
@@ -134169,7 +137081,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,72.146.30.82/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,72.146.45.116/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,72.146.46.71/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -134204,7 +137130,70 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,74.152.64.238/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,74.152.64.3/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,74.152.65.165/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,74.152.65.198/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,74.152.65.43/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,74.152.65.58/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,74.152.66.182/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,74.152.66.187/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,74.152.66.189/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,74.152.66.229/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -134232,6 +137221,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,74.159.49.46/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,74.159.51.124/32,PROXY,no-resolve"
     },
     {
@@ -134240,6 +137236,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,74.159.51.54/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,74.159.91.163/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -134295,6 +137298,20 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,74.248.139.136/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,74.248.139.85/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,74.248.148.7/32,PROXY,no-resolve"
     },
     {
@@ -134323,7 +137340,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,74.248.32.176/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,74.248.32.218/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,74.248.33.152/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -134365,7 +137396,35 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,74.248.37.11/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,74.248.37.119/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,74.248.39.132/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,74.248.99.89/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,74.249.153.227/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -134449,6 +137508,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,85.211.177.52/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,85.211.179.105/32,PROXY,no-resolve"
     },
     {
@@ -134484,7 +137550,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,85.211.181.198/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,85.211.182.61/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,85.211.183.194/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -134505,6 +137585,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,85.211.197.223/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,85.211.240.84/32,PROXY,no-resolve"
     },
     {
@@ -134519,7 +137606,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,85.211.245.172/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,85.211.245.237/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,85.211.247.42/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -134562,6 +137663,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,9.160.163.154/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,9.160.163.160/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -134632,6 +137740,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,9.205.154.223/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,9.205.158.44/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -134716,6 +137831,55 @@
         "voice"
       ],
       "rule": "IP-CIDR,9.205.250.31/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,9.205.251.250/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,9.205.251.252/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,9.205.27.108/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,9.205.31.157/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,9.205.31.3/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,9.205.88.233/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,9.205.89.33/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -259635,6 +262799,27 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,104.42.155.43/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,104.42.63.110/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,104.43.215.119/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,128.203.193.150/32,PROXY,no-resolve"
     },
     {
@@ -259650,6 +262835,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,128.24.89.254/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,13.68.255.10/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -259684,6 +262876,27 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,13.78.136.172/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,13.78.146.221/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,13.78.149.2/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,13.78.198.12/32,PROXY,no-resolve"
     },
     {
@@ -259698,6 +262911,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,13.78.40.185/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,13.87.67.156/32,PROXY,no-resolve"
     },
     {
@@ -259706,6 +262926,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,130.131.193.230/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,130.131.206.175/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -259754,6 +262981,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,132.196.9.237/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,134.138.40.29/32,PROXY,no-resolve"
     },
     {
@@ -259761,7 +262995,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,134.138.48.129/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,134.138.48.132/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,134.138.48.143/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -259782,7 +263030,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,134.138.48.172/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,134.138.48.201/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,134.138.48.219/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -259880,6 +263142,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,134.138.52.182/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,134.138.52.187/32,PROXY,no-resolve"
     },
     {
@@ -259888,6 +263157,41 @@
         "voice"
       ],
       "rule": "IP-CIDR,134.138.52.195/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,134.138.52.196/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,134.138.52.34/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,134.138.52.39/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,134.138.53.169/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,134.138.54.162/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -259929,7 +263233,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,135.225.30.117/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,135.234.25.52/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,135.234.31.158/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -259950,6 +263268,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,138.91.12.232/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,138.91.23.93/32,PROXY,no-resolve"
     },
     {
@@ -259957,7 +263282,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,138.91.5.158/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,157.55.172.231/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,158.158.101.136/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -260069,6 +263408,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,158.158.97.224/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,158.158.98.53/32,PROXY,no-resolve"
     },
     {
@@ -260146,7 +263492,28 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,172.173.107.158/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,172.173.112.116/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,172.173.91.17/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,172.174.28.169/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -260167,6 +263534,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,172.182.194.192/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,172.182.200.81/32,PROXY,no-resolve"
     },
     {
@@ -260181,7 +263555,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,172.182.218.177/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,172.182.234.92/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,172.182.242.191/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -260230,7 +263618,35 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,172.184.99.56/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,172.185.40.54/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,172.196.32.32/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,172.196.33.118/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,172.196.33.128/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -260252,6 +263668,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,172.196.41.217/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,172.196.43.214/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -260286,6 +263709,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,172.196.51.41/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,172.197.201.61/32,PROXY,no-resolve"
     },
     {
@@ -260301,6 +263731,20 @@
         "voice"
       ],
       "rule": "IP-CIDR,172.198.138.218/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,172.198.140.198/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,172.198.141.82/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -260398,7 +263842,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,172.202.74.240/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,172.203.39.49/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,172.204.17.222/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -260427,6 +263885,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,172.204.26.194/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,172.204.27.21/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -260517,6 +263982,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,191.232.196.154/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,191.232.198.181/32,PROXY,no-resolve"
     },
     {
@@ -260552,6 +264024,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,191.235.98.189/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,191.237.250.152/32,PROXY,no-resolve"
     },
     {
@@ -260560,6 +264039,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,191.239.243.128/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,191.239.244.121/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -260587,6 +264073,34 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.105.251.137/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.106.100.130/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.106.124.171/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.106.18.184/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.106.75.64/32,PROXY,no-resolve"
     },
     {
@@ -260594,7 +264108,35 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.106.91.70/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.106.95.162/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.107.200.148/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.11.154.42/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.11.208.248/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -260609,6 +264151,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.110.74.146/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.113.192.132/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -260636,6 +264185,20 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.113.199.85/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.113.202.54/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.113.204.227/32,PROXY,no-resolve"
     },
     {
@@ -260644,6 +264207,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.113.205.18/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.113.206.86/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -260671,6 +264241,20 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.113.211.82/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.113.212.218/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.114.238.60/32,PROXY,no-resolve"
     },
     {
@@ -260692,6 +264276,20 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.118.175.104/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.118.213.80/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.118.36.228/32,PROXY,no-resolve"
     },
     {
@@ -260706,7 +264304,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.12.189.90/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.12.192.217/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.12.207.71/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -260728,6 +264340,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.120.83.0/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.121.2.57/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -260769,6 +264388,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.125.126.67/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.125.138.65/32,PROXY,no-resolve"
     },
     {
@@ -260784,6 +264410,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.127.120.244/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.150.138.21/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -260825,6 +264458,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.165.168.31/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.165.191.7/32,PROXY,no-resolve"
     },
     {
@@ -260839,7 +264479,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.165.42.5/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.165.49.209/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.168.155.177/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -260868,6 +264522,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.168.48.117/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.168.50.80/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -260910,6 +264571,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.169.33.200/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.169.43.124/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -260993,6 +264661,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.194.222.101/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.194.51.26/32,PROXY,no-resolve"
     },
     {
@@ -261001,6 +264676,20 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.195.180.205/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.195.182.161/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.195.182.251/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -261028,7 +264717,28 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.196.192.29/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.196.195.248/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.196.210.182/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.197.176.39/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -261070,6 +264780,20 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.197.236.1/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.197.236.148/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.197.26.229/32,PROXY,no-resolve"
     },
     {
@@ -261078,6 +264802,20 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.197.27.170/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.197.31.14/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.198.64.173/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -261112,6 +264850,20 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.199.242.129/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.199.243.45/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.199.248.42/32,PROXY,no-resolve"
     },
     {
@@ -261119,7 +264871,35 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.199.250.64/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.200.182.97/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.200.215.61/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.200.220.119/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.203.135.202/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -261154,7 +264934,28 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.203.161.63/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.203.168.39/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.203.241.30/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.203.253.103/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -261168,6 +264969,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.206.109.122/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.206.69.234/32,PROXY,no-resolve"
     },
     {
@@ -261175,7 +264983,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.206.77.238/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.206.90.17/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.206.90.96/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -261196,7 +265018,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.207.201.240/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.207.202.126/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.208.195.157/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -261225,6 +265061,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.210.162.43/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.210.209.113/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -261287,6 +265130,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.211.97.222/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.212.202.65/32,PROXY,no-resolve"
     },
     {
@@ -261308,6 +265158,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.212.87.8/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.213.235.219/32,PROXY,no-resolve"
     },
     {
@@ -261315,7 +265172,28 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.213.240.252/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.213.249.68/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.213.73.163/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.214.104.72/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -261350,6 +265228,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.215.184.221/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.215.189.48/32,PROXY,no-resolve"
     },
     {
@@ -261358,6 +265243,20 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.215.211.9/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.215.212.130/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.215.213.37/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -261406,7 +265305,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.215.51.40/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.215.51.56/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.215.66.87/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -261421,6 +265334,20 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.218.28.103/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.218.33.35/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.218.33.36/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -261469,6 +265396,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.219.100.240/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.219.102.5/32,PROXY,no-resolve"
     },
     {
@@ -261511,6 +265445,27 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.219.21.151/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.219.3.248/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.219.51.88/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.219.56.35/32,PROXY,no-resolve"
     },
     {
@@ -261519,6 +265474,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.220.212.87/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.222.121.190/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -261553,6 +265515,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.225.80.254/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.226.102.146/32,PROXY,no-resolve"
     },
     {
@@ -261561,6 +265530,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.226.104.46/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.226.11.145/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -261581,7 +265557,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.226.17.32/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.226.19.149/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.226.2.101/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -261596,6 +265586,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.226.20.169/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.226.20.90/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -261617,6 +265614,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.226.3.47/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.226.32.129/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -261665,6 +265669,20 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.226.43.135/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.226.46.7/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.226.51.38/32,PROXY,no-resolve"
     },
     {
@@ -261673,6 +265691,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.226.52.74/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.226.58.166/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -261721,6 +265746,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.226.90.193/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.229.39.104/32,PROXY,no-resolve"
     },
     {
@@ -261749,7 +265781,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.230.54.10/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.234.111.90/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.235.145.149/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -261777,7 +265823,28 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.237.159.17/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.237.181.163/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.237.207.200/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.240.192.70/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -261819,6 +265886,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.245.11.229/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.245.239.248/32,PROXY,no-resolve"
     },
     {
@@ -261840,7 +265914,28 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.248.204.134/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.25.136.71/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.25.140.215/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.25.144.79/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -261903,6 +265998,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.29.83.156/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.29.94.5/32,PROXY,no-resolve"
     },
     {
@@ -261938,7 +266040,35 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.38.5.158/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.4.36.230/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.41.103.173/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.41.220.129/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.41.223.46/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -261966,6 +266096,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.44.48.204/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.45.59.121/32,PROXY,no-resolve"
     },
     {
@@ -261987,6 +266124,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.50.123.47/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.53.245.54/32,PROXY,no-resolve"
     },
     {
@@ -261995,6 +266139,20 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.55.129.73/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.55.173.90/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.57.67.181/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -262029,7 +266187,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.63.218.125/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.66.44.126/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.67.98.144/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -262044,6 +266216,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.69.27.102/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.69.44.76/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -262071,6 +266250,20 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.70.66.73/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.70.72.196/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.74.221.21/32,PROXY,no-resolve"
     },
     {
@@ -262086,6 +266279,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.78.168.55/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.78.240.51/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -262162,6 +266362,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.89.241.218/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.89.40.149/32,PROXY,no-resolve"
     },
     {
@@ -262218,6 +266425,20 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.92.244.157/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.92.244.176/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.92.245.118/32,PROXY,no-resolve"
     },
     {
@@ -262246,6 +266467,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,20.97.28.35/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,20.97.3.92/32,PROXY,no-resolve"
     },
     {
@@ -262254,6 +266482,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,20.97.4.136/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,20.97.67.8/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -262288,6 +266523,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,23.100.84.202/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,23.101.123.148/32,PROXY,no-resolve"
     },
     {
@@ -262296,6 +266538,20 @@
         "voice"
       ],
       "rule": "IP-CIDR,23.101.216.138/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,23.101.220.4/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,23.101.222.84/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -262351,7 +266607,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,4.151.164.142/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,4.151.178.112/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,4.151.182.10/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -262414,6 +266684,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,4.193.122.227/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,4.193.188.169/32,PROXY,no-resolve"
     },
     {
@@ -262456,6 +266733,20 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,4.201.106.68/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,4.201.106.74/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,4.201.155.22/32,PROXY,no-resolve"
     },
     {
@@ -262485,6 +266776,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,4.201.73.50/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,4.201.89.247/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -262534,6 +266832,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,4.225.221.123/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,4.228.201.208/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -262610,6 +266915,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,40.124.24.47/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,40.124.7.113/32,PROXY,no-resolve"
     },
     {
@@ -262618,6 +266930,20 @@
         "voice"
       ],
       "rule": "IP-CIDR,40.64.120.63/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,40.74.72.113/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,40.74.72.150/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -262646,6 +266972,27 @@
         "voice"
       ],
       "rule": "IP-CIDR,48.193.41.165/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,48.193.42.115/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,48.193.42.165/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,48.193.43.27/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -262722,6 +267069,20 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,51.11.190.65/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,51.116.210.160/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,51.116.220.101/32,PROXY,no-resolve"
     },
     {
@@ -262751,6 +267112,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,51.116.3.185/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,51.116.81.203/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -262883,7 +267251,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,52.154.179.138/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,52.157.177.65/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,52.157.77.98/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -262912,6 +267294,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,52.173.68.32/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,52.176.127.161/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -262960,6 +267349,27 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,52.188.70.97/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,52.189.110.97/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,52.190.193.191/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,52.190.199.20/32,PROXY,no-resolve"
     },
     {
@@ -262968,6 +267378,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,52.225.92.238/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,52.230.160.227/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -262995,6 +267412,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,52.234.38.201/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,52.234.45.139/32,PROXY,no-resolve"
     },
     {
@@ -263016,6 +267440,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,52.238.209.196/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,52.241.6.99/32,PROXY,no-resolve"
     },
     {
@@ -263030,7 +267461,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,52.243.63.233/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,52.247.69.68/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,52.248.40.170/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -263079,6 +267524,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,57.154.36.159/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,57.154.40.120/32,PROXY,no-resolve"
     },
     {
@@ -263087,6 +267539,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,57.154.42.34/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,57.154.43.65/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -263142,7 +267601,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,68.221.131.157/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,68.221.176.216/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,68.221.193.248/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -263178,6 +267651,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,70.153.147.32/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,70.153.147.7/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -263226,6 +267706,20 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,70.153.185.177/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,70.153.185.178/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,70.153.83.155/32,PROXY,no-resolve"
     },
     {
@@ -263240,7 +267734,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,72.146.30.82/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,72.146.45.116/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,72.146.46.71/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -263275,7 +267783,70 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,74.152.64.238/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,74.152.64.3/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,74.152.65.165/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,74.152.65.198/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,74.152.65.43/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,74.152.65.58/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,74.152.66.182/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,74.152.66.187/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,74.152.66.189/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,74.152.66.229/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -263303,6 +267874,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,74.159.49.46/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,74.159.51.124/32,PROXY,no-resolve"
     },
     {
@@ -263311,6 +267889,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,74.159.51.54/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,74.159.91.163/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -263366,6 +267951,20 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,74.248.139.136/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,74.248.139.85/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,74.248.148.7/32,PROXY,no-resolve"
     },
     {
@@ -263394,7 +267993,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,74.248.32.176/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,74.248.32.218/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,74.248.33.152/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -263436,7 +268049,35 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,74.248.37.11/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,74.248.37.119/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,74.248.39.132/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,74.248.99.89/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,74.249.153.227/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -263520,6 +268161,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,85.211.177.52/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,85.211.179.105/32,PROXY,no-resolve"
     },
     {
@@ -263555,7 +268203,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,85.211.181.198/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,85.211.182.61/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,85.211.183.194/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -263576,6 +268238,13 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,85.211.197.223/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,85.211.240.84/32,PROXY,no-resolve"
     },
     {
@@ -263590,7 +268259,21 @@
       "origins": [
         "voice"
       ],
+      "rule": "IP-CIDR,85.211.245.172/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
       "rule": "IP-CIDR,85.211.245.237/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,85.211.247.42/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -263633,6 +268316,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,9.160.163.154/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,9.160.163.160/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -263703,6 +268393,13 @@
         "voice"
       ],
       "rule": "IP-CIDR,9.205.154.223/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,9.205.158.44/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
@@ -263787,6 +268484,55 @@
         "voice"
       ],
       "rule": "IP-CIDR,9.205.250.31/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,9.205.251.250/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,9.205.251.252/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,9.205.27.108/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,9.205.31.157/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,9.205.31.3/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,9.205.88.233/32,PROXY,no-resolve"
+    },
+    {
+      "category": "voice",
+      "origins": [
+        "voice"
+      ],
+      "rule": "IP-CIDR,9.205.89.33/32,PROXY,no-resolve"
     },
     {
       "category": "voice",
