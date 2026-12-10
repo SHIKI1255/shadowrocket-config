@@ -1,5 +1,5 @@
 {
-  "config_sha256": "65327a131b615488213d9cf2453c5750ac548d8429e3ba3773d19ef3a66a8239",
+  "config_sha256": "6aba4d59dc6604ca7ae9054a483e7a3adeaa2a457fd5ca6c804368ddf673cd10",
   "conflicts": [
     {
       "later": "DIRECT",
@@ -4010,9 +4010,9 @@
       "policy": "PROXY"
     }
   ],
-  "rules": 18544,
+  "rules": 18564,
   "schema_version": 2,
-  "shared_version": "2b05b0420ed322507b808a3809861457d0ca04a046fb4ba92ed55f26161319c4",
+  "shared_version": "3b23d0913c5dd1cda221ef03e58e6cd036bbc31a1c484fa36c7215c35b70072e",
   "source_files_sha256": {
     "config/base.conf": "d8405d2cbe6773ae64d861a80994ad29845a1167c1f8ed0bda997849fd723acb",
     "config/shared.json": "648d492aa8922dc7ccfd51c40cf9c7e3a704e4d7c05652a4f91d5353c87b1bbf",
@@ -4066,5 +4066,5 @@
   },
   "telegram_ip_cases": 14,
   "validation": "Static generation verified; client parsing and real network acceptance are separate.",
-  "voice_ip_cases": 849
+  "voice_ip_cases": 871
 }
