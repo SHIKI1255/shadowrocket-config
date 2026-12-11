@@ -1821,8 +1821,8 @@
       ]
     },
     "china": {
-      "raw_count": 9192,
-      "retained_count": 8212,
+      "raw_count": 9199,
+      "retained_count": 8213,
       "rules": [
         "DOMAIN-SUFFIX,alibaba,DIRECT",
         "DOMAIN-SUFFIX,alipay,DIRECT",
@@ -2763,6 +2763,7 @@
         "DOMAIN-SUFFIX,quehu.com,DIRECT",
         "DOMAIN-SUFFIX,wtzw.com,DIRECT",
         "DOMAIN-SUFFIX,qingting.fm,DIRECT",
+        "DOMAIN-SUFFIX,qingtingfm.com,DIRECT",
         "DOMAIN-SUFFIX,qtfm.cn,DIRECT",
         "DOMAIN-SUFFIX,13a.com,DIRECT",
         "DOMAIN-SUFFIX,natfrp.com,DIRECT",
@@ -10343,6 +10344,42 @@
           "line": 15,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,g3.letv.com,DIRECT"
+        },
+        {
+          "file": "qingtingfm",
+          "line": 6,
+          "reason": "ads attribute",
+          "rule": "DOMAIN-SUFFIX,ad-cdn.qingting.fm,DIRECT"
+        },
+        {
+          "file": "qingtingfm",
+          "line": 7,
+          "reason": "ads attribute",
+          "rule": "DOMAIN-SUFFIX,ad-cdn.qtfm.cn,DIRECT"
+        },
+        {
+          "file": "qingtingfm",
+          "line": 8,
+          "reason": "ads attribute",
+          "rule": "DOMAIN-SUFFIX,ad.qingting.fm,DIRECT"
+        },
+        {
+          "file": "qingtingfm",
+          "line": 9,
+          "reason": "ads attribute",
+          "rule": "DOMAIN-SUFFIX,ad.qtfm.cn,DIRECT"
+        },
+        {
+          "file": "qingtingfm",
+          "line": 10,
+          "reason": "ads attribute",
+          "rule": "DOMAIN-SUFFIX,adlaunch.qingting.fm,DIRECT"
+        },
+        {
+          "file": "qingtingfm",
+          "line": 11,
+          "reason": "ads attribute",
+          "rule": "DOMAIN-SUFFIX,adlaunch.qtfm.cn,DIRECT"
         },
         {
           "file": "shuqi",
@@ -27155,8 +27192,8 @@
       ]
     },
     "china": {
-      "raw_count": 9192,
-      "retained_count": 8212,
+      "raw_count": 9199,
+      "retained_count": 8213,
       "rules": [
         "DOMAIN-SUFFIX,alibaba,DIRECT",
         "DOMAIN-SUFFIX,alipay,DIRECT",
@@ -28097,6 +28134,7 @@
         "DOMAIN-SUFFIX,quehu.com,DIRECT",
         "DOMAIN-SUFFIX,wtzw.com,DIRECT",
         "DOMAIN-SUFFIX,qingting.fm,DIRECT",
+        "DOMAIN-SUFFIX,qingtingfm.com,DIRECT",
         "DOMAIN-SUFFIX,qtfm.cn,DIRECT",
         "DOMAIN-SUFFIX,13a.com,DIRECT",
         "DOMAIN-SUFFIX,natfrp.com,DIRECT",
@@ -35677,6 +35715,42 @@
           "line": 15,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,g3.letv.com,DIRECT"
+        },
+        {
+          "file": "qingtingfm",
+          "line": 6,
+          "reason": "ads attribute",
+          "rule": "DOMAIN-SUFFIX,ad-cdn.qingting.fm,DIRECT"
+        },
+        {
+          "file": "qingtingfm",
+          "line": 7,
+          "reason": "ads attribute",
+          "rule": "DOMAIN-SUFFIX,ad-cdn.qtfm.cn,DIRECT"
+        },
+        {
+          "file": "qingtingfm",
+          "line": 8,
+          "reason": "ads attribute",
+          "rule": "DOMAIN-SUFFIX,ad.qingting.fm,DIRECT"
+        },
+        {
+          "file": "qingtingfm",
+          "line": 9,
+          "reason": "ads attribute",
+          "rule": "DOMAIN-SUFFIX,ad.qtfm.cn,DIRECT"
+        },
+        {
+          "file": "qingtingfm",
+          "line": 10,
+          "reason": "ads attribute",
+          "rule": "DOMAIN-SUFFIX,adlaunch.qingting.fm,DIRECT"
+        },
+        {
+          "file": "qingtingfm",
+          "line": 11,
+          "reason": "ads attribute",
+          "rule": "DOMAIN-SUFFIX,adlaunch.qtfm.cn,DIRECT"
         },
         {
           "file": "shuqi",

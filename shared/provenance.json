@@ -80153,6 +80153,13 @@
       "origins": [
         "china"
       ],
+      "rule": "DOMAIN-SUFFIX,qingtingfm.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
       "rule": "DOMAIN-SUFFIX,qtfm.cn,DIRECT"
     },
     {
@@ -211086,6 +211093,13 @@
       "origins": [
         "china"
       ],
+      "rule": "DOMAIN-SUFFIX,qingtingfm.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
       "rule": "DOMAIN-SUFFIX,qtfm.cn,DIRECT"
     },
     {
@@ -342013,6 +342027,13 @@
         "china"
       ],
       "rule": "DOMAIN-SUFFIX,qingting.fm,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,qingtingfm.com,DIRECT"
     },
     {
       "category": "china",
