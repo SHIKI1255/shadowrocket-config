@@ -1090,6 +1090,14 @@
         "gemini",
         "google"
       ],
+      "rule": "DOMAIN,alkalicore-pa.clients.google.com,PROXY"
+    },
+    {
+      "category": "gemini",
+      "origins": [
+        "gemini",
+        "google"
+      ],
       "rule": "DOMAIN,alkalicore-pa.clients6.google.com,PROXY"
     },
     {
@@ -1098,7 +1106,23 @@
         "gemini",
         "google"
       ],
+      "rule": "DOMAIN,alkalimakersuite-pa.clients.google.com,PROXY"
+    },
+    {
+      "category": "gemini",
+      "origins": [
+        "gemini",
+        "google"
+      ],
       "rule": "DOMAIN,alkalimakersuite-pa.clients6.google.com,PROXY"
+    },
+    {
+      "category": "gemini",
+      "origins": [
+        "gemini",
+        "google"
+      ],
+      "rule": "DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com,PROXY"
     },
     {
       "category": "gemini",
@@ -1355,6 +1379,22 @@
         "gemini",
         "google"
       ],
+      "rule": "DOMAIN,aicode.clients.google.com,PROXY"
+    },
+    {
+      "category": "gemini",
+      "origins": [
+        "gemini",
+        "google"
+      ],
+      "rule": "DOMAIN,aicode.clients6.google.com,PROXY"
+    },
+    {
+      "category": "gemini",
+      "origins": [
+        "gemini",
+        "google"
+      ],
       "rule": "DOMAIN-SUFFIX,aicode.googleapis.com,PROXY"
     },
     {
@@ -1403,7 +1443,23 @@
         "gemini",
         "google"
       ],
+      "rule": "DOMAIN,antigravity.static.usercontent.goog,PROXY"
+    },
+    {
+      "category": "gemini",
+      "origins": [
+        "gemini",
+        "google"
+      ],
       "rule": "DOMAIN-SUFFIX,antigravity.google,PROXY"
+    },
+    {
+      "category": "gemini",
+      "origins": [
+        "gemini",
+        "google"
+      ],
+      "rule": "DOMAIN-SUFFIX,antigravity.google.com,PROXY"
     },
     {
       "category": "gemini",
@@ -56207,7 +56263,8 @@
     {
       "category": "proxy",
       "origins": [
-        "proxy"
+        "proxy",
+        "proxy_v2fly"
       ],
       "rule": "DOMAIN-SUFFIX,sf.net,PROXY"
     },
@@ -70550,6 +70607,27 @@
         "proxy_v2fly"
       ],
       "rule": "DOMAIN-SUFFIX,sentry-cdn.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,sourceforge.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,sourceforge.net,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,fsdn.com,PROXY"
     },
     {
       "category": "proxy",
@@ -131946,6 +132024,14 @@
         "gemini",
         "google"
       ],
+      "rule": "DOMAIN,alkalicore-pa.clients.google.com,PROXY"
+    },
+    {
+      "category": "gemini",
+      "origins": [
+        "gemini",
+        "google"
+      ],
       "rule": "DOMAIN,alkalicore-pa.clients6.google.com,PROXY"
     },
     {
@@ -131954,7 +132040,23 @@
         "gemini",
         "google"
       ],
+      "rule": "DOMAIN,alkalimakersuite-pa.clients.google.com,PROXY"
+    },
+    {
+      "category": "gemini",
+      "origins": [
+        "gemini",
+        "google"
+      ],
       "rule": "DOMAIN,alkalimakersuite-pa.clients6.google.com,PROXY"
+    },
+    {
+      "category": "gemini",
+      "origins": [
+        "gemini",
+        "google"
+      ],
+      "rule": "DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com,PROXY"
     },
     {
       "category": "gemini",
@@ -132211,6 +132313,22 @@
         "gemini",
         "google"
       ],
+      "rule": "DOMAIN,aicode.clients.google.com,PROXY"
+    },
+    {
+      "category": "gemini",
+      "origins": [
+        "gemini",
+        "google"
+      ],
+      "rule": "DOMAIN,aicode.clients6.google.com,PROXY"
+    },
+    {
+      "category": "gemini",
+      "origins": [
+        "gemini",
+        "google"
+      ],
       "rule": "DOMAIN-SUFFIX,aicode.googleapis.com,PROXY"
     },
     {
@@ -132259,7 +132377,23 @@
         "gemini",
         "google"
       ],
+      "rule": "DOMAIN,antigravity.static.usercontent.goog,PROXY"
+    },
+    {
+      "category": "gemini",
+      "origins": [
+        "gemini",
+        "google"
+      ],
       "rule": "DOMAIN-SUFFIX,antigravity.google,PROXY"
+    },
+    {
+      "category": "gemini",
+      "origins": [
+        "gemini",
+        "google"
+      ],
+      "rule": "DOMAIN-SUFFIX,antigravity.google.com,PROXY"
     },
     {
       "category": "gemini",
@@ -187077,7 +187211,8 @@
     {
       "category": "proxy",
       "origins": [
-        "proxy"
+        "proxy",
+        "proxy_v2fly"
       ],
       "rule": "DOMAIN-SUFFIX,sf.net,PROXY"
     },
@@ -201420,6 +201555,27 @@
         "proxy_v2fly"
       ],
       "rule": "DOMAIN-SUFFIX,sentry-cdn.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,sourceforge.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,sourceforge.net,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,fsdn.com,PROXY"
     },
     {
       "category": "proxy",
@@ -262816,6 +262972,14 @@
         "gemini",
         "google"
       ],
+      "rule": "DOMAIN,alkalicore-pa.clients.google.com,PROXY"
+    },
+    {
+      "category": "gemini",
+      "origins": [
+        "gemini",
+        "google"
+      ],
       "rule": "DOMAIN,alkalicore-pa.clients6.google.com,PROXY"
     },
     {
@@ -262824,7 +262988,23 @@
         "gemini",
         "google"
       ],
+      "rule": "DOMAIN,alkalimakersuite-pa.clients.google.com,PROXY"
+    },
+    {
+      "category": "gemini",
+      "origins": [
+        "gemini",
+        "google"
+      ],
       "rule": "DOMAIN,alkalimakersuite-pa.clients6.google.com,PROXY"
+    },
+    {
+      "category": "gemini",
+      "origins": [
+        "gemini",
+        "google"
+      ],
+      "rule": "DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com,PROXY"
     },
     {
       "category": "gemini",
@@ -263081,6 +263261,22 @@
         "gemini",
         "google"
       ],
+      "rule": "DOMAIN,aicode.clients.google.com,PROXY"
+    },
+    {
+      "category": "gemini",
+      "origins": [
+        "gemini",
+        "google"
+      ],
+      "rule": "DOMAIN,aicode.clients6.google.com,PROXY"
+    },
+    {
+      "category": "gemini",
+      "origins": [
+        "gemini",
+        "google"
+      ],
       "rule": "DOMAIN-SUFFIX,aicode.googleapis.com,PROXY"
     },
     {
@@ -263129,7 +263325,23 @@
         "gemini",
         "google"
       ],
+      "rule": "DOMAIN,antigravity.static.usercontent.goog,PROXY"
+    },
+    {
+      "category": "gemini",
+      "origins": [
+        "gemini",
+        "google"
+      ],
       "rule": "DOMAIN-SUFFIX,antigravity.google,PROXY"
+    },
+    {
+      "category": "gemini",
+      "origins": [
+        "gemini",
+        "google"
+      ],
+      "rule": "DOMAIN-SUFFIX,antigravity.google.com,PROXY"
     },
     {
       "category": "gemini",
@@ -317947,7 +318159,8 @@
     {
       "category": "proxy",
       "origins": [
-        "proxy"
+        "proxy",
+        "proxy_v2fly"
       ],
       "rule": "DOMAIN-SUFFIX,sf.net,PROXY"
     },
@@ -332290,6 +332503,27 @@
         "proxy_v2fly"
       ],
       "rule": "DOMAIN-SUFFIX,sentry-cdn.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,sourceforge.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,sourceforge.net,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,fsdn.com,PROXY"
     },
     {
       "category": "proxy",
