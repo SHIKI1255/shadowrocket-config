@@ -1486,6 +1486,15 @@
       "rule": "DOMAIN-SUFFIX,gemma.ai,PROXY"
     },
     {
+      "category": "gemini",
+      "origins": [
+        "gemini",
+        "google",
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,g.ai,PROXY"
+    },
+    {
       "category": "xai",
       "origins": [
         "xai",
@@ -10155,6 +10164,14 @@
         "proxy_v2fly"
       ],
       "rule": "DOMAIN-SUFFIX,youtu.be,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,youtube-3rd-party.com,PROXY"
     },
     {
       "category": "google",
@@ -44580,13 +44597,6 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,g-queen.com,PROXY"
-    },
-    {
-      "category": "proxy",
-      "origins": [
-        "proxy"
-      ],
-      "rule": "DOMAIN-SUFFIX,g.ai,PROXY"
     },
     {
       "category": "proxy",
@@ -102316,13 +102326,6 @@
       "origins": [
         "china"
       ],
-      "rule": "DOMAIN-SUFFIX,alicloudccp.com,DIRECT"
-    },
-    {
-      "category": "china",
-      "origins": [
-        "china"
-      ],
       "rule": "DOMAIN-SUFFIX,alipan.com,DIRECT"
     },
     {
@@ -105404,6 +105407,13 @@
         "china"
       ],
       "rule": "DOMAIN-SUFFIX,alicloudapi.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,alicloudccp.com,DIRECT"
     },
     {
       "category": "china",
@@ -124094,13 +124104,6 @@
         "china"
       ],
       "rule": "DOMAIN-SUFFIX,8m2.net,DIRECT"
-    },
-    {
-      "category": "china",
-      "origins": [
-        "china"
-      ],
-      "rule": "DOMAIN-SUFFIX,900.la,DIRECT"
     },
     {
       "category": "china",
@@ -132420,6 +132423,15 @@
       "rule": "DOMAIN-SUFFIX,gemma.ai,PROXY"
     },
     {
+      "category": "gemini",
+      "origins": [
+        "gemini",
+        "google",
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,g.ai,PROXY"
+    },
+    {
       "category": "xai",
       "origins": [
         "xai",
@@ -141089,6 +141101,14 @@
         "proxy_v2fly"
       ],
       "rule": "DOMAIN-SUFFIX,youtu.be,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,youtube-3rd-party.com,PROXY"
     },
     {
       "category": "google",
@@ -175528,13 +175548,6 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,g-queen.com,PROXY"
-    },
-    {
-      "category": "proxy",
-      "origins": [
-        "proxy"
-      ],
-      "rule": "DOMAIN-SUFFIX,g.ai,PROXY"
     },
     {
       "category": "proxy",
@@ -233264,13 +233277,6 @@
       "origins": [
         "china"
       ],
-      "rule": "DOMAIN-SUFFIX,alicloudccp.com,DIRECT"
-    },
-    {
-      "category": "china",
-      "origins": [
-        "china"
-      ],
       "rule": "DOMAIN-SUFFIX,alipan.com,DIRECT"
     },
     {
@@ -236352,6 +236358,13 @@
         "china"
       ],
       "rule": "DOMAIN-SUFFIX,alicloudapi.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,alicloudccp.com,DIRECT"
     },
     {
       "category": "china",
@@ -255042,13 +255055,6 @@
         "china"
       ],
       "rule": "DOMAIN-SUFFIX,8m2.net,DIRECT"
-    },
-    {
-      "category": "china",
-      "origins": [
-        "china"
-      ],
-      "rule": "DOMAIN-SUFFIX,900.la,DIRECT"
     },
     {
       "category": "china",
@@ -263368,6 +263374,15 @@
       "rule": "DOMAIN-SUFFIX,gemma.ai,PROXY"
     },
     {
+      "category": "gemini",
+      "origins": [
+        "gemini",
+        "google",
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,g.ai,PROXY"
+    },
+    {
       "category": "xai",
       "origins": [
         "xai",
@@ -272037,6 +272052,14 @@
         "proxy_v2fly"
       ],
       "rule": "DOMAIN-SUFFIX,youtu.be,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,youtube-3rd-party.com,PROXY"
     },
     {
       "category": "google",
@@ -306476,13 +306499,6 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,g-queen.com,PROXY"
-    },
-    {
-      "category": "proxy",
-      "origins": [
-        "proxy"
-      ],
-      "rule": "DOMAIN-SUFFIX,g.ai,PROXY"
     },
     {
       "category": "proxy",
@@ -364212,13 +364228,6 @@
       "origins": [
         "china"
       ],
-      "rule": "DOMAIN-SUFFIX,alicloudccp.com,DIRECT"
-    },
-    {
-      "category": "china",
-      "origins": [
-        "china"
-      ],
       "rule": "DOMAIN-SUFFIX,alipan.com,DIRECT"
     },
     {
@@ -367300,6 +367309,13 @@
         "china"
       ],
       "rule": "DOMAIN-SUFFIX,alicloudapi.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,alicloudccp.com,DIRECT"
     },
     {
       "category": "china",
@@ -385990,13 +386006,6 @@
         "china"
       ],
       "rule": "DOMAIN-SUFFIX,8m2.net,DIRECT"
-    },
-    {
-      "category": "china",
-      "origins": [
-        "china"
-      ],
-      "rule": "DOMAIN-SUFFIX,900.la,DIRECT"
     },
     {
       "category": "china",
