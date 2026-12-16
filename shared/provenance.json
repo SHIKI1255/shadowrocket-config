@@ -794,6 +794,13 @@
       "origins": [
         "openai"
       ],
+      "rule": "DOMAIN-SUFFIX,openaifoundation.org,PROXY"
+    },
+    {
+      "category": "openai",
+      "origins": [
+        "openai"
+      ],
       "rule": "DOMAIN-SUFFIX,openaimerge.com,PROXY"
     },
     {
@@ -75446,6 +75453,13 @@
       "origins": [
         "china"
       ],
+      "rule": "DOMAIN-SUFFIX,moark.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
       "rule": "DOMAIN-SUFFIX,oschina.net,DIRECT"
     },
     {
@@ -101066,6 +101080,13 @@
       "origins": [
         "china"
       ],
+      "rule": "DOMAIN-SUFFIX,appmiaoda.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
       "rule": "DOMAIN-SUFFIX,miaoda.cn,DIRECT"
     },
     {
@@ -101305,6 +101326,13 @@
         "china"
       ],
       "rule": "DOMAIN-SUFFIX,klingai.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,tabbit.com,DIRECT"
     },
     {
       "category": "china",
@@ -131731,6 +131759,13 @@
       "origins": [
         "openai"
       ],
+      "rule": "DOMAIN-SUFFIX,openaifoundation.org,PROXY"
+    },
+    {
+      "category": "openai",
+      "origins": [
+        "openai"
+      ],
       "rule": "DOMAIN-SUFFIX,openaimerge.com,PROXY"
     },
     {
@@ -206397,6 +206432,13 @@
       "origins": [
         "china"
       ],
+      "rule": "DOMAIN-SUFFIX,moark.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
       "rule": "DOMAIN-SUFFIX,oschina.net,DIRECT"
     },
     {
@@ -232017,6 +232059,13 @@
       "origins": [
         "china"
       ],
+      "rule": "DOMAIN-SUFFIX,appmiaoda.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
       "rule": "DOMAIN-SUFFIX,miaoda.cn,DIRECT"
     },
     {
@@ -232256,6 +232305,13 @@
         "china"
       ],
       "rule": "DOMAIN-SUFFIX,klingai.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,tabbit.com,DIRECT"
     },
     {
       "category": "china",
@@ -262682,6 +262738,13 @@
       "origins": [
         "openai"
       ],
+      "rule": "DOMAIN-SUFFIX,openaifoundation.org,PROXY"
+    },
+    {
+      "category": "openai",
+      "origins": [
+        "openai"
+      ],
       "rule": "DOMAIN-SUFFIX,openaimerge.com,PROXY"
     },
     {
@@ -337348,6 +337411,13 @@
       "origins": [
         "china"
       ],
+      "rule": "DOMAIN-SUFFIX,moark.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
       "rule": "DOMAIN-SUFFIX,oschina.net,DIRECT"
     },
     {
@@ -362968,6 +363038,13 @@
       "origins": [
         "china"
       ],
+      "rule": "DOMAIN-SUFFIX,appmiaoda.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
       "rule": "DOMAIN-SUFFIX,miaoda.cn,DIRECT"
     },
     {
@@ -363207,6 +363284,13 @@
         "china"
       ],
       "rule": "DOMAIN-SUFFIX,klingai.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,tabbit.com,DIRECT"
     },
     {
       "category": "china",

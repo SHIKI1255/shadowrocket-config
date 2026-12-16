@@ -1821,8 +1821,8 @@
       ]
     },
     "china": {
-      "raw_count": 9196,
-      "retained_count": 8212,
+      "raw_count": 9199,
+      "retained_count": 8215,
       "rules": [
         "DOMAIN-SUFFIX,alibaba,DIRECT",
         "DOMAIN-SUFFIX,alipay,DIRECT",
@@ -2039,6 +2039,7 @@
         "DOMAIN-SUFFIX,gitee.com,DIRECT",
         "DOMAIN-SUFFIX,gitee.io,DIRECT",
         "DOMAIN-SUFFIX,giteeusercontent.com,DIRECT",
+        "DOMAIN-SUFFIX,moark.com,DIRECT",
         "DOMAIN-SUFFIX,oschina.net,DIRECT",
         "DOMAIN-SUFFIX,pgyer.com,DIRECT",
         "DOMAIN-SUFFIX,tracup.com,DIRECT",
@@ -5749,6 +5750,7 @@
         "DOMAIN-SUFFIX,sleeplesshorizon.cn,DIRECT",
         "DOMAIN-SUFFIX,yiyan.baidu.com,DIRECT",
         "DOMAIN-SUFFIX,dumate.cn,DIRECT",
+        "DOMAIN-SUFFIX,appmiaoda.com,DIRECT",
         "DOMAIN-SUFFIX,miaoda.cn,DIRECT",
         "DOMAIN-SUFFIX,mcpworld.com,DIRECT",
         "DOMAIN-SUFFIX,tiangong.cn,DIRECT",
@@ -5784,6 +5786,7 @@
         "DOMAIN-SUFFIX,kechuangai.com,DIRECT",
         "DOMAIN-SUFFIX,kling-ai.com,DIRECT",
         "DOMAIN-SUFFIX,klingai.com,DIRECT",
+        "DOMAIN-SUFFIX,tabbit.com,DIRECT",
         "DOMAIN-SUFFIX,meta.law,DIRECT",
         "DOMAIN-SUFFIX,metaso.cn,DIRECT",
         "DOMAIN-SUFFIX,xiezuocat.com,DIRECT",
@@ -16621,8 +16624,8 @@
       ]
     },
     "openai": {
-      "raw_count": 29,
-      "retained_count": 23,
+      "raw_count": 30,
+      "retained_count": 24,
       "rules": [
         "DOMAIN-SUFFIX,chat.com,PROXY",
         "DOMAIN-SUFFIX,chatgpt.com,PROXY",
@@ -16633,6 +16636,7 @@
         "DOMAIN-SUFFIX,oaiusercontent.com,PROXY",
         "DOMAIN-SUFFIX,openai.com,PROXY",
         "DOMAIN-SUFFIX,openai.org,PROXY",
+        "DOMAIN-SUFFIX,openaifoundation.org,PROXY",
         "DOMAIN-SUFFIX,openaimerge.com,PROXY",
         "DOMAIN-SUFFIX,searchgpt.com,PROXY",
         "DOMAIN-SUFFIX,sora.com,PROXY",
@@ -16651,37 +16655,37 @@
       "skipped": [
         {
           "file": "openai",
-          "line": 26,
+          "line": 27,
           "reason": "ads attribute",
           "rule": "DOMAIN,browser-intake-datadoghq.com,PROXY"
         },
         {
           "file": "openai",
-          "line": 27,
+          "line": 28,
           "reason": "ads attribute",
           "rule": "DOMAIN,o207216.ingest.sentry.io,PROXY"
         },
         {
           "file": "openai",
-          "line": 28,
+          "line": 29,
           "reason": "ads attribute",
           "rule": "DOMAIN,o207216.ingest.us.sentry.io,PROXY"
         },
         {
           "file": "openai",
-          "line": 29,
+          "line": 30,
           "reason": "ads attribute",
           "rule": "DOMAIN,o33249.ingest.sentry.io,PROXY"
         },
         {
           "file": "openai",
-          "line": 30,
+          "line": 31,
           "reason": "ads attribute",
           "rule": "DOMAIN,o33249.ingest.us.sentry.io,PROXY"
         },
         {
           "file": "openai",
-          "line": 31,
+          "line": 32,
           "reason": "ads attribute",
           "rule": "DOMAIN,openai.qualtrics.com,PROXY"
         }
@@ -27203,8 +27207,8 @@
       ]
     },
     "china": {
-      "raw_count": 9196,
-      "retained_count": 8212,
+      "raw_count": 9199,
+      "retained_count": 8215,
       "rules": [
         "DOMAIN-SUFFIX,alibaba,DIRECT",
         "DOMAIN-SUFFIX,alipay,DIRECT",
@@ -27421,6 +27425,7 @@
         "DOMAIN-SUFFIX,gitee.com,DIRECT",
         "DOMAIN-SUFFIX,gitee.io,DIRECT",
         "DOMAIN-SUFFIX,giteeusercontent.com,DIRECT",
+        "DOMAIN-SUFFIX,moark.com,DIRECT",
         "DOMAIN-SUFFIX,oschina.net,DIRECT",
         "DOMAIN-SUFFIX,pgyer.com,DIRECT",
         "DOMAIN-SUFFIX,tracup.com,DIRECT",
@@ -31131,6 +31136,7 @@
         "DOMAIN-SUFFIX,sleeplesshorizon.cn,DIRECT",
         "DOMAIN-SUFFIX,yiyan.baidu.com,DIRECT",
         "DOMAIN-SUFFIX,dumate.cn,DIRECT",
+        "DOMAIN-SUFFIX,appmiaoda.com,DIRECT",
         "DOMAIN-SUFFIX,miaoda.cn,DIRECT",
         "DOMAIN-SUFFIX,mcpworld.com,DIRECT",
         "DOMAIN-SUFFIX,tiangong.cn,DIRECT",
@@ -31166,6 +31172,7 @@
         "DOMAIN-SUFFIX,kechuangai.com,DIRECT",
         "DOMAIN-SUFFIX,kling-ai.com,DIRECT",
         "DOMAIN-SUFFIX,klingai.com,DIRECT",
+        "DOMAIN-SUFFIX,tabbit.com,DIRECT",
         "DOMAIN-SUFFIX,meta.law,DIRECT",
         "DOMAIN-SUFFIX,metaso.cn,DIRECT",
         "DOMAIN-SUFFIX,xiezuocat.com,DIRECT",
@@ -42003,8 +42010,8 @@
       ]
     },
     "openai": {
-      "raw_count": 29,
-      "retained_count": 23,
+      "raw_count": 30,
+      "retained_count": 24,
       "rules": [
         "DOMAIN-SUFFIX,chat.com,PROXY",
         "DOMAIN-SUFFIX,chatgpt.com,PROXY",
@@ -42015,6 +42022,7 @@
         "DOMAIN-SUFFIX,oaiusercontent.com,PROXY",
         "DOMAIN-SUFFIX,openai.com,PROXY",
         "DOMAIN-SUFFIX,openai.org,PROXY",
+        "DOMAIN-SUFFIX,openaifoundation.org,PROXY",
         "DOMAIN-SUFFIX,openaimerge.com,PROXY",
         "DOMAIN-SUFFIX,searchgpt.com,PROXY",
         "DOMAIN-SUFFIX,sora.com,PROXY",
@@ -42033,37 +42041,37 @@
       "skipped": [
         {
           "file": "openai",
-          "line": 26,
+          "line": 27,
           "reason": "ads attribute",
           "rule": "DOMAIN,browser-intake-datadoghq.com,PROXY"
         },
         {
           "file": "openai",
-          "line": 27,
+          "line": 28,
           "reason": "ads attribute",
           "rule": "DOMAIN,o207216.ingest.sentry.io,PROXY"
         },
         {
           "file": "openai",
-          "line": 28,
+          "line": 29,
           "reason": "ads attribute",
           "rule": "DOMAIN,o207216.ingest.us.sentry.io,PROXY"
         },
         {
           "file": "openai",
-          "line": 29,
+          "line": 30,
           "reason": "ads attribute",
           "rule": "DOMAIN,o33249.ingest.sentry.io,PROXY"
         },
         {
           "file": "openai",
-          "line": 30,
+          "line": 31,
           "reason": "ads attribute",
           "rule": "DOMAIN,o33249.ingest.us.sentry.io,PROXY"
         },
         {
           "file": "openai",
-          "line": 31,
+          "line": 32,
           "reason": "ads attribute",
           "rule": "DOMAIN,openai.qualtrics.com,PROXY"
         }
