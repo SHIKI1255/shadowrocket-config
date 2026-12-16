@@ -2,15 +2,15 @@
   "files": {
     "licenses/metacubex.txt": {
       "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
-      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/4178770badecb1b349fbcd62c737e0d7a2079729/LICENSE"
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/186f22616674f61180fe3c604de71a78e9d5f506/LICENSE"
     },
     "licenses/v2fly.txt": {
       "sha256": "b9d84a22870d3f21c91a4c6e410c9cc51d00902f5233ad0c84011479244bf7d2",
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/0f8b3a25306836ebfe11e09bb056327ca24bf170/LICENSE"
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/fbb87d2f0aae61a10d7c06287e97bf3ef120f701/LICENSE"
     },
     "snapshots/sources/proxy.txt": {
       "sha256": "00b36d62c1d5bc774e02a22419be1e2a0b444d70487ec92d362a498551bb5544",
-      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/7f884e9a477d37cc3b913c72d71ad0e29da674d7/geo/geosite/gfw.list"
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/3408762a28175c204dc652cc48646518a26d084c/geo/geosite/gfw.list"
     },
     "snapshots/sources/telegram_ip.txt": {
       "sha256": "3ecd072cedf72eceee6961b18a51e37f905d5ce4a656a5d24cf5fea63e6ec651",
@@ -22,24 +22,24 @@
     },
     "snapshots/v2fly/data.json": {
       "sha256": "d9c75bd05b56752dc42ca2d609bd29241e21c07ca22c3b30cba654cfb4543d7f",
-      "url": "https://codeload.github.com/v2fly/domain-list-community/tar.gz/0f8b3a25306836ebfe11e09bb056327ca24bf170"
+      "url": "https://codeload.github.com/v2fly/domain-list-community/tar.gz/fbb87d2f0aae61a10d7c06287e97bf3ef120f701"
     }
   },
   "repositories": {
     "metacubex": {
-      "commit": "7f884e9a477d37cc3b913c72d71ad0e29da674d7",
+      "commit": "3408762a28175c204dc652cc48646518a26d084c",
       "license": "GPL-3.0",
-      "license_commit": "4178770badecb1b349fbcd62c737e0d7a2079729",
+      "license_commit": "186f22616674f61180fe3c604de71a78e9d5f506",
       "license_ref": "master",
       "ref": "meta",
       "repo": "MetaCubeX/meta-rules-dat"
     },
     "v2fly": {
-      "commit": "0f8b3a25306836ebfe11e09bb056327ca24bf170",
+      "commit": "fbb87d2f0aae61a10d7c06287e97bf3ef120f701",
       "license": "MIT",
       "ref": "master",
       "repo": "v2fly/domain-list-community",
-      "tarball_sha256": "8535a3064876ca9f257cd1f5724e10b000f7b73ac043834ec23e607253bcac70"
+      "tarball_sha256": "4a1d0e4960db1d0ef0a5afe9c622fb8e1559227e8e11c86ccabac9f1d1ec9081"
     }
   },
   "schema_version": 3
