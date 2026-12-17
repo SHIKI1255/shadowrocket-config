@@ -2,7 +2,7 @@
   "bundle_sha256": "c921ae72dfb85141507199aa321b3464f9fadcb49f6c6a6883f2ffc4687a725c",
   "provenance_sha256": "9f03bca1497a32ee62816828707e0ff91b93c77a63382878bfea96311b75fd0b",
   "schema_version": 1,
-  "shared_version": "a369188157ab08e52b6c5d44aeb85f27ef12502535583048f3d57515cfd89a6e",
+  "shared_version": "cfe94d0a38c00f70499dfce78986cc55c1d8c2163750d252731e9cf38566f062",
   "source_files_sha256": {
     "shared/README.md": "edc5514f674f933d1aca7046f29a2432b9a6f52c696d0f6195a61277aed7b77b",
     "shared/__init__.py": "72d5697377f9b7450ac2fea5bdcdb23d3e38afff30e14470b8c403ccf5496540",
@@ -18,7 +18,7 @@
   },
   "upstreams": {
     "metacubex": {
-      "commit": "ab6b1e7b298350bc45f9cbcb318b98ea392749fe",
+      "commit": "76807ccacb0c5fa7fbaabd3653bd1b1071c7dc08",
       "license": "GPL-3.0",
       "license_commit": "d5c07fe6e90ce163e73b52e74e03965cf03b9f3a",
       "license_ref": "master",
