@@ -1,8 +1,8 @@
 {
   "clash": {
     "apple": {
-      "raw_count": 1708,
-      "retained_count": 1701,
+      "raw_count": 1710,
+      "retained_count": 1703,
       "rules": [
         "DOMAIN-SUFFIX,appleswift.com,DIRECT",
         "DOMAIN-SUFFIX,swift.org,DIRECT",
@@ -62,6 +62,7 @@
         "DOMAIN-SUFFIX,musickit.net,DIRECT",
         "DOMAIN-SUFFIX,wwwapplemusic.com,DIRECT",
         "DOMAIN-SUFFIX,music.apple.com,DIRECT",
+        "DOMAIN,amp-api-edge.media.apple.com,DIRECT",
         "DOMAIN,amp-api-edge.music.apple.com,DIRECT",
         "DOMAIN,amp-api.music.apple.com,DIRECT",
         "DOMAIN,js-cdn.music.apple.com,DIRECT",
@@ -835,6 +836,7 @@
         "DOMAIN,play.itunes.apple.com,DIRECT",
         "DOMAIN,podcasts.itunes.apple.com,DIRECT",
         "DOMAIN,radio.itunes.apple.com,DIRECT",
+        "DOMAIN,sandbox.itunes.apple.com,DIRECT",
         "DOMAIN,se-edge.itunes.apple.com,DIRECT",
         "DOMAIN,se2.itunes.apple.com,DIRECT",
         "DOMAIN,search.itunes.apple.com,DIRECT",
@@ -25387,8 +25389,8 @@
   "schema_version": 2,
   "shadowrocket": {
     "apple": {
-      "raw_count": 1708,
-      "retained_count": 1701,
+      "raw_count": 1710,
+      "retained_count": 1703,
       "rules": [
         "DOMAIN-SUFFIX,appleswift.com,DIRECT",
         "DOMAIN-SUFFIX,swift.org,DIRECT",
@@ -25448,6 +25450,7 @@
         "DOMAIN-SUFFIX,musickit.net,DIRECT",
         "DOMAIN-SUFFIX,wwwapplemusic.com,DIRECT",
         "DOMAIN-SUFFIX,music.apple.com,DIRECT",
+        "DOMAIN,amp-api-edge.media.apple.com,DIRECT",
         "DOMAIN,amp-api-edge.music.apple.com,DIRECT",
         "DOMAIN,amp-api.music.apple.com,DIRECT",
         "DOMAIN,js-cdn.music.apple.com,DIRECT",
@@ -26221,6 +26224,7 @@
         "DOMAIN,play.itunes.apple.com,DIRECT",
         "DOMAIN,podcasts.itunes.apple.com,DIRECT",
         "DOMAIN,radio.itunes.apple.com,DIRECT",
+        "DOMAIN,sandbox.itunes.apple.com,DIRECT",
         "DOMAIN,se-edge.itunes.apple.com,DIRECT",
         "DOMAIN,se2.itunes.apple.com,DIRECT",
         "DOMAIN,search.itunes.apple.com,DIRECT",

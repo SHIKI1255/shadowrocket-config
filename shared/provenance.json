@@ -18222,6 +18222,13 @@
       "origins": [
         "apple"
       ],
+      "rule": "DOMAIN,amp-api-edge.media.apple.com,DIRECT"
+    },
+    {
+      "category": "apple",
+      "origins": [
+        "apple"
+      ],
       "rule": "DOMAIN,amp-api-edge.music.apple.com,DIRECT"
     },
     {
@@ -23627,6 +23634,13 @@
         "apple"
       ],
       "rule": "DOMAIN,radio.itunes.apple.com,DIRECT"
+    },
+    {
+      "category": "apple",
+      "origins": [
+        "apple"
+      ],
+      "rule": "DOMAIN,sandbox.itunes.apple.com,DIRECT"
     },
     {
       "category": "apple",
@@ -149187,6 +149201,13 @@
       "origins": [
         "apple"
       ],
+      "rule": "DOMAIN,amp-api-edge.media.apple.com,DIRECT"
+    },
+    {
+      "category": "apple",
+      "origins": [
+        "apple"
+      ],
       "rule": "DOMAIN,amp-api-edge.music.apple.com,DIRECT"
     },
     {
@@ -154592,6 +154613,13 @@
         "apple"
       ],
       "rule": "DOMAIN,radio.itunes.apple.com,DIRECT"
+    },
+    {
+      "category": "apple",
+      "origins": [
+        "apple"
+      ],
+      "rule": "DOMAIN,sandbox.itunes.apple.com,DIRECT"
     },
     {
       "category": "apple",
@@ -280166,6 +280194,13 @@
       "origins": [
         "apple"
       ],
+      "rule": "DOMAIN,amp-api-edge.media.apple.com,DIRECT"
+    },
+    {
+      "category": "apple",
+      "origins": [
+        "apple"
+      ],
       "rule": "DOMAIN,amp-api-edge.music.apple.com,DIRECT"
     },
     {
@@ -285571,6 +285606,13 @@
         "apple"
       ],
       "rule": "DOMAIN,radio.itunes.apple.com,DIRECT"
+    },
+    {
+      "category": "apple",
+      "origins": [
+        "apple"
+      ],
+      "rule": "DOMAIN,sandbox.itunes.apple.com,DIRECT"
     },
     {
       "category": "apple",

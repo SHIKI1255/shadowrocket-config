@@ -6,7 +6,7 @@
     },
     "licenses/v2fly.txt": {
       "sha256": "b9d84a22870d3f21c91a4c6e410c9cc51d00902f5233ad0c84011479244bf7d2",
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/345470dac5b0f053cfa7733a93a8fc5858baed67/LICENSE"
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/a66d7331c93a0268eb9517b57ca288d1e05f9722/LICENSE"
     },
     "snapshots/sources/proxy.txt": {
       "sha256": "00b36d62c1d5bc774e02a22419be1e2a0b444d70487ec92d362a498551bb5544",
@@ -21,8 +21,8 @@
       "url": "https://openai.com/chatgpt-voice.json"
     },
     "snapshots/v2fly/data.json": {
-      "sha256": "7f19d1f25d73144ae9c74470fb610fd80d3719a199dc48c83ef995a8b46a02c9",
-      "url": "https://codeload.github.com/v2fly/domain-list-community/tar.gz/345470dac5b0f053cfa7733a93a8fc5858baed67"
+      "sha256": "2e0a6e081135e01d21bd6c9b2354c60a48d66289bb988153dd4ee623f167bb97",
+      "url": "https://codeload.github.com/v2fly/domain-list-community/tar.gz/a66d7331c93a0268eb9517b57ca288d1e05f9722"
     }
   },
   "repositories": {
@@ -35,11 +35,11 @@
       "repo": "MetaCubeX/meta-rules-dat"
     },
     "v2fly": {
-      "commit": "345470dac5b0f053cfa7733a93a8fc5858baed67",
+      "commit": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
       "license": "MIT",
       "ref": "master",
       "repo": "v2fly/domain-list-community",
-      "tarball_sha256": "6bb38c4239d9362d8927773a093645547dc9314944b827fbe48c74ced7f21cde"
+      "tarball_sha256": "40ecbabf903b271a9c79eacdcd7573c4cee30c2804beb93268c16430ee549a51"
     }
   },
   "schema_version": 3

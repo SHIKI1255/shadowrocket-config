@@ -1,8 +1,8 @@
 {
-  "bundle_sha256": "c921ae72dfb85141507199aa321b3464f9fadcb49f6c6a6883f2ffc4687a725c",
-  "provenance_sha256": "9f03bca1497a32ee62816828707e0ff91b93c77a63382878bfea96311b75fd0b",
+  "bundle_sha256": "2923c1dafff59b61d7be426c7f2c26b9e3b0752edc9863ac9457379dbedc183e",
+  "provenance_sha256": "9b92e842dfc3abfb97534840f40cbdf4ec9f4b9f6eef3fc837040d3816fdef0b",
   "schema_version": 1,
-  "shared_version": "cfe94d0a38c00f70499dfce78986cc55c1d8c2163750d252731e9cf38566f062",
+  "shared_version": "e1632c903d20896ee177edad02385e27af42ad24dcf92b27f109a1b9737befe2",
   "source_files_sha256": {
     "shared/README.md": "edc5514f674f933d1aca7046f29a2432b9a6f52c696d0f6195a61277aed7b77b",
     "shared/__init__.py": "72d5697377f9b7450ac2fea5bdcdb23d3e38afff30e14470b8c403ccf5496540",
@@ -26,11 +26,11 @@
       "repo": "MetaCubeX/meta-rules-dat"
     },
     "v2fly": {
-      "commit": "345470dac5b0f053cfa7733a93a8fc5858baed67",
+      "commit": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
       "license": "MIT",
       "ref": "master",
       "repo": "v2fly/domain-list-community",
-      "tarball_sha256": "6bb38c4239d9362d8927773a093645547dc9314944b827fbe48c74ced7f21cde"
+      "tarball_sha256": "40ecbabf903b271a9c79eacdcd7573c4cee30c2804beb93268c16430ee549a51"
     }
   }
 }

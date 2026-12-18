@@ -253,6 +253,11 @@
     {
       "category": "apple",
       "earlier": "DOMAIN-SUFFIX,itunes.apple.com,DIRECT",
+      "rule": "DOMAIN,sandbox.itunes.apple.com,DIRECT"
+    },
+    {
+      "category": "apple",
+      "earlier": "DOMAIN-SUFFIX,itunes.apple.com,DIRECT",
       "rule": "DOMAIN,se-edge.itunes.apple.com,DIRECT"
     },
     {
@@ -10855,6 +10860,11 @@
     {
       "category": "apple",
       "earlier": "DOMAIN-SUFFIX,itunes.apple.com,DIRECT",
+      "rule": "DOMAIN,sandbox.itunes.apple.com,DIRECT"
+    },
+    {
+      "category": "apple",
+      "earlier": "DOMAIN-SUFFIX,itunes.apple.com,DIRECT",
       "rule": "DOMAIN,se-edge.itunes.apple.com,DIRECT"
     },
     {
@@ -21453,6 +21463,11 @@
       "category": "apple",
       "earlier": "DOMAIN-SUFFIX,itunes.apple.com,DIRECT",
       "rule": "DOMAIN,radio.itunes.apple.com,DIRECT"
+    },
+    {
+      "category": "apple",
+      "earlier": "DOMAIN-SUFFIX,itunes.apple.com,DIRECT",
+      "rule": "DOMAIN,sandbox.itunes.apple.com,DIRECT"
     },
     {
       "category": "apple",
