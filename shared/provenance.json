@@ -35330,7 +35330,7 @@
       "origins": [
         "proxy"
       ],
-      "rule": "DOMAIN-SUFFIX,poskotanews.com,PROXY"
+      "rule": "DOMAIN-SUFFIX,slacker.com,PROXY"
     },
     {
       "category": "proxy",
@@ -37300,7 +37300,7 @@
       "origins": [
         "proxy"
       ],
-      "rule": "DOMAIN-SUFFIX,assembla.com,PROXY"
+      "rule": "DOMAIN-SUFFIX,kichiku-doujinko.com,PROXY"
     },
     {
       "category": "proxy",
@@ -39076,7 +39076,7 @@
       "origins": [
         "proxy"
       ],
-      "rule": "DOMAIN-SUFFIX,kichiku-doujinko.com,PROXY"
+      "rule": "DOMAIN-SUFFIX,buygpt.pro,PROXY"
     },
     {
       "category": "proxy",
@@ -42564,6 +42564,13 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,efukt.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,ehgt.org,PROXY"
     },
     {
       "category": "proxy",
@@ -48410,6 +48417,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,itsacg.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,itshidden.com,PROXY"
     },
     {
@@ -49085,21 +49099,21 @@
       "origins": [
         "proxy"
       ],
-      "rule": "DOMAIN-SUFFIX,buygpt.pro,PROXY"
+      "rule": "DOMAIN-SUFFIX,assembla.com,PROXY"
     },
     {
       "category": "proxy",
       "origins": [
         "proxy"
       ],
-      "rule": "DOMAIN-SUFFIX,0rz.tw,PROXY"
+      "rule": "DOMAIN-SUFFIX,tigerbbs.com,PROXY"
     },
     {
       "category": "proxy",
       "origins": [
         "proxy"
       ],
-      "rule": "DOMAIN-SUFFIX,nytcn.me,PROXY"
+      "rule": "DOMAIN-SUFFIX,pandora.com,PROXY"
     },
     {
       "category": "proxy",
@@ -52353,6 +52367,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,nhentai.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,nhentai.net,PROXY"
     },
     {
@@ -52796,7 +52817,7 @@
       "origins": [
         "proxy"
       ],
-      "rule": "DOMAIN-SUFFIX,killwall.com,PROXY"
+      "rule": "DOMAIN-SUFFIX,nytcn.me,PROXY"
     },
     {
       "category": "proxy",
@@ -53068,7 +53089,8 @@
     {
       "category": "proxy",
       "origins": [
-        "proxy"
+        "proxy",
+        "proxy_v2fly"
       ],
       "rule": "DOMAIN-SUFFIX,vercel.app,PROXY"
     },
@@ -53511,7 +53533,7 @@
       "origins": [
         "proxy"
       ],
-      "rule": "DOMAIN-SUFFIX,pandora.com,PROXY"
+      "rule": "DOMAIN-SUFFIX,killwall.com,PROXY"
     },
     {
       "category": "proxy",
@@ -54395,7 +54417,7 @@
       "origins": [
         "proxy"
       ],
-      "rule": "DOMAIN-SUFFIX,000webhost.com,PROXY"
+      "rule": "DOMAIN-SUFFIX,poskotanews.com,PROXY"
     },
     {
       "category": "proxy",
@@ -56781,7 +56803,7 @@
       "origins": [
         "proxy"
       ],
-      "rule": "DOMAIN-SUFFIX,slacker.com,PROXY"
+      "rule": "DOMAIN-SUFFIX,0rz.tw,PROXY"
     },
     {
       "category": "proxy",
@@ -59095,7 +59117,7 @@
       "origins": [
         "proxy"
       ],
-      "rule": "DOMAIN-SUFFIX,tigerbbs.com,PROXY"
+      "rule": "DOMAIN-SUFFIX,000webhost.com,PROXY"
     },
     {
       "category": "proxy",
@@ -71071,6 +71093,223 @@
       "origins": [
         "proxy_v2fly"
       ],
+      "rule": "DOMAIN-SUFFIX,ai-sdk.dev,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,err.sh,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,hyper.is,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,nextjs.org,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,now.sh,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,skills.sh,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,static.fun,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,title.sh,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,turborepo.dev,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,turborepo.org,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,vercel-dns.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,vercel-insights.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,vercel-status.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,vercel-storage.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,vercel.blog,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,vercel.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,vercel.dev,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,vercel.events,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,vercel.live,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,vercel.pub,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,vercel.sh,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,vercel.store,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,zeit-world.co.uk,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,zeit-world.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,zeit-world.net,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,zeit-world.org,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,zeit.co,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,zeit.sh,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,zeitworld.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,v0.app,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,v0.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
       "rule": "DOMAIN-SUFFIX,webflow-ext.com,PROXY"
     },
     {
@@ -71807,6 +72046,13 @@
         "proxy_v2fly"
       ],
       "rule": "DOMAIN-SUFFIX,scoop.sh,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,shadcn.com,PROXY"
     },
     {
       "category": "proxy",
@@ -104420,6 +104666,20 @@
         "china"
       ],
       "rule": "DOMAIN-SUFFIX,finclip.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,flashcat.cloud,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,flashduty.com,DIRECT"
     },
     {
       "category": "china",
@@ -166330,7 +166590,7 @@
       "origins": [
         "proxy"
       ],
-      "rule": "DOMAIN-SUFFIX,poskotanews.com,PROXY"
+      "rule": "DOMAIN-SUFFIX,slacker.com,PROXY"
     },
     {
       "category": "proxy",
@@ -168300,7 +168560,7 @@
       "origins": [
         "proxy"
       ],
-      "rule": "DOMAIN-SUFFIX,assembla.com,PROXY"
+      "rule": "DOMAIN-SUFFIX,kichiku-doujinko.com,PROXY"
     },
     {
       "category": "proxy",
@@ -170076,7 +170336,7 @@
       "origins": [
         "proxy"
       ],
-      "rule": "DOMAIN-SUFFIX,kichiku-doujinko.com,PROXY"
+      "rule": "DOMAIN-SUFFIX,buygpt.pro,PROXY"
     },
     {
       "category": "proxy",
@@ -173564,6 +173824,13 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,efukt.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,ehgt.org,PROXY"
     },
     {
       "category": "proxy",
@@ -179410,6 +179677,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,itsacg.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,itshidden.com,PROXY"
     },
     {
@@ -180085,21 +180359,21 @@
       "origins": [
         "proxy"
       ],
-      "rule": "DOMAIN-SUFFIX,buygpt.pro,PROXY"
+      "rule": "DOMAIN-SUFFIX,assembla.com,PROXY"
     },
     {
       "category": "proxy",
       "origins": [
         "proxy"
       ],
-      "rule": "DOMAIN-SUFFIX,0rz.tw,PROXY"
+      "rule": "DOMAIN-SUFFIX,tigerbbs.com,PROXY"
     },
     {
       "category": "proxy",
       "origins": [
         "proxy"
       ],
-      "rule": "DOMAIN-SUFFIX,nytcn.me,PROXY"
+      "rule": "DOMAIN-SUFFIX,pandora.com,PROXY"
     },
     {
       "category": "proxy",
@@ -183353,6 +183627,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,nhentai.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,nhentai.net,PROXY"
     },
     {
@@ -183796,7 +184077,7 @@
       "origins": [
         "proxy"
       ],
-      "rule": "DOMAIN-SUFFIX,killwall.com,PROXY"
+      "rule": "DOMAIN-SUFFIX,nytcn.me,PROXY"
     },
     {
       "category": "proxy",
@@ -184068,7 +184349,8 @@
     {
       "category": "proxy",
       "origins": [
-        "proxy"
+        "proxy",
+        "proxy_v2fly"
       ],
       "rule": "DOMAIN-SUFFIX,vercel.app,PROXY"
     },
@@ -184511,7 +184793,7 @@
       "origins": [
         "proxy"
       ],
-      "rule": "DOMAIN-SUFFIX,pandora.com,PROXY"
+      "rule": "DOMAIN-SUFFIX,killwall.com,PROXY"
     },
     {
       "category": "proxy",
@@ -185395,7 +185677,7 @@
       "origins": [
         "proxy"
       ],
-      "rule": "DOMAIN-SUFFIX,000webhost.com,PROXY"
+      "rule": "DOMAIN-SUFFIX,poskotanews.com,PROXY"
     },
     {
       "category": "proxy",
@@ -187781,7 +188063,7 @@
       "origins": [
         "proxy"
       ],
-      "rule": "DOMAIN-SUFFIX,slacker.com,PROXY"
+      "rule": "DOMAIN-SUFFIX,0rz.tw,PROXY"
     },
     {
       "category": "proxy",
@@ -190095,7 +190377,7 @@
       "origins": [
         "proxy"
       ],
-      "rule": "DOMAIN-SUFFIX,tigerbbs.com,PROXY"
+      "rule": "DOMAIN-SUFFIX,000webhost.com,PROXY"
     },
     {
       "category": "proxy",
@@ -202071,6 +202353,223 @@
       "origins": [
         "proxy_v2fly"
       ],
+      "rule": "DOMAIN-SUFFIX,ai-sdk.dev,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,err.sh,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,hyper.is,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,nextjs.org,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,now.sh,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,skills.sh,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,static.fun,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,title.sh,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,turborepo.dev,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,turborepo.org,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,vercel-dns.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,vercel-insights.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,vercel-status.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,vercel-storage.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,vercel.blog,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,vercel.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,vercel.dev,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,vercel.events,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,vercel.live,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,vercel.pub,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,vercel.sh,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,vercel.store,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,zeit-world.co.uk,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,zeit-world.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,zeit-world.net,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,zeit-world.org,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,zeit.co,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,zeit.sh,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,zeitworld.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,v0.app,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,v0.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
       "rule": "DOMAIN-SUFFIX,webflow-ext.com,PROXY"
     },
     {
@@ -202807,6 +203306,13 @@
         "proxy_v2fly"
       ],
       "rule": "DOMAIN-SUFFIX,scoop.sh,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,shadcn.com,PROXY"
     },
     {
       "category": "proxy",
@@ -235420,6 +235926,20 @@
         "china"
       ],
       "rule": "DOMAIN-SUFFIX,finclip.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,flashcat.cloud,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,flashduty.com,DIRECT"
     },
     {
       "category": "china",
@@ -297330,7 +297850,7 @@
       "origins": [
         "proxy"
       ],
-      "rule": "DOMAIN-SUFFIX,poskotanews.com,PROXY"
+      "rule": "DOMAIN-SUFFIX,slacker.com,PROXY"
     },
     {
       "category": "proxy",
@@ -299300,7 +299820,7 @@
       "origins": [
         "proxy"
       ],
-      "rule": "DOMAIN-SUFFIX,assembla.com,PROXY"
+      "rule": "DOMAIN-SUFFIX,kichiku-doujinko.com,PROXY"
     },
     {
       "category": "proxy",
@@ -301076,7 +301596,7 @@
       "origins": [
         "proxy"
       ],
-      "rule": "DOMAIN-SUFFIX,kichiku-doujinko.com,PROXY"
+      "rule": "DOMAIN-SUFFIX,buygpt.pro,PROXY"
     },
     {
       "category": "proxy",
@@ -304564,6 +305084,13 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,efukt.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,ehgt.org,PROXY"
     },
     {
       "category": "proxy",
@@ -310410,6 +310937,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,itsacg.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,itshidden.com,PROXY"
     },
     {
@@ -311085,21 +311619,21 @@
       "origins": [
         "proxy"
       ],
-      "rule": "DOMAIN-SUFFIX,buygpt.pro,PROXY"
+      "rule": "DOMAIN-SUFFIX,assembla.com,PROXY"
     },
     {
       "category": "proxy",
       "origins": [
         "proxy"
       ],
-      "rule": "DOMAIN-SUFFIX,0rz.tw,PROXY"
+      "rule": "DOMAIN-SUFFIX,tigerbbs.com,PROXY"
     },
     {
       "category": "proxy",
       "origins": [
         "proxy"
       ],
-      "rule": "DOMAIN-SUFFIX,nytcn.me,PROXY"
+      "rule": "DOMAIN-SUFFIX,pandora.com,PROXY"
     },
     {
       "category": "proxy",
@@ -314353,6 +314887,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,nhentai.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,nhentai.net,PROXY"
     },
     {
@@ -314796,7 +315337,7 @@
       "origins": [
         "proxy"
       ],
-      "rule": "DOMAIN-SUFFIX,killwall.com,PROXY"
+      "rule": "DOMAIN-SUFFIX,nytcn.me,PROXY"
     },
     {
       "category": "proxy",
@@ -315068,7 +315609,8 @@
     {
       "category": "proxy",
       "origins": [
-        "proxy"
+        "proxy",
+        "proxy_v2fly"
       ],
       "rule": "DOMAIN-SUFFIX,vercel.app,PROXY"
     },
@@ -315511,7 +316053,7 @@
       "origins": [
         "proxy"
       ],
-      "rule": "DOMAIN-SUFFIX,pandora.com,PROXY"
+      "rule": "DOMAIN-SUFFIX,killwall.com,PROXY"
     },
     {
       "category": "proxy",
@@ -316395,7 +316937,7 @@
       "origins": [
         "proxy"
       ],
-      "rule": "DOMAIN-SUFFIX,000webhost.com,PROXY"
+      "rule": "DOMAIN-SUFFIX,poskotanews.com,PROXY"
     },
     {
       "category": "proxy",
@@ -318781,7 +319323,7 @@
       "origins": [
         "proxy"
       ],
-      "rule": "DOMAIN-SUFFIX,slacker.com,PROXY"
+      "rule": "DOMAIN-SUFFIX,0rz.tw,PROXY"
     },
     {
       "category": "proxy",
@@ -321095,7 +321637,7 @@
       "origins": [
         "proxy"
       ],
-      "rule": "DOMAIN-SUFFIX,tigerbbs.com,PROXY"
+      "rule": "DOMAIN-SUFFIX,000webhost.com,PROXY"
     },
     {
       "category": "proxy",
@@ -333071,6 +333613,223 @@
       "origins": [
         "proxy_v2fly"
       ],
+      "rule": "DOMAIN-SUFFIX,ai-sdk.dev,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,err.sh,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,hyper.is,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,nextjs.org,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,now.sh,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,skills.sh,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,static.fun,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,title.sh,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,turborepo.dev,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,turborepo.org,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,vercel-dns.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,vercel-insights.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,vercel-status.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,vercel-storage.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,vercel.blog,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,vercel.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,vercel.dev,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,vercel.events,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,vercel.live,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,vercel.pub,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,vercel.sh,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,vercel.store,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,zeit-world.co.uk,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,zeit-world.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,zeit-world.net,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,zeit-world.org,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,zeit.co,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,zeit.sh,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,zeitworld.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,v0.app,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,v0.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
       "rule": "DOMAIN-SUFFIX,webflow-ext.com,PROXY"
     },
     {
@@ -333807,6 +334566,13 @@
         "proxy_v2fly"
       ],
       "rule": "DOMAIN-SUFFIX,scoop.sh,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,shadcn.com,PROXY"
     },
     {
       "category": "proxy",
@@ -366420,6 +367186,20 @@
         "china"
       ],
       "rule": "DOMAIN-SUFFIX,finclip.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,flashcat.cloud,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,flashduty.com,DIRECT"
     },
     {
       "category": "china",
