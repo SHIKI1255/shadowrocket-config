@@ -6833,6 +6833,16 @@
     {
       "category": "china",
       "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,hivoice.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,yunzhisheng.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
       "rule": "DOMAIN-SUFFIX,easytier.cn,DIRECT"
     },
     {
@@ -17440,6 +17450,16 @@
     {
       "category": "china",
       "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,hivoice.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,yunzhisheng.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
       "rule": "DOMAIN-SUFFIX,easytier.cn,DIRECT"
     },
     {
@@ -28043,6 +28063,16 @@
       "category": "china",
       "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
       "rule": "DOMAIN-SUFFIX,safeskill.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,hivoice.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,yunzhisheng.cn,DIRECT"
     },
     {
       "category": "china",
