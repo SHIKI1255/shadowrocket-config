@@ -2,15 +2,20 @@
 from __future__ import annotations
 
 import argparse
+import http.client
 import json
 import os
 from pathlib import Path
 import re
 import sys
+import time
 import urllib.error
 import urllib.request
 
 from build import API, REPOSITORY, BuildError, digest, require
+from public_http import ATTEMPTS as READ_ATTEMPTS, delay as retry_delay, transient as is_transient
+
+READBACK_DELAYS = (1, 3)
 
 
 def _ensure_no_inner_symlink(directory: Path, rel_path: str) -> Path:
@@ -50,17 +55,41 @@ def api(path: str, payload=None, method=None, missing_ok=False):
     token = os.environ.get("GITHUB_TOKEN")
     require(bool(token), "GITHUB_TOKEN is required for publishing")
     data = json.dumps(payload).encode() if payload is not None else None
+    is_read = payload is None and (method is None or method.upper() == "GET")
+    attempts = READ_ATTEMPTS if is_read else 1
     req = urllib.request.Request(API + "repos/" + REPOSITORY + "/" + path, data=data,
           headers={"Authorization": "Bearer " + token, "Accept": "application/vnd.github+json",
                    "Content-Type": "application/json", "User-Agent": "shadowrocket-config-publisher/1",
                    "X-GitHub-Api-Version": "2022-11-28"}, method=method)
-    try:
-        with urllib.request.urlopen(req, timeout=60) as response:
-            return json.load(response)
-    except urllib.error.HTTPError as exc:
-        if missing_ok and exc.code == 404:
-            return None
-        raise BuildError(f"GitHub publish API failed: HTTP {exc.code} ({path})") from None
+    for attempt in range(attempts):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as response:
+                return json.load(response)
+        except urllib.error.HTTPError as exc:
+            if missing_ok and exc.code == 404:
+                return None
+            if is_read and attempt < attempts - 1 and is_transient(exc):
+                wait = retry_delay(exc, attempt)
+                exc.close()
+                time.sleep(wait)
+                continue
+            raise BuildError(f"GitHub publish API failed: HTTP {exc.code} ({path})") from None
+        except (OSError, urllib.error.URLError, http.client.HTTPException) as exc:
+            if is_read and attempt < attempts - 1 and is_transient(exc):
+                time.sleep(retry_delay(exc, attempt))
+                continue
+            raise
+
+
+def _verify_release_readback(expected_sha: str, parent: str | None) -> None:
+    for attempt in range(len(READBACK_DELAYS) + 1):
+        actual = api("git/ref/heads/release")["object"]["sha"]
+        if actual == expected_sha:
+            return
+        if parent is not None and actual == parent and attempt < len(READBACK_DELAYS):
+            time.sleep(READBACK_DELAYS[attempt])
+            continue
+        require(False, "Release readback mismatch")
 
 
 def publish(directory: Path) -> dict:
@@ -94,7 +123,7 @@ def publish(directory: Path) -> dict:
         api("git/refs/heads/release", {"sha": commit["sha"], "force": False}, method="PATCH")
     else:
         api("git/refs", {"ref": "refs/heads/release", "sha": commit["sha"]})
-    require(api("git/ref/heads/release")["object"]["sha"] == commit["sha"], "Release readback mismatch")
+    _verify_release_readback(commit["sha"], parent)
     return {"status": "published", "commit": commit["sha"], "config_sha256": manifest["config_sha256"]}
 
 
@@ -104,7 +133,7 @@ def main():
     args = parser.parse_args()
     try:
         print(json.dumps(publish(args.directory.resolve())))
-    except (BuildError, OSError, ValueError, KeyError) as exc:
+    except (BuildError, OSError, http.client.HTTPException, ValueError, KeyError) as exc:
         print(f"PUBLISH STOPPED: {exc}", file=sys.stderr)
         return 1
     return 0

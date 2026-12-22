@@ -55,10 +55,15 @@ def notify(results, report=None, candidate=""):
                  "\n\n恢复：完整验证、发布及匿名哈希读回通过。\n" + url}, method="PATCH")
             return {"status": "recovered"}
         return {"status": "healthy"}
-    category = (report or {}).get("category", "workflow_failure")
+    if results.get("validate") in {"failure", "cancelled"}:
+        category = (report or {}).get("category", "workflow_failure")
+        evidence_fp = (report or {}).get("fingerprint", "")
+    else:
+        category = "publish_failure" if "publish" in failed else "workflow_failure"
+        evidence_fp = ""
     fp = digest(json_bytes({"jobs": failed, "category": category,
-                            "evidence": (report or {}).get("fingerprint", ""),
-                            "source": "" if report else os.environ.get("GITHUB_SHA", "")}))
+                            "evidence": evidence_fp,
+                            "source": "" if evidence_fp else os.environ.get("GITHUB_SHA", "")}))
     token = "<!-- fingerprint:" + fp + " -->"
     if existing and token in existing[0]["body"]:
         return {"status": "deduplicated"}

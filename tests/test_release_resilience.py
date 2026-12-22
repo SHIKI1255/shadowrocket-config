@@ -81,6 +81,22 @@ class MonitoringTests(unittest.TestCase):
             self.assertEqual(health.notify(success)["status"],"healthy")
             self.assertEqual(calls.call_count,3)
 
+    def test_publish_failure_ignores_validate_success_evidence_category(self):
+        opened = []
+        def api(path, payload=None, method=None):
+            if path == "issues":
+                opened.append(payload["body"])
+            return {}
+        with patch.object(health, "identity", return_value=("a"*40, "run")), \
+             patch.object(health, "incidents", return_value=[]), \
+             patch.object(health, "api", side_effect=api):
+            result = health.notify({"validate": "success", "publish": "failure"},
+                                   {"category": "success", "fingerprint": ""})
+        self.assertEqual(result["status"], "opened")
+        self.assertEqual(len(opened), 1)
+        self.assertIn("阶段：publish\n类别：publish_failure\n", opened[0])
+        self.assertNotIn("类别：success", opened[0])
+
     def test_pr_and_stale_runs_cannot_write(self):
         env={"GITHUB_REPOSITORY":health.REPOSITORY,"GITHUB_REF":"refs/heads/main",
              "GITHUB_SHA":"a"*40,"GITHUB_RUN_ID":"1","GITHUB_EVENT_NAME":"pull_request"}

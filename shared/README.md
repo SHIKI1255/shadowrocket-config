@@ -23,7 +23,7 @@ DIRECT/PROXY 是公共策略意图。Clash PROXY 映射机场主选择组；手�
   - 静态绝对上下限（`min_rules` / `max_rules`）防止来源归零或异常暴涨；
   - 相对上一版平滑变动门禁：小源（`< 100` 条）按绝对容差 `±40` 放行且禁止 100% 整批替换；大源（`≥ 100` 条）执行 `0.75–1.60` 比例与增删比门禁；官方动态 IP 源（`voice`、`telegram_ip`）在严格 schema/公网/前缀长度校验下按合理条数区间放行；
   - 冲突检查按声明的分类优先级方向（如 `github > microsoft`、`apple/microsoft > proxy`）校验，未声明方向或反转冲突仍阻断发布。
-- **Clash 精简与平滑兼容**：有效 provider 为 20 个（移除 `copilot`，新增 `xai`）；旧 URL `apple_domains.list`、`proxy_domains.list`、`china_domains.list`、`copilot.list` 继续返回空兼容占位文件，避免旧版 Clash 本地覆写刷新报 404，新覆写不加载它们。
+- **Clash 精简**：仅发布 20 个有效 `shiki_` provider 规则文件（移除 `copilot`，新增 `xai`，并已清理早期 4 个空兼容占位文件 `apple_domains.list`、`proxy_domains.list`、`china_domains.list`、`copilot.list`）。
 
 ## 数据协议与自动更新
 

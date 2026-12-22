@@ -21,7 +21,6 @@ from shared import quantumult as q
 ROOT = Path(__file__).resolve().parents[1]
 CLIENTS = ("shadowrocket", "quantumultx", "clash")
 SUPPLEMENTS = {"telegram_ip": "telegram", "proxy_v2fly": "proxy"}
-RETIRED_CLASH_RESOURCES = ("apple_domains", "proxy_domains", "china_domains", "copilot")
 SOURCE_STATS_SCHEMA = 2
 LOCK_SCHEMA = 3
 
@@ -524,9 +523,6 @@ def build(conf, lock, inputs, previous=None, audit=False):
                     "# " + d["id"] + " | " + labels[d["id"]] + "\n"
                     + "".join(r.selector + "\n" for r in selected)
                 )
-            # Retired URLs remain available as empty compatibility placeholders so existing installs never 404.
-            for old in RETIRED_CLASH_RESOURCES:
-                data["rules"][old] = "# Compatibility resource; retired or merged in v2\n"
             bootstrap = read_json("platforms.json")["clash"]["bootstrap"]
             data["guard"] = {"rules": bootstrap + ["MATCH,REJECT"]}
             report["providers"] = {d["id"]: len(list(records(data["rules"][d["id"]]))) for d in desc}
