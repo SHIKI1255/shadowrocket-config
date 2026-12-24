@@ -1447,33 +1447,8 @@
     },
     {
       "category": "proxy",
-      "earlier": "DOMAIN-SUFFIX,goog,PROXY",
-      "rule": "DOMAIN-SUFFIX,usercontent.goog,PROXY"
-    },
-    {
-      "category": "proxy",
-      "earlier": "DOMAIN-SUFFIX,goog,PROXY",
-      "rule": "DOMAIN-SUFFIX,translate.goog,PROXY"
-    },
-    {
-      "category": "proxy",
       "earlier": "DOMAIN-SUFFIX,steampowered.com,PROXY",
-      "rule": "DOMAIN-SUFFIX,store.steampowered.com,PROXY"
-    },
-    {
-      "category": "proxy",
-      "earlier": "DOMAIN-SUFFIX,tdesktop.com,PROXY",
-      "rule": "DOMAIN-SUFFIX,updates.tdesktop.com,PROXY"
-    },
-    {
-      "category": "proxy",
-      "earlier": "DOMAIN-SUFFIX,chromium.org,PROXY",
-      "rule": "DOMAIN-SUFFIX,issues.chromium.org,PROXY"
-    },
-    {
-      "category": "proxy",
-      "earlier": "DOMAIN-SUFFIX,oaiusercontent.com,PROXY",
-      "rule": "DOMAIN-SUFFIX,files.oaiusercontent.com,PROXY"
+      "rule": "DOMAIN-SUFFIX,api.steampowered.com,PROXY"
     },
     {
       "category": "proxy",
@@ -1482,8 +1457,33 @@
     },
     {
       "category": "proxy",
+      "earlier": "DOMAIN-SUFFIX,oaiusercontent.com,PROXY",
+      "rule": "DOMAIN-SUFFIX,files.oaiusercontent.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "earlier": "DOMAIN-SUFFIX,chromium.org,PROXY",
+      "rule": "DOMAIN-SUFFIX,issues.chromium.org,PROXY"
+    },
+    {
+      "category": "proxy",
       "earlier": "DOMAIN-SUFFIX,steampowered.com,PROXY",
-      "rule": "DOMAIN-SUFFIX,api.steampowered.com,PROXY"
+      "rule": "DOMAIN-SUFFIX,store.steampowered.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "earlier": "DOMAIN-SUFFIX,goog,PROXY",
+      "rule": "DOMAIN-SUFFIX,translate.goog,PROXY"
+    },
+    {
+      "category": "proxy",
+      "earlier": "DOMAIN-SUFFIX,tdesktop.com,PROXY",
+      "rule": "DOMAIN-SUFFIX,updates.tdesktop.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "earlier": "DOMAIN-SUFFIX,goog,PROXY",
+      "rule": "DOMAIN-SUFFIX,usercontent.goog,PROXY"
     },
     {
       "category": "proxy",
@@ -12064,33 +12064,8 @@
     },
     {
       "category": "proxy",
-      "earlier": "DOMAIN-SUFFIX,goog,PROXY",
-      "rule": "DOMAIN-SUFFIX,usercontent.goog,PROXY"
-    },
-    {
-      "category": "proxy",
-      "earlier": "DOMAIN-SUFFIX,goog,PROXY",
-      "rule": "DOMAIN-SUFFIX,translate.goog,PROXY"
-    },
-    {
-      "category": "proxy",
       "earlier": "DOMAIN-SUFFIX,steampowered.com,PROXY",
-      "rule": "DOMAIN-SUFFIX,store.steampowered.com,PROXY"
-    },
-    {
-      "category": "proxy",
-      "earlier": "DOMAIN-SUFFIX,tdesktop.com,PROXY",
-      "rule": "DOMAIN-SUFFIX,updates.tdesktop.com,PROXY"
-    },
-    {
-      "category": "proxy",
-      "earlier": "DOMAIN-SUFFIX,chromium.org,PROXY",
-      "rule": "DOMAIN-SUFFIX,issues.chromium.org,PROXY"
-    },
-    {
-      "category": "proxy",
-      "earlier": "DOMAIN-SUFFIX,oaiusercontent.com,PROXY",
-      "rule": "DOMAIN-SUFFIX,files.oaiusercontent.com,PROXY"
+      "rule": "DOMAIN-SUFFIX,api.steampowered.com,PROXY"
     },
     {
       "category": "proxy",
@@ -12099,8 +12074,33 @@
     },
     {
       "category": "proxy",
+      "earlier": "DOMAIN-SUFFIX,oaiusercontent.com,PROXY",
+      "rule": "DOMAIN-SUFFIX,files.oaiusercontent.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "earlier": "DOMAIN-SUFFIX,chromium.org,PROXY",
+      "rule": "DOMAIN-SUFFIX,issues.chromium.org,PROXY"
+    },
+    {
+      "category": "proxy",
       "earlier": "DOMAIN-SUFFIX,steampowered.com,PROXY",
-      "rule": "DOMAIN-SUFFIX,api.steampowered.com,PROXY"
+      "rule": "DOMAIN-SUFFIX,store.steampowered.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "earlier": "DOMAIN-SUFFIX,goog,PROXY",
+      "rule": "DOMAIN-SUFFIX,translate.goog,PROXY"
+    },
+    {
+      "category": "proxy",
+      "earlier": "DOMAIN-SUFFIX,tdesktop.com,PROXY",
+      "rule": "DOMAIN-SUFFIX,updates.tdesktop.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "earlier": "DOMAIN-SUFFIX,goog,PROXY",
+      "rule": "DOMAIN-SUFFIX,usercontent.goog,PROXY"
     },
     {
       "category": "proxy",
@@ -22681,33 +22681,8 @@
     },
     {
       "category": "proxy",
-      "earlier": "DOMAIN-SUFFIX,goog,PROXY",
-      "rule": "DOMAIN-SUFFIX,usercontent.goog,PROXY"
-    },
-    {
-      "category": "proxy",
-      "earlier": "DOMAIN-SUFFIX,goog,PROXY",
-      "rule": "DOMAIN-SUFFIX,translate.goog,PROXY"
-    },
-    {
-      "category": "proxy",
       "earlier": "DOMAIN-SUFFIX,steampowered.com,PROXY",
-      "rule": "DOMAIN-SUFFIX,store.steampowered.com,PROXY"
-    },
-    {
-      "category": "proxy",
-      "earlier": "DOMAIN-SUFFIX,tdesktop.com,PROXY",
-      "rule": "DOMAIN-SUFFIX,updates.tdesktop.com,PROXY"
-    },
-    {
-      "category": "proxy",
-      "earlier": "DOMAIN-SUFFIX,chromium.org,PROXY",
-      "rule": "DOMAIN-SUFFIX,issues.chromium.org,PROXY"
-    },
-    {
-      "category": "proxy",
-      "earlier": "DOMAIN-SUFFIX,oaiusercontent.com,PROXY",
-      "rule": "DOMAIN-SUFFIX,files.oaiusercontent.com,PROXY"
+      "rule": "DOMAIN-SUFFIX,api.steampowered.com,PROXY"
     },
     {
       "category": "proxy",
@@ -22716,8 +22691,33 @@
     },
     {
       "category": "proxy",
+      "earlier": "DOMAIN-SUFFIX,oaiusercontent.com,PROXY",
+      "rule": "DOMAIN-SUFFIX,files.oaiusercontent.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "earlier": "DOMAIN-SUFFIX,chromium.org,PROXY",
+      "rule": "DOMAIN-SUFFIX,issues.chromium.org,PROXY"
+    },
+    {
+      "category": "proxy",
       "earlier": "DOMAIN-SUFFIX,steampowered.com,PROXY",
-      "rule": "DOMAIN-SUFFIX,api.steampowered.com,PROXY"
+      "rule": "DOMAIN-SUFFIX,store.steampowered.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "earlier": "DOMAIN-SUFFIX,goog,PROXY",
+      "rule": "DOMAIN-SUFFIX,translate.goog,PROXY"
+    },
+    {
+      "category": "proxy",
+      "earlier": "DOMAIN-SUFFIX,tdesktop.com,PROXY",
+      "rule": "DOMAIN-SUFFIX,updates.tdesktop.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "earlier": "DOMAIN-SUFFIX,goog,PROXY",
+      "rule": "DOMAIN-SUFFIX,usercontent.goog,PROXY"
     },
     {
       "category": "proxy",
