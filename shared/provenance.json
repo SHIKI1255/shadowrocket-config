@@ -103619,6 +103619,20 @@
       "origins": [
         "china"
       ],
+      "rule": "DOMAIN-SUFFIX,geevisit.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,gsensebot.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
       "rule": "DOMAIN,geetest.datasink.sensorsdata.cn,DIRECT"
     },
     {
@@ -234974,6 +234988,20 @@
       "origins": [
         "china"
       ],
+      "rule": "DOMAIN-SUFFIX,geevisit.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,gsensebot.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
       "rule": "DOMAIN,geetest.datasink.sensorsdata.cn,DIRECT"
     },
     {
@@ -366323,6 +366351,20 @@
         "china"
       ],
       "rule": "DOMAIN-SUFFIX,geetest.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,geevisit.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,gsensebot.com,DIRECT"
     },
     {
       "category": "china",

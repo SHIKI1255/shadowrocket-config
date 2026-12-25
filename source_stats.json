@@ -1823,8 +1823,8 @@
       ]
     },
     "china": {
-      "raw_count": 9210,
-      "retained_count": 8224,
+      "raw_count": 9212,
+      "retained_count": 8226,
       "rules": [
         "DOMAIN-SUFFIX,alibaba,DIRECT",
         "DOMAIN-SUFFIX,alipay,DIRECT",
@@ -6071,6 +6071,8 @@
         "DOMAIN-SUFFIX,allflow.cn,DIRECT",
         "DOMAIN-SUFFIX,flowus.cn,DIRECT",
         "DOMAIN-SUFFIX,geetest.com,DIRECT",
+        "DOMAIN-SUFFIX,geevisit.com,DIRECT",
+        "DOMAIN-SUFFIX,gsensebot.com,DIRECT",
         "DOMAIN,geetest.datasink.sensorsdata.cn,DIRECT",
         "DOMAIN-SUFFIX,hanyi.com,DIRECT",
         "DOMAIN-SUFFIX,hanyi.com.cn,DIRECT",
@@ -27267,8 +27269,8 @@
       ]
     },
     "china": {
-      "raw_count": 9210,
-      "retained_count": 8224,
+      "raw_count": 9212,
+      "retained_count": 8226,
       "rules": [
         "DOMAIN-SUFFIX,alibaba,DIRECT",
         "DOMAIN-SUFFIX,alipay,DIRECT",
@@ -31515,6 +31517,8 @@
         "DOMAIN-SUFFIX,allflow.cn,DIRECT",
         "DOMAIN-SUFFIX,flowus.cn,DIRECT",
         "DOMAIN-SUFFIX,geetest.com,DIRECT",
+        "DOMAIN-SUFFIX,geevisit.com,DIRECT",
+        "DOMAIN-SUFFIX,gsensebot.com,DIRECT",
         "DOMAIN,geetest.datasink.sensorsdata.cn,DIRECT",
         "DOMAIN-SUFFIX,hanyi.com,DIRECT",
         "DOMAIN-SUFFIX,hanyi.com.cn,DIRECT",
