@@ -16712,8 +16712,8 @@
       ]
     },
     "proxy": {
-      "raw_count": 4474,
-      "retained_count": 4474,
+      "raw_count": 4475,
+      "retained_count": 4475,
       "rules": [
         "DOMAIN-SUFFIX,000webhost.com,PROXY",
         "DOMAIN-SUFFIX,0rz.tw,PROXY",
@@ -20851,6 +20851,7 @@
         "DOMAIN-SUFFIX,weijingsheng.org,PROXY",
         "DOMAIN-SUFFIX,weiming.info,PROXY",
         "DOMAIN-SUFFIX,weisuo.ws,PROXY",
+        "DOMAIN-SUFFIX,welib.gl,PROXY",
         "DOMAIN-SUFFIX,welt.de,PROXY",
         "DOMAIN-SUFFIX,wemigrate.org,PROXY",
         "DOMAIN-SUFFIX,wengewang.org,PROXY",
@@ -42158,8 +42159,8 @@
       ]
     },
     "proxy": {
-      "raw_count": 4474,
-      "retained_count": 4474,
+      "raw_count": 4475,
+      "retained_count": 4475,
       "rules": [
         "DOMAIN-SUFFIX,000webhost.com,PROXY",
         "DOMAIN-SUFFIX,0rz.tw,PROXY",
@@ -46297,6 +46298,7 @@
         "DOMAIN-SUFFIX,weijingsheng.org,PROXY",
         "DOMAIN-SUFFIX,weiming.info,PROXY",
         "DOMAIN-SUFFIX,weisuo.ws,PROXY",
+        "DOMAIN-SUFFIX,welib.gl,PROXY",
         "DOMAIN-SUFFIX,welt.de,PROXY",
         "DOMAIN-SUFFIX,wemigrate.org,PROXY",
         "DOMAIN-SUFFIX,wengewang.org,PROXY",

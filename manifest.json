@@ -1,5 +1,5 @@
 {
-  "config_sha256": "5ffcf5ab3747755c3d16aec6d8e7a411e8a9e414b6425a976e1830c43af41b1c",
+  "config_sha256": "702c680924b4d45346000013b910338ccb02808d3795cb86fa2cb8762dadbf5d",
   "conflicts": [
     {
       "later": "DIRECT",
@@ -4010,9 +4010,9 @@
       "policy": "PROXY"
     }
   ],
-  "rules": 18624,
+  "rules": 18625,
   "schema_version": 2,
-  "shared_version": "c9a4c5d7df78c35ad232e2fd86a125eb244094f55b7f16e2c75ee719d933870a",
+  "shared_version": "42f46aef90cab39a226554f3c73f1f56680a49e6f30e75e94ac3283b2a1d24f6",
   "source_files_sha256": {
     "config/base.conf": "d8405d2cbe6773ae64d861a80994ad29845a1167c1f8ed0bda997849fd723acb",
     "config/shared.json": "648d492aa8922dc7ccfd51c40cf9c7e3a704e4d7c05652a4f91d5353c87b1bbf",

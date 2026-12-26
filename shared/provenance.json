@@ -61393,6 +61393,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,welib.gl,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,welt.de,PROXY"
     },
     {
@@ -192762,6 +192769,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,welib.gl,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,welt.de,PROXY"
     },
     {
@@ -324125,6 +324139,13 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,weisuo.ws,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,welib.gl,PROXY"
     },
     {
       "category": "proxy",
