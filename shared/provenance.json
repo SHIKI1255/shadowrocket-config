@@ -36738,6 +36738,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,anntw.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,anobii.com,PROXY"
     },
     {
@@ -37285,6 +37292,13 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,asiasociety.org,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,asiatimes.com,PROXY"
     },
     {
       "category": "proxy",
@@ -39025,6 +39039,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,bunshun.jp,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,busayari.com,PROXY"
     },
     {
@@ -39047,6 +39068,13 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,businessinsider.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,businessinsider.jp,PROXY"
     },
     {
       "category": "proxy",
@@ -39607,6 +39635,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,cdns.com.tw,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,cdp1998.org,PROXY"
     },
     {
@@ -39853,6 +39888,20 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,chhongbi.org,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,chiangraitimes.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,chibanippo.co.jp,PROXY"
     },
     {
       "category": "proxy",
@@ -40230,6 +40279,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,chugoku-np.co.jp,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,ci-en.jp,PROXY"
     },
     {
@@ -40561,6 +40617,13 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,cnd.org,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,cnews.com.tw,PROXY"
     },
     {
       "category": "proxy",
@@ -41660,6 +41723,13 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,dh.net,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,diamond.jp,PROXY"
     },
     {
       "category": "proxy",
@@ -45155,6 +45225,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,globalnewstv.com.tw,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,globalrescue.net,PROXY"
     },
     {
@@ -45772,6 +45849,13 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,gumroad.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,gunosy.com,PROXY"
     },
     {
       "category": "proxy",
@@ -46492,6 +46576,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,hokkaido-np.co.jp,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,hola.com,PROXY"
     },
     {
@@ -46969,6 +47060,13 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,hypothes.is,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,i-meihua.com,PROXY"
     },
     {
       "category": "proxy",
@@ -47937,6 +48035,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,j-cast.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,j.mp,PROXY"
     },
     {
@@ -48078,6 +48183,13 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,javseen.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,jbpress.ismedia.jp,PROXY"
     },
     {
       "category": "proxy",
@@ -48402,6 +48514,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,kanaloco.jp,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,kannewyork.com,PROXY"
     },
     {
@@ -48661,6 +48780,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,kobe-np.co.jp,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,kobo.com,PROXY"
     },
     {
@@ -48774,6 +48900,13 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,kxsw.life,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,kyoto-np.co.jp,PROXY"
     },
     {
       "category": "proxy",
@@ -49746,6 +49879,13 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,main-ecnpaper-economist.content.pugpig.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,mainichi.jp,PROXY"
     },
     {
       "category": "proxy",
@@ -51560,7 +51700,21 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,news.livedoor.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,news.mt.co.kr,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,news.ntv.co.jp,PROXY"
     },
     {
       "category": "proxy",
@@ -51616,6 +51770,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,newsdig.tbs.co.jp,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,newshub.co.nz,PROXY"
     },
     {
@@ -51624,6 +51785,13 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,newsmax.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,newspicks.com,PROXY"
     },
     {
       "category": "proxy",
@@ -51838,6 +52006,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,nifty.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,nightswatch.top,PROXY"
     },
     {
@@ -51888,6 +52063,13 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,nirsoft.net,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,nishinippon.co.jp,PROXY"
     },
     {
       "category": "proxy",
@@ -52408,6 +52590,13 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,okcoin.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,okinawatimes.co.jp,PROXY"
     },
     {
       "category": "proxy",
@@ -53508,6 +53697,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,pinview.com.tw,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,pixeldrain.com,PROXY"
     },
     {
@@ -53964,6 +54160,13 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,president.ir,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,president.jp,PROXY"
     },
     {
       "category": "proxy",
@@ -56279,6 +56482,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,slownews.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,slutmoonbeam.com,PROXY"
     },
     {
@@ -56294,6 +56504,13 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,smartdnsproxy.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,smartnews.com,PROXY"
     },
     {
       "category": "proxy",
@@ -57498,6 +57715,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,taiwantimes.com.tw,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,taiwantoday.tw,PROXY"
     },
     {
@@ -57590,6 +57814,13 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,tardigrade.io,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,taronews.tw,PROXY"
     },
     {
       "category": "proxy",
@@ -57793,6 +58024,27 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,tgstat.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,thaiexaminer.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,thaipbsworld.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,thaipublica.org,PROXY"
     },
     {
       "category": "proxy",
@@ -58796,6 +59048,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,tokyo-np.co.jp,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,tokyo-porn-tube.com,PROXY"
     },
     {
@@ -59718,6 +59977,13 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,twtkr.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,txbiz.tv-tokyo.co.jp,PROXY"
     },
     {
       "category": "proxy",
@@ -62326,6 +62592,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,www3.nhk.or.jp,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,wxw.cat,PROXY"
     },
     {
@@ -63020,6 +63293,13 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,yogichen.org,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,yomiuri.co.jp,PROXY"
     },
     {
       "category": "proxy",
@@ -168114,6 +168394,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,anntw.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,anobii.com,PROXY"
     },
     {
@@ -168661,6 +168948,13 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,asiasociety.org,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,asiatimes.com,PROXY"
     },
     {
       "category": "proxy",
@@ -170401,6 +170695,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,bunshun.jp,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,busayari.com,PROXY"
     },
     {
@@ -170423,6 +170724,13 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,businessinsider.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,businessinsider.jp,PROXY"
     },
     {
       "category": "proxy",
@@ -170983,6 +171291,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,cdns.com.tw,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,cdp1998.org,PROXY"
     },
     {
@@ -171229,6 +171544,20 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,chhongbi.org,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,chiangraitimes.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,chibanippo.co.jp,PROXY"
     },
     {
       "category": "proxy",
@@ -171606,6 +171935,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,chugoku-np.co.jp,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,ci-en.jp,PROXY"
     },
     {
@@ -171937,6 +172273,13 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,cnd.org,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,cnews.com.tw,PROXY"
     },
     {
       "category": "proxy",
@@ -173036,6 +173379,13 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,dh.net,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,diamond.jp,PROXY"
     },
     {
       "category": "proxy",
@@ -176531,6 +176881,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,globalnewstv.com.tw,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,globalrescue.net,PROXY"
     },
     {
@@ -177148,6 +177505,13 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,gumroad.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,gunosy.com,PROXY"
     },
     {
       "category": "proxy",
@@ -177868,6 +178232,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,hokkaido-np.co.jp,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,hola.com,PROXY"
     },
     {
@@ -178345,6 +178716,13 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,hypothes.is,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,i-meihua.com,PROXY"
     },
     {
       "category": "proxy",
@@ -179313,6 +179691,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,j-cast.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,j.mp,PROXY"
     },
     {
@@ -179454,6 +179839,13 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,javseen.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,jbpress.ismedia.jp,PROXY"
     },
     {
       "category": "proxy",
@@ -179778,6 +180170,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,kanaloco.jp,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,kannewyork.com,PROXY"
     },
     {
@@ -180037,6 +180436,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,kobe-np.co.jp,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,kobo.com,PROXY"
     },
     {
@@ -180150,6 +180556,13 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,kxsw.life,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,kyoto-np.co.jp,PROXY"
     },
     {
       "category": "proxy",
@@ -181122,6 +181535,13 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,main-ecnpaper-economist.content.pugpig.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,mainichi.jp,PROXY"
     },
     {
       "category": "proxy",
@@ -182936,7 +183356,21 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,news.livedoor.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,news.mt.co.kr,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,news.ntv.co.jp,PROXY"
     },
     {
       "category": "proxy",
@@ -182992,6 +183426,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,newsdig.tbs.co.jp,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,newshub.co.nz,PROXY"
     },
     {
@@ -183000,6 +183441,13 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,newsmax.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,newspicks.com,PROXY"
     },
     {
       "category": "proxy",
@@ -183214,6 +183662,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,nifty.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,nightswatch.top,PROXY"
     },
     {
@@ -183264,6 +183719,13 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,nirsoft.net,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,nishinippon.co.jp,PROXY"
     },
     {
       "category": "proxy",
@@ -183784,6 +184246,13 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,okcoin.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,okinawatimes.co.jp,PROXY"
     },
     {
       "category": "proxy",
@@ -184884,6 +185353,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,pinview.com.tw,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,pixeldrain.com,PROXY"
     },
     {
@@ -185340,6 +185816,13 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,president.ir,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,president.jp,PROXY"
     },
     {
       "category": "proxy",
@@ -187655,6 +188138,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,slownews.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,slutmoonbeam.com,PROXY"
     },
     {
@@ -187670,6 +188160,13 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,smartdnsproxy.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,smartnews.com,PROXY"
     },
     {
       "category": "proxy",
@@ -188874,6 +189371,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,taiwantimes.com.tw,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,taiwantoday.tw,PROXY"
     },
     {
@@ -188966,6 +189470,13 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,tardigrade.io,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,taronews.tw,PROXY"
     },
     {
       "category": "proxy",
@@ -189169,6 +189680,27 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,tgstat.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,thaiexaminer.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,thaipbsworld.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,thaipublica.org,PROXY"
     },
     {
       "category": "proxy",
@@ -190172,6 +190704,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,tokyo-np.co.jp,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,tokyo-porn-tube.com,PROXY"
     },
     {
@@ -191094,6 +191633,13 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,twtkr.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,txbiz.tv-tokyo.co.jp,PROXY"
     },
     {
       "category": "proxy",
@@ -193702,6 +194248,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,www3.nhk.or.jp,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,wxw.cat,PROXY"
     },
     {
@@ -194396,6 +194949,13 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,yogichen.org,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,yomiuri.co.jp,PROXY"
     },
     {
       "category": "proxy",
@@ -299490,6 +300050,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,anntw.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,anobii.com,PROXY"
     },
     {
@@ -300037,6 +300604,13 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,asiasociety.org,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,asiatimes.com,PROXY"
     },
     {
       "category": "proxy",
@@ -301777,6 +302351,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,bunshun.jp,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,busayari.com,PROXY"
     },
     {
@@ -301799,6 +302380,13 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,businessinsider.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,businessinsider.jp,PROXY"
     },
     {
       "category": "proxy",
@@ -302359,6 +302947,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,cdns.com.tw,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,cdp1998.org,PROXY"
     },
     {
@@ -302605,6 +303200,20 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,chhongbi.org,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,chiangraitimes.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,chibanippo.co.jp,PROXY"
     },
     {
       "category": "proxy",
@@ -302982,6 +303591,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,chugoku-np.co.jp,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,ci-en.jp,PROXY"
     },
     {
@@ -303313,6 +303929,13 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,cnd.org,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,cnews.com.tw,PROXY"
     },
     {
       "category": "proxy",
@@ -304412,6 +305035,13 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,dh.net,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,diamond.jp,PROXY"
     },
     {
       "category": "proxy",
@@ -307907,6 +308537,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,globalnewstv.com.tw,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,globalrescue.net,PROXY"
     },
     {
@@ -308524,6 +309161,13 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,gumroad.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,gunosy.com,PROXY"
     },
     {
       "category": "proxy",
@@ -309244,6 +309888,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,hokkaido-np.co.jp,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,hola.com,PROXY"
     },
     {
@@ -309721,6 +310372,13 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,hypothes.is,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,i-meihua.com,PROXY"
     },
     {
       "category": "proxy",
@@ -310689,6 +311347,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,j-cast.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,j.mp,PROXY"
     },
     {
@@ -310830,6 +311495,13 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,javseen.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,jbpress.ismedia.jp,PROXY"
     },
     {
       "category": "proxy",
@@ -311154,6 +311826,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,kanaloco.jp,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,kannewyork.com,PROXY"
     },
     {
@@ -311413,6 +312092,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,kobe-np.co.jp,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,kobo.com,PROXY"
     },
     {
@@ -311526,6 +312212,13 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,kxsw.life,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,kyoto-np.co.jp,PROXY"
     },
     {
       "category": "proxy",
@@ -312498,6 +313191,13 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,main-ecnpaper-economist.content.pugpig.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,mainichi.jp,PROXY"
     },
     {
       "category": "proxy",
@@ -314312,7 +315012,21 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,news.livedoor.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,news.mt.co.kr,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,news.ntv.co.jp,PROXY"
     },
     {
       "category": "proxy",
@@ -314368,6 +315082,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,newsdig.tbs.co.jp,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,newshub.co.nz,PROXY"
     },
     {
@@ -314376,6 +315097,13 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,newsmax.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,newspicks.com,PROXY"
     },
     {
       "category": "proxy",
@@ -314590,6 +315318,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,nifty.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,nightswatch.top,PROXY"
     },
     {
@@ -314640,6 +315375,13 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,nirsoft.net,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,nishinippon.co.jp,PROXY"
     },
     {
       "category": "proxy",
@@ -315160,6 +315902,13 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,okcoin.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,okinawatimes.co.jp,PROXY"
     },
     {
       "category": "proxy",
@@ -316260,6 +317009,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,pinview.com.tw,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,pixeldrain.com,PROXY"
     },
     {
@@ -316716,6 +317472,13 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,president.ir,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,president.jp,PROXY"
     },
     {
       "category": "proxy",
@@ -319031,6 +319794,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,slownews.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,slutmoonbeam.com,PROXY"
     },
     {
@@ -319046,6 +319816,13 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,smartdnsproxy.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,smartnews.com,PROXY"
     },
     {
       "category": "proxy",
@@ -320250,6 +321027,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,taiwantimes.com.tw,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,taiwantoday.tw,PROXY"
     },
     {
@@ -320342,6 +321126,13 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,tardigrade.io,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,taronews.tw,PROXY"
     },
     {
       "category": "proxy",
@@ -320545,6 +321336,27 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,tgstat.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,thaiexaminer.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,thaipbsworld.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,thaipublica.org,PROXY"
     },
     {
       "category": "proxy",
@@ -321548,6 +322360,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,tokyo-np.co.jp,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,tokyo-porn-tube.com,PROXY"
     },
     {
@@ -322470,6 +323289,13 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,twtkr.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,txbiz.tv-tokyo.co.jp,PROXY"
     },
     {
       "category": "proxy",
@@ -325078,6 +325904,13 @@
       "origins": [
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,www3.nhk.or.jp,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,wxw.cat,PROXY"
     },
     {
@@ -325772,6 +326605,13 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,yogichen.org,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,yomiuri.co.jp,PROXY"
     },
     {
       "category": "proxy",
