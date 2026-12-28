@@ -1524,7 +1524,23 @@
         "gemini",
         "google"
       ],
+      "rule": "DOMAIN-SUFFIX,stitch.google.com,PROXY"
+    },
+    {
+      "category": "gemini",
+      "origins": [
+        "gemini",
+        "google"
+      ],
       "rule": "DOMAIN-SUFFIX,stitch.withgoogle.com,PROXY"
+    },
+    {
+      "category": "gemini",
+      "origins": [
+        "gemini",
+        "google"
+      ],
+      "rule": "DOMAIN,stitch.googleapis.com,PROXY"
     },
     {
       "category": "xai",
@@ -8128,6 +8144,14 @@
       "category": "telegram",
       "origins": [
         "telegram",
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,stel.com,PROXY"
+    },
+    {
+      "category": "telegram",
+      "origins": [
+        "telegram",
         "proxy",
         "proxy_v2fly"
       ],
@@ -10175,14 +10199,6 @@
       "category": "google",
       "origins": [
         "google",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN-SUFFIX,wide-youtube.l.google.com,PROXY"
-    },
-    {
-      "category": "google",
-      "origins": [
-        "google",
         "proxy",
         "proxy_v2fly"
       ],
@@ -10213,14 +10229,6 @@
         "proxy_v2fly"
       ],
       "rule": "DOMAIN-SUFFIX,youtube-nocookie.com,PROXY"
-    },
-    {
-      "category": "google",
-      "origins": [
-        "google",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN-SUFFIX,youtube-ui.l.google.com,PROXY"
     },
     {
       "category": "google",
@@ -10412,6 +10420,14 @@
         "google",
         "proxy_v2fly"
       ],
+      "rule": "DOMAIN-SUFFIX,youtube.co.it,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
       "rule": "DOMAIN-SUFFIX,youtube.co.jp,PROXY"
     },
     {
@@ -10444,7 +10460,39 @@
         "google",
         "proxy_v2fly"
       ],
+      "rule": "DOMAIN-SUFFIX,youtube.co.me,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,youtube.co.ni,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,youtube.co.nl,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
       "rule": "DOMAIN-SUFFIX,youtube.co.nz,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,youtube.co.rs,PROXY"
     },
     {
       "category": "google",
@@ -10589,6 +10637,14 @@
         "google",
         "proxy_v2fly"
       ],
+      "rule": "DOMAIN-SUFFIX,youtube.com.cy,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
       "rule": "DOMAIN-SUFFIX,youtube.com.do,PROXY"
     },
     {
@@ -10686,6 +10742,14 @@
         "proxy_v2fly"
       ],
       "rule": "DOMAIN-SUFFIX,youtube.com.jo,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,youtube.com.kh,PROXY"
     },
     {
       "category": "google",
@@ -10949,6 +11013,14 @@
         "google",
         "proxy_v2fly"
       ],
+      "rule": "DOMAIN-SUFFIX,youtube.ec,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
       "rule": "DOMAIN-SUFFIX,youtube.ee,PROXY"
     },
     {
@@ -10989,14 +11061,6 @@
         "google",
         "proxy_v2fly"
       ],
-      "rule": "DOMAIN-SUFFIX,youtube.googleapis.com,PROXY"
-    },
-    {
-      "category": "google",
-      "origins": [
-        "google",
-        "proxy_v2fly"
-      ],
       "rule": "DOMAIN-SUFFIX,youtube.gr,PROXY"
     },
     {
@@ -11021,6 +11085,14 @@
         "google",
         "proxy_v2fly"
       ],
+      "rule": "DOMAIN-SUFFIX,youtube.hn,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
       "rule": "DOMAIN-SUFFIX,youtube.hr,PROXY"
     },
     {
@@ -11030,6 +11102,14 @@
         "proxy_v2fly"
       ],
       "rule": "DOMAIN-SUFFIX,youtube.hu,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,youtube.id,PROXY"
     },
     {
       "category": "google",
@@ -11110,6 +11190,14 @@
         "proxy_v2fly"
       ],
       "rule": "DOMAIN-SUFFIX,youtube.la,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,youtube.li,PROXY"
     },
     {
       "category": "google",
@@ -11443,18 +11531,18 @@
       "category": "google",
       "origins": [
         "google",
-        "proxy",
         "proxy_v2fly"
       ],
-      "rule": "DOMAIN-SUFFIX,youtubeeducation.com,PROXY"
+      "rule": "DOMAIN-SUFFIX,youtubebrandcast.com,PROXY"
     },
     {
       "category": "google",
       "origins": [
         "google",
+        "proxy",
         "proxy_v2fly"
       ],
-      "rule": "DOMAIN-SUFFIX,youtubeembeddedplayer.googleapis.com,PROXY"
+      "rule": "DOMAIN-SUFFIX,youtubeeducation.com,PROXY"
     },
     {
       "category": "google",
@@ -11525,14 +11613,6 @@
       "category": "google",
       "origins": [
         "google",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN-SUFFIX,youtubei.googleapis.com,PROXY"
-    },
-    {
-      "category": "google",
-      "origins": [
-        "google",
         "proxy",
         "proxy_v2fly"
       ],
@@ -11545,6 +11625,22 @@
         "proxy_v2fly"
       ],
       "rule": "DOMAIN-SUFFIX,youtubemobilesupport.com,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,youtubemusic.com,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,youtubetv.com,PROXY"
     },
     {
       "category": "google",
@@ -11563,6 +11659,54 @@
         "proxy_v2fly"
       ],
       "rule": "DOMAIN-SUFFIX,ytimg.com,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN,jnn-pa.googleapis.com,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN,wide-youtube.l.google.com,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN,youtube-ui.l.google.com,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN,youtube.googleapis.com,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN,youtubeembeddedplayer.googleapis.com,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN,youtubei.googleapis.com,PROXY"
     },
     {
       "category": "google",
@@ -133166,7 +133310,23 @@
         "gemini",
         "google"
       ],
+      "rule": "DOMAIN-SUFFIX,stitch.google.com,PROXY"
+    },
+    {
+      "category": "gemini",
+      "origins": [
+        "gemini",
+        "google"
+      ],
       "rule": "DOMAIN-SUFFIX,stitch.withgoogle.com,PROXY"
+    },
+    {
+      "category": "gemini",
+      "origins": [
+        "gemini",
+        "google"
+      ],
+      "rule": "DOMAIN,stitch.googleapis.com,PROXY"
     },
     {
       "category": "xai",
@@ -139770,6 +139930,14 @@
       "category": "telegram",
       "origins": [
         "telegram",
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,stel.com,PROXY"
+    },
+    {
+      "category": "telegram",
+      "origins": [
+        "telegram",
         "proxy",
         "proxy_v2fly"
       ],
@@ -141817,14 +141985,6 @@
       "category": "google",
       "origins": [
         "google",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN-SUFFIX,wide-youtube.l.google.com,PROXY"
-    },
-    {
-      "category": "google",
-      "origins": [
-        "google",
         "proxy",
         "proxy_v2fly"
       ],
@@ -141855,14 +142015,6 @@
         "proxy_v2fly"
       ],
       "rule": "DOMAIN-SUFFIX,youtube-nocookie.com,PROXY"
-    },
-    {
-      "category": "google",
-      "origins": [
-        "google",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN-SUFFIX,youtube-ui.l.google.com,PROXY"
     },
     {
       "category": "google",
@@ -142054,6 +142206,14 @@
         "google",
         "proxy_v2fly"
       ],
+      "rule": "DOMAIN-SUFFIX,youtube.co.it,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
       "rule": "DOMAIN-SUFFIX,youtube.co.jp,PROXY"
     },
     {
@@ -142086,7 +142246,39 @@
         "google",
         "proxy_v2fly"
       ],
+      "rule": "DOMAIN-SUFFIX,youtube.co.me,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,youtube.co.ni,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,youtube.co.nl,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
       "rule": "DOMAIN-SUFFIX,youtube.co.nz,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,youtube.co.rs,PROXY"
     },
     {
       "category": "google",
@@ -142231,6 +142423,14 @@
         "google",
         "proxy_v2fly"
       ],
+      "rule": "DOMAIN-SUFFIX,youtube.com.cy,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
       "rule": "DOMAIN-SUFFIX,youtube.com.do,PROXY"
     },
     {
@@ -142328,6 +142528,14 @@
         "proxy_v2fly"
       ],
       "rule": "DOMAIN-SUFFIX,youtube.com.jo,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,youtube.com.kh,PROXY"
     },
     {
       "category": "google",
@@ -142591,6 +142799,14 @@
         "google",
         "proxy_v2fly"
       ],
+      "rule": "DOMAIN-SUFFIX,youtube.ec,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
       "rule": "DOMAIN-SUFFIX,youtube.ee,PROXY"
     },
     {
@@ -142631,14 +142847,6 @@
         "google",
         "proxy_v2fly"
       ],
-      "rule": "DOMAIN-SUFFIX,youtube.googleapis.com,PROXY"
-    },
-    {
-      "category": "google",
-      "origins": [
-        "google",
-        "proxy_v2fly"
-      ],
       "rule": "DOMAIN-SUFFIX,youtube.gr,PROXY"
     },
     {
@@ -142663,6 +142871,14 @@
         "google",
         "proxy_v2fly"
       ],
+      "rule": "DOMAIN-SUFFIX,youtube.hn,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
       "rule": "DOMAIN-SUFFIX,youtube.hr,PROXY"
     },
     {
@@ -142672,6 +142888,14 @@
         "proxy_v2fly"
       ],
       "rule": "DOMAIN-SUFFIX,youtube.hu,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,youtube.id,PROXY"
     },
     {
       "category": "google",
@@ -142752,6 +142976,14 @@
         "proxy_v2fly"
       ],
       "rule": "DOMAIN-SUFFIX,youtube.la,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,youtube.li,PROXY"
     },
     {
       "category": "google",
@@ -143085,18 +143317,18 @@
       "category": "google",
       "origins": [
         "google",
-        "proxy",
         "proxy_v2fly"
       ],
-      "rule": "DOMAIN-SUFFIX,youtubeeducation.com,PROXY"
+      "rule": "DOMAIN-SUFFIX,youtubebrandcast.com,PROXY"
     },
     {
       "category": "google",
       "origins": [
         "google",
+        "proxy",
         "proxy_v2fly"
       ],
-      "rule": "DOMAIN-SUFFIX,youtubeembeddedplayer.googleapis.com,PROXY"
+      "rule": "DOMAIN-SUFFIX,youtubeeducation.com,PROXY"
     },
     {
       "category": "google",
@@ -143167,14 +143399,6 @@
       "category": "google",
       "origins": [
         "google",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN-SUFFIX,youtubei.googleapis.com,PROXY"
-    },
-    {
-      "category": "google",
-      "origins": [
-        "google",
         "proxy",
         "proxy_v2fly"
       ],
@@ -143187,6 +143411,22 @@
         "proxy_v2fly"
       ],
       "rule": "DOMAIN-SUFFIX,youtubemobilesupport.com,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,youtubemusic.com,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,youtubetv.com,PROXY"
     },
     {
       "category": "google",
@@ -143205,6 +143445,54 @@
         "proxy_v2fly"
       ],
       "rule": "DOMAIN-SUFFIX,ytimg.com,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN,jnn-pa.googleapis.com,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN,wide-youtube.l.google.com,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN,youtube-ui.l.google.com,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN,youtube.googleapis.com,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN,youtubeembeddedplayer.googleapis.com,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN,youtubei.googleapis.com,PROXY"
     },
     {
       "category": "google",
@@ -264822,7 +265110,23 @@
         "gemini",
         "google"
       ],
+      "rule": "DOMAIN-SUFFIX,stitch.google.com,PROXY"
+    },
+    {
+      "category": "gemini",
+      "origins": [
+        "gemini",
+        "google"
+      ],
       "rule": "DOMAIN-SUFFIX,stitch.withgoogle.com,PROXY"
+    },
+    {
+      "category": "gemini",
+      "origins": [
+        "gemini",
+        "google"
+      ],
+      "rule": "DOMAIN,stitch.googleapis.com,PROXY"
     },
     {
       "category": "xai",
@@ -271426,6 +271730,14 @@
       "category": "telegram",
       "origins": [
         "telegram",
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,stel.com,PROXY"
+    },
+    {
+      "category": "telegram",
+      "origins": [
+        "telegram",
         "proxy",
         "proxy_v2fly"
       ],
@@ -273473,14 +273785,6 @@
       "category": "google",
       "origins": [
         "google",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN-SUFFIX,wide-youtube.l.google.com,PROXY"
-    },
-    {
-      "category": "google",
-      "origins": [
-        "google",
         "proxy",
         "proxy_v2fly"
       ],
@@ -273511,14 +273815,6 @@
         "proxy_v2fly"
       ],
       "rule": "DOMAIN-SUFFIX,youtube-nocookie.com,PROXY"
-    },
-    {
-      "category": "google",
-      "origins": [
-        "google",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN-SUFFIX,youtube-ui.l.google.com,PROXY"
     },
     {
       "category": "google",
@@ -273710,6 +274006,14 @@
         "google",
         "proxy_v2fly"
       ],
+      "rule": "DOMAIN-SUFFIX,youtube.co.it,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
       "rule": "DOMAIN-SUFFIX,youtube.co.jp,PROXY"
     },
     {
@@ -273742,7 +274046,39 @@
         "google",
         "proxy_v2fly"
       ],
+      "rule": "DOMAIN-SUFFIX,youtube.co.me,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,youtube.co.ni,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,youtube.co.nl,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
       "rule": "DOMAIN-SUFFIX,youtube.co.nz,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,youtube.co.rs,PROXY"
     },
     {
       "category": "google",
@@ -273887,6 +274223,14 @@
         "google",
         "proxy_v2fly"
       ],
+      "rule": "DOMAIN-SUFFIX,youtube.com.cy,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
       "rule": "DOMAIN-SUFFIX,youtube.com.do,PROXY"
     },
     {
@@ -273984,6 +274328,14 @@
         "proxy_v2fly"
       ],
       "rule": "DOMAIN-SUFFIX,youtube.com.jo,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,youtube.com.kh,PROXY"
     },
     {
       "category": "google",
@@ -274247,6 +274599,14 @@
         "google",
         "proxy_v2fly"
       ],
+      "rule": "DOMAIN-SUFFIX,youtube.ec,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
       "rule": "DOMAIN-SUFFIX,youtube.ee,PROXY"
     },
     {
@@ -274287,14 +274647,6 @@
         "google",
         "proxy_v2fly"
       ],
-      "rule": "DOMAIN-SUFFIX,youtube.googleapis.com,PROXY"
-    },
-    {
-      "category": "google",
-      "origins": [
-        "google",
-        "proxy_v2fly"
-      ],
       "rule": "DOMAIN-SUFFIX,youtube.gr,PROXY"
     },
     {
@@ -274319,6 +274671,14 @@
         "google",
         "proxy_v2fly"
       ],
+      "rule": "DOMAIN-SUFFIX,youtube.hn,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
       "rule": "DOMAIN-SUFFIX,youtube.hr,PROXY"
     },
     {
@@ -274328,6 +274688,14 @@
         "proxy_v2fly"
       ],
       "rule": "DOMAIN-SUFFIX,youtube.hu,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,youtube.id,PROXY"
     },
     {
       "category": "google",
@@ -274408,6 +274776,14 @@
         "proxy_v2fly"
       ],
       "rule": "DOMAIN-SUFFIX,youtube.la,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,youtube.li,PROXY"
     },
     {
       "category": "google",
@@ -274741,18 +275117,18 @@
       "category": "google",
       "origins": [
         "google",
-        "proxy",
         "proxy_v2fly"
       ],
-      "rule": "DOMAIN-SUFFIX,youtubeeducation.com,PROXY"
+      "rule": "DOMAIN-SUFFIX,youtubebrandcast.com,PROXY"
     },
     {
       "category": "google",
       "origins": [
         "google",
+        "proxy",
         "proxy_v2fly"
       ],
-      "rule": "DOMAIN-SUFFIX,youtubeembeddedplayer.googleapis.com,PROXY"
+      "rule": "DOMAIN-SUFFIX,youtubeeducation.com,PROXY"
     },
     {
       "category": "google",
@@ -274823,14 +275199,6 @@
       "category": "google",
       "origins": [
         "google",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN-SUFFIX,youtubei.googleapis.com,PROXY"
-    },
-    {
-      "category": "google",
-      "origins": [
-        "google",
         "proxy",
         "proxy_v2fly"
       ],
@@ -274843,6 +275211,22 @@
         "proxy_v2fly"
       ],
       "rule": "DOMAIN-SUFFIX,youtubemobilesupport.com,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,youtubemusic.com,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,youtubetv.com,PROXY"
     },
     {
       "category": "google",
@@ -274861,6 +275245,54 @@
         "proxy_v2fly"
       ],
       "rule": "DOMAIN-SUFFIX,ytimg.com,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN,jnn-pa.googleapis.com,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN,wide-youtube.l.google.com,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN,youtube-ui.l.google.com,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN,youtube.googleapis.com,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN,youtubeembeddedplayer.googleapis.com,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN,youtubei.googleapis.com,PROXY"
     },
     {
       "category": "google",

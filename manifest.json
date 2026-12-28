@@ -1,5 +1,5 @@
 {
-  "config_sha256": "c6d34c96f59f28b23d9f5170a944cce65cf9c838aff240598daf11b457034146",
+  "config_sha256": "b089040499a572c3788f90b1c23fc307700812df52a60047d1910c1a3db7331a",
   "conflicts": [
     {
       "later": "DIRECT",
@@ -1234,7 +1234,7 @@
       "winner_source": "microsoft"
     }
   ],
-  "removed_exact_duplicates": 999,
+  "removed_exact_duplicates": 1017,
   "routing_cases": [
     {
       "actual": {
@@ -4010,9 +4010,9 @@
       "policy": "PROXY"
     }
   ],
-  "rules": 18665,
+  "rules": 18683,
   "schema_version": 2,
-  "shared_version": "44901906963d006ee2f4120bf4ffb2ed16a6e7686021d7fd0247da576f05ac44",
+  "shared_version": "184c5a08e36745490108b91f41c1cd182f1ee1a1892d44a4c3acaa0f0df729c1",
   "source_files_sha256": {
     "config/base.conf": "d8405d2cbe6773ae64d861a80994ad29845a1167c1f8ed0bda997849fd723acb",
     "config/shared.json": "648d492aa8922dc7ccfd51c40cf9c7e3a704e4d7c05652a4f91d5353c87b1bbf",
