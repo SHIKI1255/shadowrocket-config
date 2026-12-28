@@ -1,10 +1,10 @@
 {
-  "checked_at_utc": "2026-11-27T19:22:25Z",
+  "checked_at_utc": "2026-12-28T01:57:33Z",
   "note": "Maintenance activity only; failed validation never authorizes a release.",
-  "publication_result": "success",
-  "published_release_commit": "e74ebf7aa983dea5437227f815736851d7c56741",
-  "run_url": "https://github.com/SHIKI1255/shadowrocket-config/actions/runs/46056099296",
+  "publication_result": "skipped",
+  "published_release_commit": "8af7c09a5ddfc84159eebfe29599c514907ff0af",
+  "run_url": "https://github.com/SHIKI1255/shadowrocket-config/actions/runs/52205790975",
   "schema_version": 1,
-  "source_commit": "c8fa5b6098b91722830dd16b9cffd3d8fe0c2369",
-  "validation_result": "success"
+  "source_commit": "22aa687a8df32e8a6ccc1933ee07e0b96d85948b",
+  "validation_result": "failure"
 }
