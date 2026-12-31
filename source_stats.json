@@ -1,8 +1,8 @@
 {
   "clash": {
     "apple": {
-      "raw_count": 1710,
-      "retained_count": 1703,
+      "raw_count": 1711,
+      "retained_count": 1704,
       "rules": [
         "DOMAIN-SUFFIX,appleswift.com,DIRECT",
         "DOMAIN-SUFFIX,swift.org,DIRECT",
@@ -1548,6 +1548,7 @@
         "DOMAIN,api-edge.apps.apple.com,DIRECT",
         "DOMAIN,communities.apple.com,DIRECT",
         "DOMAIN,configuration.ls.apple.com,DIRECT",
+        "DOMAIN,device-config.pcms.apple.com,DIRECT",
         "DOMAIN,discussionschinese.apple.com,DIRECT",
         "DOMAIN,fides-pol.apple.com,DIRECT",
         "DOMAIN,gspe12-cn-ssl.ls.apple.com,DIRECT",
@@ -1711,31 +1712,31 @@
       "skipped": [
         {
           "file": "apple",
-          "line": 929,
+          "line": 930,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,advertising.apple.com,DIRECT"
         },
         {
           "file": "apple",
-          "line": 930,
+          "line": 931,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,api-adservices.apple.com,DIRECT"
         },
         {
           "file": "apple",
-          "line": 931,
+          "line": 932,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,iadsdk.apple.com,DIRECT"
         },
         {
           "file": "apple",
-          "line": 932,
+          "line": 933,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,iad.apple.com,DIRECT"
         },
         {
           "file": "apple",
-          "line": 933,
+          "line": 934,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,qwapi.com,DIRECT"
         }
@@ -1823,8 +1824,8 @@
       ]
     },
     "china": {
-      "raw_count": 9212,
-      "retained_count": 8226,
+      "raw_count": 9248,
+      "retained_count": 8261,
       "rules": [
         "DOMAIN-SUFFIX,alibaba,DIRECT",
         "DOMAIN-SUFFIX,alipay,DIRECT",
@@ -2042,6 +2043,7 @@
         "DOMAIN-SUFFIX,gitee.io,DIRECT",
         "DOMAIN-SUFFIX,giteeusercontent.com,DIRECT",
         "DOMAIN-SUFFIX,moark.com,DIRECT",
+        "DOMAIN-SUFFIX,oschina.cn,DIRECT",
         "DOMAIN-SUFFIX,oschina.net,DIRECT",
         "DOMAIN-SUFFIX,pgyer.com,DIRECT",
         "DOMAIN-SUFFIX,tracup.com,DIRECT",
@@ -2959,6 +2961,17 @@
         "DOMAIN-SUFFIX,6.cn,DIRECT",
         "DOMAIN-SUFFIX,6rooms.com,DIRECT",
         "DOMAIN-SUFFIX,xiu123.cn,DIRECT",
+        "DOMAIN-SUFFIX,allsaints.group,DIRECT",
+        "DOMAIN-SUFFIX,allsaints.site,DIRECT",
+        "DOMAIN-SUFFIX,allsaints.tv,DIRECT",
+        "DOMAIN-SUFFIX,allsaintsapp.cn,DIRECT",
+        "DOMAIN-SUFFIX,allsaintsm.com,DIRECT",
+        "DOMAIN-SUFFIX,allsaintsmusic.com,DIRECT",
+        "DOMAIN-SUFFIX,asofme.cn,DIRECT",
+        "DOMAIN-SUFFIX,asofme.com,DIRECT",
+        "DOMAIN-SUFFIX,asofone.cn,DIRECT",
+        "DOMAIN-SUFFIX,asofone.com,DIRECT",
+        "DOMAIN-SUFFIX,asofone.xyz,DIRECT",
         "DOMAIN-SUFFIX,anitabi.cn,DIRECT",
         "DOMAIN-SUFFIX,b612kaji.com,DIRECT",
         "DOMAIN-SUFFIX,kajicam.com,DIRECT",
@@ -5076,6 +5089,7 @@
         "DOMAIN-SUFFIX,yaduo.com,DIRECT",
         "DOMAIN-SUFFIX,zhuge.com,DIRECT",
         "DOMAIN-SUFFIX,ziniao.com,DIRECT",
+        "DOMAIN-SUFFIX,zjxingyun.xin,DIRECT",
         "DOMAIN-SUFFIX,b3log.org,DIRECT",
         "DOMAIN-SUFFIX,b3logfile.com,DIRECT",
         "DOMAIN-SUFFIX,hacpai.com,DIRECT",
@@ -5179,6 +5193,7 @@
         "DOMAIN-SUFFIX,miaoshou.net,DIRECT",
         "DOMAIN-SUFFIX,miaoshoucdn.com,DIRECT",
         "DOMAIN-SUFFIX,mingxuan.store,DIRECT",
+        "DOMAIN-SUFFIX,ngarihealth.com,DIRECT",
         "DOMAIN-SUFFIX,phirda.com,DIRECT",
         "DOMAIN-SUFFIX,sxyygh.com,DIRECT",
         "DOMAIN-SUFFIX,wenwo.com,DIRECT",
@@ -5197,6 +5212,7 @@
         "DOMAIN-SUFFIX,96225.com,DIRECT",
         "DOMAIN-SUFFIX,acftu.org,DIRECT",
         "DOMAIN-SUFFIX,bigdatacq.com,DIRECT",
+        "DOMAIN-SUFFIX,cddyjy.com,DIRECT",
         "DOMAIN-SUFFIX,cgigc.com.cn,DIRECT",
         "DOMAIN-SUFFIX,chinacdc.cn,DIRECT",
         "DOMAIN-SUFFIX,cma.cn,DIRECT",
@@ -5603,6 +5619,7 @@
         "DOMAIN-SUFFIX,medalink.cn,DIRECT",
         "DOMAIN-SUFFIX,cae.cn,DIRECT",
         "DOMAIN-SUFFIX,cas.cn,DIRECT",
+        "DOMAIN-SUFFIX,cass.cn,DIRECT",
         "DOMAIN-SUFFIX,chinabooktrading.com,DIRECT",
         "DOMAIN-SUFFIX,chinaxiv.org,DIRECT",
         "DOMAIN-SUFFIX,cidp.com.cn,DIRECT",
@@ -5707,6 +5724,7 @@
         "DOMAIN-SUFFIX,instreet.com,DIRECT",
         "DOMAIN-SUFFIX,doubao-dev.com,DIRECT",
         "DOMAIN-SUFFIX,doubao.com,DIRECT",
+        "DOMAIN-SUFFIX,doubao.link,DIRECT",
         "DOMAIN-SUFFIX,doubaoapps.com,DIRECT",
         "DOMAIN-SUFFIX,doubaocdn.com,DIRECT",
         "DOMAIN-SUFFIX,hi-butterfly.cn,DIRECT",
@@ -5744,6 +5762,7 @@
         "DOMAIN-SUFFIX,qianwen.aliyun.com,DIRECT",
         "DOMAIN-SUFFIX,qianwen.com,DIRECT",
         "DOMAIN-SUFFIX,qianwenai.com,DIRECT",
+        "DOMAIN-SUFFIX,qianwenaiapi.com,DIRECT",
         "DOMAIN-SUFFIX,tongyi.aliyun.com,DIRECT",
         "DOMAIN-SUFFIX,tongyi.com,DIRECT",
         "DOMAIN-SUFFIX,antafu.com,DIRECT",
@@ -5752,7 +5771,10 @@
         "DOMAIN-SUFFIX,happyhorse.cn,DIRECT",
         "DOMAIN-SUFFIX,happyshrimp.cn,DIRECT",
         "DOMAIN-SUFFIX,sleeplesshorizon.cn,DIRECT",
+        "DOMAIN-SUFFIX,modelscope.cn,DIRECT",
+        "DOMAIN-SUFFIX,chat.baidu.com,DIRECT",
         "DOMAIN-SUFFIX,wenxin.baidu.com,DIRECT",
+        "DOMAIN-SUFFIX,yiyan.baidu.com,DIRECT",
         "DOMAIN-SUFFIX,dumate.cn,DIRECT",
         "DOMAIN-SUFFIX,appmiaoda.com,DIRECT",
         "DOMAIN-SUFFIX,miaoda.cn,DIRECT",
@@ -5768,6 +5790,7 @@
         "DOMAIN-SUFFIX,moonshot.cn,DIRECT",
         "DOMAIN-SUFFIX,xinghuo.xfyun.cn,DIRECT",
         "DOMAIN-SUFFIX,hailuoai.com,DIRECT",
+        "DOMAIN-SUFFIX,minimax.cn,DIRECT",
         "DOMAIN-SUFFIX,minimaxi.com,DIRECT",
         "DOMAIN-SUFFIX,xingyeai.com,DIRECT",
         "DOMAIN-SUFFIX,chatterfly.cn,DIRECT",
@@ -5821,6 +5844,7 @@
         "DOMAIN-SUFFIX,hivoice.cn,DIRECT",
         "DOMAIN-SUFFIX,unisound.com,DIRECT",
         "DOMAIN-SUFFIX,yunzhisheng.cn,DIRECT",
+        "DOMAIN-SUFFIX,siliconflow.cn,DIRECT",
         "DOMAIN-SUFFIX,asklink.com,DIRECT",
         "DOMAIN-SUFFIX,easytier.cn,DIRECT",
         "DOMAIN-SUFFIX,feihengip.com,DIRECT",
@@ -6214,6 +6238,7 @@
         "DOMAIN-SUFFIX,caoliao.net,DIRECT",
         "DOMAIN-SUFFIX,clewm.net,DIRECT",
         "DOMAIN-SUFFIX,cli.im,DIRECT",
+        "DOMAIN-SUFFIX,cgsan.com,DIRECT",
         "DOMAIN-SUFFIX,choiceform.com,DIRECT",
         "DOMAIN-SUFFIX,chuimg.com,DIRECT",
         "DOMAIN-SUFFIX,xiachufang.com,DIRECT",
@@ -6448,6 +6473,8 @@
         "DOMAIN-SUFFIX,oss-cn-zhangjiakou.aliyuncs.com,DIRECT",
         "DOMAIN-SUFFIX,oss-enet.aliyuncs.com,DIRECT",
         "DOMAIN-SUFFIX,registry.aliyuncs.com,DIRECT",
+        "DOMAIN-SUFFIX,cn-beijing.maas.aliyuncs.com,DIRECT",
+        "DOMAIN-SUFFIX,dashscope.aliyuncs.com,DIRECT",
         "DOMAIN-SUFFIX,a-map.cn,DIRECT",
         "DOMAIN-SUFFIX,a-map.co,DIRECT",
         "DOMAIN-SUFFIX,a-map.link,DIRECT",
@@ -6490,6 +6517,7 @@
         "DOMAIN-SUFFIX,ucweb.com,DIRECT",
         "DOMAIN-SUFFIX,uczzd.cn,DIRECT",
         "DOMAIN-SUFFIX,cnzz.com,DIRECT",
+        "DOMAIN-SUFFIX,effirst.com,DIRECT",
         "DOMAIN-SUFFIX,mobmore.com,DIRECT",
         "DOMAIN-SUFFIX,puata.info,DIRECT",
         "DOMAIN-SUFFIX,shujupie.com,DIRECT",
@@ -6708,6 +6736,7 @@
         "DOMAIN-SUFFIX,shuyifuwu.com.cn,DIRECT",
         "DOMAIN-SUFFIX,solarcloud.top,DIRECT",
         "DOMAIN-SUFFIX,91.com,DIRECT",
+        "DOMAIN-SUFFIX,aipage.cn,DIRECT",
         "DOMAIN-SUFFIX,aipage.com,DIRECT",
         "DOMAIN-SUFFIX,antpcdn.com,DIRECT",
         "DOMAIN-SUFFIX,apollo.auto,DIRECT",
@@ -6723,6 +6752,7 @@
         "DOMAIN-SUFFIX,baiducontent.com,DIRECT",
         "DOMAIN-SUFFIX,baidupcs.com,DIRECT",
         "DOMAIN-SUFFIX,baidustatic.com,DIRECT",
+        "DOMAIN-SUFFIX,baiduyijian.com,DIRECT",
         "DOMAIN-SUFFIX,baiduyuncdn.cn,DIRECT",
         "DOMAIN-SUFFIX,baiduyuncdn.com,DIRECT",
         "DOMAIN-SUFFIX,baiduyuncdn.net,DIRECT",
@@ -6732,6 +6762,7 @@
         "DOMAIN-SUFFIX,bce-cdn.com,DIRECT",
         "DOMAIN-SUFFIX,bce-cdn.net,DIRECT",
         "DOMAIN-SUFFIX,bcebos.com,DIRECT",
+        "DOMAIN-SUFFIX,bcehost.com,DIRECT",
         "DOMAIN-SUFFIX,bcelive.com,DIRECT",
         "DOMAIN-SUFFIX,bdcloudapi.com,DIRECT",
         "DOMAIN-SUFFIX,bdimg.com,DIRECT",
@@ -6744,6 +6775,7 @@
         "DOMAIN-SUFFIX,bdydns.com,DIRECT",
         "DOMAIN-SUFFIX,bdydns.net,DIRECT",
         "DOMAIN-SUFFIX,chuanke.com,DIRECT",
+        "DOMAIN-SUFFIX,cysuo.com,DIRECT",
         "DOMAIN-SUFFIX,dlnel.com,DIRECT",
         "DOMAIN-SUFFIX,dlnel.org,DIRECT",
         "DOMAIN-SUFFIX,duapp.com,DIRECT",
@@ -8385,6 +8417,7 @@
         "DOMAIN-SUFFIX,tencentcloudapi.com,DIRECT",
         "DOMAIN-SUFFIX,tencentcloudclub.com,DIRECT",
         "DOMAIN-SUFFIX,tencentcloudcr.com,DIRECT",
+        "DOMAIN-SUFFIX,tencentcloudmaas.com,DIRECT",
         "DOMAIN-SUFFIX,tencentcloudmarket.com,DIRECT",
         "DOMAIN-SUFFIX,tencentcloudns.com,DIRECT",
         "DOMAIN-SUFFIX,tencentcloudsec.com,DIRECT",
@@ -8403,6 +8436,7 @@
         "DOMAIN-SUFFIX,tencentelasticsearch.com,DIRECT",
         "DOMAIN-SUFFIX,tencentid.com,DIRECT",
         "DOMAIN-SUFFIX,tencentidentity.com,DIRECT",
+        "DOMAIN-SUFFIX,tencentmaas.com,DIRECT",
         "DOMAIN-SUFFIX,tencentproxy.com,DIRECT",
         "DOMAIN-SUFFIX,tencentrio.com,DIRECT",
         "DOMAIN-SUFFIX,tencenttid.com,DIRECT",
@@ -9500,6 +9534,7 @@
         "DOMAIN-SUFFIX,kanzhun.com,DIRECT",
         "DOMAIN-SUFFIX,kaopu001.com,DIRECT",
         "DOMAIN-SUFFIX,kcttpa.com,DIRECT",
+        "DOMAIN-SUFFIX,kdgalaxy.com,DIRECT",
         "DOMAIN-SUFFIX,kejet.net,DIRECT",
         "DOMAIN-SUFFIX,keyoo.com,DIRECT",
         "DOMAIN-SUFFIX,kimiss.com,DIRECT",
@@ -9947,6 +9982,7 @@
         "DOMAIN-SUFFIX,yinhang123.net,DIRECT",
         "DOMAIN-SUFFIX,yinyuetai.com,DIRECT",
         "DOMAIN-SUFFIX,yinzhaowang.com,DIRECT",
+        "DOMAIN-SUFFIX,yiqiaigc.com,DIRECT",
         "DOMAIN-SUFFIX,yiqifa.com,DIRECT",
         "DOMAIN-SUFFIX,yiqifa.org,DIRECT",
         "DOMAIN-SUFFIX,yitaifang.com,DIRECT",
@@ -11322,55 +11358,55 @@
         },
         {
           "file": "aliyun",
-          "line": 86,
+          "line": 90,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,acjs.aliyun.com,DIRECT"
         },
         {
           "file": "aliyun",
-          "line": 87,
+          "line": 91,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,adash-emas.cn-hangzhou.aliyuncs.com,DIRECT"
         },
         {
           "file": "aliyun",
-          "line": 88,
+          "line": 92,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,adash.man.aliyuncs.com,DIRECT"
         },
         {
           "file": "aliyun",
-          "line": 89,
+          "line": 93,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,alimama.alicdn.com,DIRECT"
         },
         {
           "file": "aliyun",
-          "line": 90,
+          "line": 94,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,atanx.alicdn.com,DIRECT"
         },
         {
           "file": "aliyun",
-          "line": 91,
+          "line": 95,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,atanx2.alicdn.com,DIRECT"
         },
         {
           "file": "aliyun",
-          "line": 92,
+          "line": 96,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,baichuan-sdk.alicdn.com,DIRECT"
         },
         {
           "file": "aliyun",
-          "line": 93,
+          "line": 97,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,nbsdk-baichuan.alicdn.com,DIRECT"
         },
         {
           "file": "aliyun",
-          "line": 94,
+          "line": 98,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,tce.alicdn.com,DIRECT"
         },
@@ -11448,133 +11484,133 @@
         },
         {
           "file": "umeng",
-          "line": 13,
+          "line": 14,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,aaid.umeng.com,DIRECT"
         },
         {
           "file": "umeng",
-          "line": 14,
+          "line": 15,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,alog.umeng.com,DIRECT"
         },
         {
           "file": "umeng",
-          "line": 15,
+          "line": 16,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,alog.umengcloud.com,DIRECT"
         },
         {
           "file": "umeng",
-          "line": 16,
+          "line": 17,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,alogs.umeng.com,DIRECT"
         },
         {
           "file": "umeng",
-          "line": 17,
+          "line": 18,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,alogus.umeng.com,DIRECT"
         },
         {
           "file": "umeng",
-          "line": 18,
+          "line": 19,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,ar.umeng.com,DIRECT"
         },
         {
           "file": "umeng",
-          "line": 19,
+          "line": 20,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,aspect-upush.umeng.com,DIRECT"
         },
         {
           "file": "umeng",
-          "line": 20,
+          "line": 21,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,audid.umeng.com,DIRECT"
         },
         {
           "file": "umeng",
-          "line": 21,
+          "line": 22,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,ccs.umeng.com,DIRECT"
         },
         {
           "file": "umeng",
-          "line": 22,
+          "line": 23,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,cnlogs.umeng.com,DIRECT"
         },
         {
           "file": "umeng",
-          "line": 23,
+          "line": 24,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,cnlogs.umengcloud.com,DIRECT"
         },
         {
           "file": "umeng",
-          "line": 24,
+          "line": 25,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,log.umtrack.com,DIRECT"
         },
         {
           "file": "umeng",
-          "line": 25,
+          "line": 26,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,new-aaid.umeng.com,DIRECT"
         },
         {
           "file": "umeng",
-          "line": 26,
+          "line": 27,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,new-aaid.umeng.com.gds.alibabadns.com,DIRECT"
         },
         {
           "file": "umeng",
-          "line": 27,
+          "line": 28,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,oc.umeng.com,DIRECT"
         },
         {
           "file": "umeng",
-          "line": 28,
+          "line": 29,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,plbslog.umeng.com,DIRECT"
         },
         {
           "file": "umeng",
-          "line": 29,
+          "line": 30,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,resolve.umeng.com,DIRECT"
         },
         {
           "file": "umeng",
-          "line": 30,
+          "line": 31,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,ulogs.umeng.com,DIRECT"
         },
         {
           "file": "umeng",
-          "line": 31,
+          "line": 32,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,ulogs.umengcloud.com,DIRECT"
         },
         {
           "file": "umeng",
-          "line": 32,
+          "line": 33,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,utoken.umeng.com,DIRECT"
         },
         {
           "file": "umeng",
-          "line": 33,
+          "line": 34,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,w.cnzz.com,DIRECT"
         },
         {
           "file": "umeng",
-          "line": 34,
+          "line": 35,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,z.gds.cnzz.com,DIRECT"
         },
@@ -11856,301 +11892,301 @@
         },
         {
           "file": "baidu",
-          "line": 89,
+          "line": 93,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,adscdn.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 90,
+          "line": 94,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,adx.xiaodutv.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 91,
+          "line": 95,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,afd.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 92,
+          "line": 96,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,afdconf.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 93,
+          "line": 97,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,baifen.music.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 94,
+          "line": 98,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,bzclk.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 95,
+          "line": 99,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,cb.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 96,
+          "line": 100,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,cbjs.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 97,
+          "line": 101,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,cm.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 98,
+          "line": 102,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,cpro.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 99,
+          "line": 103,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,cpro.baidustatic.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 100,
+          "line": 104,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,cpu.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 101,
+          "line": 105,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,cstm.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 102,
+          "line": 106,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,drmcmm.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 103,
+          "line": 107,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,duiwai.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 104,
+          "line": 108,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,dup.baidustatic.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 105,
+          "line": 109,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,eclick.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 106,
+          "line": 110,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,ecma.bdimg.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 107,
+          "line": 111,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,ecmb.bdimg.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 108,
+          "line": 112,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,ecmc.bdimg.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 109,
+          "line": 113,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,eduad.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 110,
+          "line": 114,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,eiv.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 111,
+          "line": 115,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,fclick.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 112,
+          "line": 116,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,fclog.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 113,
+          "line": 117,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,h2tcbox.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 114,
+          "line": 118,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,hao123union.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 115,
+          "line": 119,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,hm.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 116,
+          "line": 120,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,hmma.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 117,
+          "line": 121,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,imgstat.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 118,
+          "line": 122,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,iwanad.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 119,
+          "line": 123,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,miaowu.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 120,
+          "line": 124,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,mipcache.bdstatic.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 121,
+          "line": 125,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,mobads.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 122,
+          "line": 126,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,mobads-logs.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 123,
+          "line": 127,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,mobads-pre-config.cdn.bcebos.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 124,
+          "line": 128,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,mountain.zhidao.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 125,
+          "line": 129,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,nsclick.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 126,
+          "line": 130,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,nsclickvideo.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 127,
+          "line": 131,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,pimlog.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 128,
+          "line": 132,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,pos.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 129,
+          "line": 133,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,sclick.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 130,
+          "line": 134,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,spcode.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 131,
+          "line": 135,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,tcbox.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 132,
+          "line": 136,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,ubmcvideo.baidustatic.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 133,
+          "line": 137,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,union.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 134,
+          "line": 138,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,unionimage.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 135,
+          "line": 139,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,wangmeng.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 136,
+          "line": 140,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,wkctj.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 137,
+          "line": 141,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,wm.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 138,
+          "line": 142,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,zz.bdstatic.com,DIRECT"
         },
@@ -12258,169 +12294,169 @@
         },
         {
           "file": "bytedance",
-          "line": 398,
+          "line": 400,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,ad.toutiao.com,DIRECT"
         },
         {
           "file": "bytedance",
-          "line": 399,
+          "line": 401,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,bds.snssdk.com,DIRECT"
         },
         {
           "file": "bytedance",
-          "line": 400,
+          "line": 402,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,byteadverts.com,DIRECT"
         },
         {
           "file": "bytedance",
-          "line": 401,
+          "line": 403,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,csjplatform.com,DIRECT"
         },
         {
           "file": "bytedance",
-          "line": 402,
+          "line": 404,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,ctobsnssdk.com,DIRECT"
         },
         {
           "file": "bytedance",
-          "line": 403,
+          "line": 405,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,dig.bdurl.net,DIRECT"
         },
         {
           "file": "bytedance",
-          "line": 404,
+          "line": 406,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,extlog.snssdk.com,DIRECT"
         },
         {
           "file": "bytedance",
-          "line": 405,
+          "line": 407,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,i.snssdk.com,DIRECT"
         },
         {
           "file": "bytedance",
-          "line": 406,
+          "line": 408,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,log.zijieapi.com,DIRECT"
         },
         {
           "file": "bytedance",
-          "line": 407,
+          "line": 409,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,mcs.snssdk.com,DIRECT"
         },
         {
           "file": "bytedance",
-          "line": 408,
+          "line": 410,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,pangle.cn,DIRECT"
         },
         {
           "file": "bytedance",
-          "line": 409,
+          "line": 411,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,pangolin-dsp-toutiao-b.com,DIRECT"
         },
         {
           "file": "bytedance",
-          "line": 410,
+          "line": 412,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,pangolin-dsp-toutiao.com,DIRECT"
         },
         {
           "file": "bytedance",
-          "line": 411,
+          "line": 413,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,pangolin-hl.snssdk.com,DIRECT"
         },
         {
           "file": "bytedance",
-          "line": 412,
+          "line": 414,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,pangolin-lf.snssdk.com,DIRECT"
         },
         {
           "file": "bytedance",
-          "line": 413,
+          "line": 415,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,pangolin-lq.snssdk.com,DIRECT"
         },
         {
           "file": "bytedance",
-          "line": 414,
+          "line": 416,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,pangolin-sdk-toutiao-b.com,DIRECT"
         },
         {
           "file": "bytedance",
-          "line": 415,
+          "line": 417,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,pangolin-sdk-toutiao.com,DIRECT"
         },
         {
           "file": "bytedance",
-          "line": 416,
+          "line": 418,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,pangolin-sdk-toutiao1.com,DIRECT"
         },
         {
           "file": "bytedance",
-          "line": 417,
+          "line": 419,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,pangolin.snssdk.com,DIRECT"
         },
         {
           "file": "bytedance",
-          "line": 418,
+          "line": 420,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,panplayable-toutiao-b.com,DIRECT"
         },
         {
           "file": "bytedance",
-          "line": 419,
+          "line": 421,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,panplayable-toutiao.com,DIRECT"
         },
         {
           "file": "bytedance",
-          "line": 420,
+          "line": 422,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,pglstatp-sdk-toutiao.com,DIRECT"
         },
         {
           "file": "bytedance",
-          "line": 421,
+          "line": 423,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,pglstatp-snssdk-toutiao.com,DIRECT"
         },
         {
           "file": "bytedance",
-          "line": 422,
+          "line": 424,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,pglstatp-toutiao-b.com,DIRECT"
         },
         {
           "file": "bytedance",
-          "line": 423,
+          "line": 425,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,pglstatp-toutiao.com,DIRECT"
         },
         {
           "file": "bytedance",
-          "line": 424,
+          "line": 426,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,sf3-ttcdn-tos.pstatp.com,DIRECT"
         },
         {
           "file": "bytedance",
-          "line": 425,
+          "line": 427,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,shoppingads.cn,DIRECT"
         },
@@ -13276,8 +13312,8 @@
       ]
     },
     "crypto": {
-      "raw_count": 248,
-      "retained_count": 246,
+      "raw_count": 249,
+      "retained_count": 247,
       "rules": [
         "DOMAIN-SUFFIX,asproex.com,PROXY",
         "DOMAIN-SUFFIX,asproexapi.com,PROXY",
@@ -13496,6 +13532,7 @@
         "DOMAIN-SUFFIX,mexc.com,PROXY",
         "DOMAIN-SUFFIX,mexcsensors.com,PROXY",
         "DOMAIN-SUFFIX,mytokenapi.com,PROXY",
+        "DOMAIN-SUFFIX,nano.org,PROXY",
         "DOMAIN-SUFFIX,nodereal.io,PROXY",
         "DOMAIN-SUFFIX,oasis.io,PROXY",
         "DOMAIN-SUFFIX,onemoment.cc,PROXY",
@@ -13542,8 +13579,8 @@
       ]
     },
     "gemini": {
-      "raw_count": 63,
-      "retained_count": 63,
+      "raw_count": 64,
+      "retained_count": 64,
       "rules": [
         "DOMAIN-SUFFIX,deepmind.com,PROXY",
         "DOMAIN-SUFFIX,deepmind.google,PROXY",
@@ -13576,6 +13613,7 @@
         "DOMAIN,appsgenaiserver-pa.clients6.google.com,PROXY",
         "DOMAIN,appsgenaiserver-pa.googleapis.com,PROXY",
         "DOMAIN-SUFFIX,g.ai,PROXY",
+        "DOMAIN-SUFFIX,google.ai,PROXY",
         "DOMAIN,cloudaicompanion.googleapis.com,PROXY",
         "DOMAIN,cloudcode-pa.googleapis.com,PROXY",
         "DOMAIN,daily-cloudcode-pa.googleapis.com,PROXY",
@@ -13612,8 +13650,8 @@
       "skipped": []
     },
     "github": {
-      "raw_count": 66,
-      "retained_count": 62,
+      "raw_count": 47,
+      "retained_count": 43,
       "rules": [
         "DOMAIN-SUFFIX,githubcopilot.com,PROXY",
         "DOMAIN,copilot-proxy.githubusercontent.com,PROXY",
@@ -13657,26 +13695,7 @@
         "DOMAIN,github-production-repository-image-32fea6.s3.amazonaws.com,PROXY",
         "DOMAIN,github-production-upload-manifest-file-7fdce7.s3.amazonaws.com,PROXY",
         "DOMAIN,github-production-user-asset-6210df.s3.amazonaws.com,PROXY",
-        "DOMAIN,productionresultssa0.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa1.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa2.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa3.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa4.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa5.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa6.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa7.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa8.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa9.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa10.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa11.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa12.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa13.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa14.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa15.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa16.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa17.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa18.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa19.blob.core.windows.net,PROXY"
+        "DOMAIN-REGEX,^productionresultssa\\d+\\.blob\\.core\\.windows\\.net$,PROXY"
       ],
       "skipped": [
         {
@@ -13693,21 +13712,21 @@
         },
         {
           "file": "github",
-          "line": 65,
+          "line": 46,
           "reason": "telemetry attribute",
           "rule": "DOMAIN-SUFFIX,cafe.github.com,PROXY"
         },
         {
           "file": "github",
-          "line": 66,
+          "line": 47,
           "reason": "telemetry attribute",
           "rule": "DOMAIN-SUFFIX,collector.github.com,PROXY"
         }
       ]
     },
     "google": {
-      "raw_count": 1156,
-      "retained_count": 973,
+      "raw_count": 1159,
+      "retained_count": 975,
       "rules": [
         "DOMAIN-SUFFIX,android,PROXY",
         "DOMAIN-SUFFIX,android.com,PROXY",
@@ -13854,6 +13873,7 @@
         "DOMAIN,appsgenaiserver-pa.clients6.google.com,PROXY",
         "DOMAIN,appsgenaiserver-pa.googleapis.com,PROXY",
         "DOMAIN-SUFFIX,g.ai,PROXY",
+        "DOMAIN-SUFFIX,google.ai,PROXY",
         "DOMAIN,cloudaicompanion.googleapis.com,PROXY",
         "DOMAIN,cloudcode-pa.googleapis.com,PROXY",
         "DOMAIN,daily-cloudcode-pa.googleapis.com,PROXY",
@@ -14525,6 +14545,7 @@
         "DOMAIN-SUFFIX,googlefiber.com,PROXY",
         "DOMAIN-SUFFIX,googlefiber.net,PROXY",
         "DOMAIN-SUFFIX,googlefinland.com,PROXY",
+        "DOMAIN-SUFFIX,googlegroups.com,PROXY",
         "DOMAIN-SUFFIX,googlemail.com,PROXY",
         "DOMAIN-SUFFIX,googlemaps.com,PROXY",
         "DOMAIN-SUFFIX,googlepagecreator.com,PROXY",
@@ -14812,981 +14833,987 @@
         },
         {
           "file": "google",
-          "line": 390,
+          "line": 391,
           "reason": "attribute filter",
           "rule": "DOMAIN-SUFFIX,gstatic.cn,PROXY"
         },
         {
           "file": "google",
-          "line": 392,
+          "line": 393,
           "reason": "attribute filter",
           "rule": "DOMAIN-SUFFIX,gstaticcnapps.cn,PROXY"
         },
         {
           "file": "google",
-          "line": 538,
+          "line": 539,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,2mdn-cn.net,PROXY"
         },
         {
           "file": "google",
-          "line": 539,
+          "line": 540,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,2mdn.net,PROXY"
         },
         {
           "file": "google",
-          "line": 540,
+          "line": 541,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,admob-cn.com,PROXY"
         },
         {
           "file": "google",
-          "line": 541,
+          "line": 542,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,admob.com,PROXY"
         },
         {
           "file": "google",
-          "line": 542,
-          "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,adsense.com,PROXY"
-        },
-        {
-          "file": "google",
           "line": 543,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,adsensecustomsearchads.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,adsbygoogle.com,PROXY"
         },
         {
           "file": "google",
           "line": 544,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,adsenseformobileapps.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,adsense.com,PROXY"
         },
         {
           "file": "google",
           "line": 545,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,adservice.google.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,adsensecustomsearchads.com,PROXY"
         },
         {
           "file": "google",
           "line": 546,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,adtrafficquality.google,PROXY"
+          "rule": "DOMAIN-SUFFIX,adsenseformobileapps.com,PROXY"
         },
         {
           "file": "google",
           "line": 547,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,advertisercommunity.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,adservice.google.com,PROXY"
         },
         {
           "file": "google",
           "line": 548,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,advertiserscommunity.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,adtrafficquality.google,PROXY"
         },
         {
           "file": "google",
           "line": 549,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,adwords-community.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,advertisercommunity.com,PROXY"
         },
         {
           "file": "google",
           "line": 550,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,adwords.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,advertiserscommunity.com,PROXY"
         },
         {
           "file": "google",
           "line": 551,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,adwordsexpress.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,adwords-community.com,PROXY"
         },
         {
           "file": "google",
           "line": 552,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,analytics-alv.google.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,adwords.com,PROXY"
         },
         {
           "file": "google",
           "line": 553,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,app-ads-services.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,adwordsexpress.com,PROXY"
         },
         {
           "file": "google",
           "line": 554,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,app-analytics-services.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,analytics-alv.google.com,PROXY"
         },
         {
           "file": "google",
           "line": 555,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,app-analytics-services-att.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,app-ads-services.com,PROXY"
         },
         {
           "file": "google",
           "line": 556,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,app-measurement-cn.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,app-analytics-services.com,PROXY"
         },
         {
           "file": "google",
           "line": 557,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,app-measurement.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,app-analytics-services-att.com,PROXY"
         },
         {
           "file": "google",
           "line": 558,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,doubleclick-cn.net,PROXY"
+          "rule": "DOMAIN-SUFFIX,app-measurement-cn.com,PROXY"
         },
         {
           "file": "google",
           "line": 559,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,doubleclick.cn,PROXY"
+          "rule": "DOMAIN-SUFFIX,app-measurement.com,PROXY"
         },
         {
           "file": "google",
           "line": 560,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,doubleclick.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,doubleclick-cn.net,PROXY"
         },
         {
           "file": "google",
           "line": 561,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,doubleclick.net,PROXY"
+          "rule": "DOMAIN-SUFFIX,doubleclick.cn,PROXY"
         },
         {
           "file": "google",
           "line": 562,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,doubleclick.ne.jp,PROXY"
+          "rule": "DOMAIN-SUFFIX,doubleclick.com,PROXY"
         },
         {
           "file": "google",
           "line": 563,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,fcmatch.google.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,doubleclick.net,PROXY"
         },
         {
           "file": "google",
           "line": 564,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,google-analytics-cn.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,doubleclick.ne.jp,PROXY"
         },
         {
           "file": "google",
           "line": 565,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,google-analytics.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,fcmatch.google.com,PROXY"
         },
         {
           "file": "google",
           "line": 566,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,googleadapis.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,google-analytics-cn.com,PROXY"
         },
         {
           "file": "google",
           "line": 567,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,googleadapis.l.google.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,google-analytics.com,PROXY"
         },
         {
           "file": "google",
           "line": 568,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,googleads-cn.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,googleadapis.com,PROXY"
         },
         {
           "file": "google",
           "line": 569,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,googleads.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,googleadapis.l.google.com,PROXY"
         },
         {
           "file": "google",
           "line": 570,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,googleadservices-cn.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,googleads-cn.com,PROXY"
         },
         {
           "file": "google",
           "line": 571,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,googleadservices.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,googleads.com,PROXY"
         },
         {
           "file": "google",
           "line": 572,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,googleadsserving.cn,PROXY"
+          "rule": "DOMAIN-SUFFIX,googleadservices-cn.com,PROXY"
         },
         {
           "file": "google",
           "line": 573,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,googleanalytics.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,googleadservices.com,PROXY"
         },
         {
           "file": "google",
           "line": 574,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,googleoptimize-cn.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,googleadsserving.cn,PROXY"
         },
         {
           "file": "google",
           "line": 575,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,googleoptimize.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,googleanalytics.com,PROXY"
         },
         {
           "file": "google",
           "line": 576,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,googlesyndication-cn.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,googleoptimize-cn.com,PROXY"
         },
         {
           "file": "google",
           "line": 577,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,googlesyndication.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,googleoptimize.com,PROXY"
         },
         {
           "file": "google",
           "line": 578,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,googletagmanager-cn.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,googlesyndication-cn.com,PROXY"
         },
         {
           "file": "google",
           "line": 579,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,googletagmanager.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,googlesyndication.com,PROXY"
         },
         {
           "file": "google",
           "line": 580,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,googletagservices-cn.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,googletagmanager-cn.com,PROXY"
         },
         {
           "file": "google",
           "line": 581,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,googletagservices.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,googletagmanager.com,PROXY"
         },
         {
           "file": "google",
           "line": 582,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,googletraveladservices-cn.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,googletagservices-cn.com,PROXY"
         },
         {
           "file": "google",
           "line": 583,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,googletraveladservices.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,googletagservices.com,PROXY"
         },
         {
           "file": "google",
           "line": 584,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,googlevads-cn.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,googletraveladservices-cn.com,PROXY"
         },
         {
           "file": "google",
           "line": 585,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,mail-ads.google.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,googletraveladservices.com,PROXY"
         },
         {
           "file": "google",
           "line": 586,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,mobileads.google.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,googlevads-cn.com,PROXY"
         },
         {
           "file": "google",
           "line": 587,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,marketingplatform.google.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,mail-ads.google.com,PROXY"
         },
         {
           "file": "google",
           "line": 588,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,pagead.l.google.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,mobileads.google.com,PROXY"
         },
         {
           "file": "google",
           "line": 589,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,partnerad.l.google.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,marketingplatform.google.com,PROXY"
         },
         {
           "file": "google",
           "line": 590,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,urchin.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,pagead.l.google.com,PROXY"
         },
         {
           "file": "google",
           "line": 591,
           "reason": "ads attribute",
+          "rule": "DOMAIN-SUFFIX,partnerad.l.google.com,PROXY"
+        },
+        {
+          "file": "google",
+          "line": 592,
+          "reason": "ads attribute",
+          "rule": "DOMAIN-SUFFIX,urchin.com,PROXY"
+        },
+        {
+          "file": "google",
+          "line": 593,
+          "reason": "ads attribute",
           "rule": "DOMAIN,analytics.google.com,PROXY"
-        },
-        {
-          "file": "google",
-          "line": 597,
-          "reason": "attribute filter",
-          "rule": "DOMAIN-SUFFIX,265.com,PROXY"
-        },
-        {
-          "file": "google",
-          "line": 598,
-          "reason": "attribute filter",
-          "rule": "DOMAIN-SUFFIX,gvt1-cn.com,PROXY"
         },
         {
           "file": "google",
           "line": 599,
           "reason": "attribute filter",
-          "rule": "DOMAIN-SUFFIX,gvt2-cn.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,265.com,PROXY"
         },
         {
           "file": "google",
           "line": 600,
           "reason": "attribute filter",
-          "rule": "DOMAIN,recaptcha-cn.net,PROXY"
+          "rule": "DOMAIN-SUFFIX,gvt1-cn.com,PROXY"
         },
         {
           "file": "google",
           "line": 601,
           "reason": "attribute filter",
-          "rule": "DOMAIN,recaptcha.net,PROXY"
+          "rule": "DOMAIN-SUFFIX,gvt2-cn.com,PROXY"
         },
         {
           "file": "google",
           "line": 602,
           "reason": "attribute filter",
-          "rule": "DOMAIN,www.recaptcha-cn.net,PROXY"
+          "rule": "DOMAIN,recaptcha-cn.net,PROXY"
         },
         {
           "file": "google",
           "line": 603,
           "reason": "attribute filter",
+          "rule": "DOMAIN,recaptcha.net,PROXY"
+        },
+        {
+          "file": "google",
+          "line": 604,
+          "reason": "attribute filter",
+          "rule": "DOMAIN,www.recaptcha-cn.net,PROXY"
+        },
+        {
+          "file": "google",
+          "line": 605,
+          "reason": "attribute filter",
           "rule": "DOMAIN,www.recaptcha.net,PROXY"
-        },
-        {
-          "file": "google",
-          "line": 609,
-          "reason": "attribute filter",
-          "rule": "DOMAIN,2mdn-cn.net,PROXY"
-        },
-        {
-          "file": "google",
-          "line": 610,
-          "reason": "attribute filter",
-          "rule": "DOMAIN,2mdn.net,PROXY"
         },
         {
           "file": "google",
           "line": 611,
           "reason": "attribute filter",
-          "rule": "DOMAIN,admob-cn.com,PROXY"
+          "rule": "DOMAIN,2mdn-cn.net,PROXY"
         },
         {
           "file": "google",
           "line": 612,
           "reason": "attribute filter",
-          "rule": "DOMAIN,adservice.google.com,PROXY"
+          "rule": "DOMAIN,2mdn.net,PROXY"
         },
         {
           "file": "google",
           "line": 613,
           "reason": "attribute filter",
-          "rule": "DOMAIN,app-analytics-services.com,PROXY"
+          "rule": "DOMAIN,admob-cn.com,PROXY"
         },
         {
           "file": "google",
           "line": 614,
           "reason": "attribute filter",
-          "rule": "DOMAIN,app-measurement-cn.com,PROXY"
+          "rule": "DOMAIN,adservice.google.com,PROXY"
         },
         {
           "file": "google",
           "line": 615,
           "reason": "attribute filter",
-          "rule": "DOMAIN,app-measurement.com,PROXY"
+          "rule": "DOMAIN,app-analytics-services.com,PROXY"
         },
         {
           "file": "google",
           "line": 616,
           "reason": "attribute filter",
-          "rule": "DOMAIN,apps5.oingo.com,PROXY"
+          "rule": "DOMAIN,app-measurement-cn.com,PROXY"
         },
         {
           "file": "google",
           "line": 617,
           "reason": "attribute filter",
-          "rule": "DOMAIN,avail.googleflights.net,PROXY"
+          "rule": "DOMAIN,app-measurement.com,PROXY"
         },
         {
           "file": "google",
           "line": 618,
           "reason": "attribute filter",
-          "rule": "DOMAIN,beacons.gcp.gvt2.com,PROXY"
+          "rule": "DOMAIN,apps5.oingo.com,PROXY"
         },
         {
           "file": "google",
           "line": 619,
           "reason": "attribute filter",
-          "rule": "DOMAIN,beacons.gvt2.com,PROXY"
+          "rule": "DOMAIN,avail.googleflights.net,PROXY"
         },
         {
           "file": "google",
           "line": 620,
           "reason": "attribute filter",
-          "rule": "DOMAIN,beacons2.gvt2.com,PROXY"
+          "rule": "DOMAIN,beacons.gcp.gvt2.com,PROXY"
         },
         {
           "file": "google",
           "line": 621,
           "reason": "attribute filter",
-          "rule": "DOMAIN,beacons3.gvt2.com,PROXY"
+          "rule": "DOMAIN,beacons.gvt2.com,PROXY"
         },
         {
           "file": "google",
           "line": 622,
           "reason": "attribute filter",
-          "rule": "DOMAIN,c.admob.com,PROXY"
+          "rule": "DOMAIN,beacons2.gvt2.com,PROXY"
         },
         {
           "file": "google",
           "line": 623,
           "reason": "attribute filter",
-          "rule": "DOMAIN,c.android.clients.google.com,PROXY"
+          "rule": "DOMAIN,beacons3.gvt2.com,PROXY"
         },
         {
           "file": "google",
           "line": 624,
           "reason": "attribute filter",
-          "rule": "DOMAIN,cache-management-prod.google.com,PROXY"
+          "rule": "DOMAIN,c.admob.com,PROXY"
         },
         {
           "file": "google",
           "line": 625,
           "reason": "attribute filter",
-          "rule": "DOMAIN,cache.pack.google.com,PROXY"
+          "rule": "DOMAIN,c.android.clients.google.com,PROXY"
         },
         {
           "file": "google",
           "line": 626,
           "reason": "attribute filter",
-          "rule": "DOMAIN,checkin.gstatic.com,PROXY"
+          "rule": "DOMAIN,cache-management-prod.google.com,PROXY"
         },
         {
           "file": "google",
           "line": 627,
           "reason": "attribute filter",
-          "rule": "DOMAIN,clickserve.cc-dt.com,PROXY"
+          "rule": "DOMAIN,cache.pack.google.com,PROXY"
         },
         {
           "file": "google",
           "line": 628,
           "reason": "attribute filter",
-          "rule": "DOMAIN,clickserve.dartsearch.net,PROXY"
+          "rule": "DOMAIN,checkin.gstatic.com,PROXY"
         },
         {
           "file": "google",
           "line": 629,
           "reason": "attribute filter",
-          "rule": "DOMAIN,clickserver.googleads.com,PROXY"
+          "rule": "DOMAIN,clickserve.cc-dt.com,PROXY"
         },
         {
           "file": "google",
           "line": 630,
           "reason": "attribute filter",
-          "rule": "DOMAIN,clientservices.googleapis.com,PROXY"
+          "rule": "DOMAIN,clickserve.dartsearch.net,PROXY"
         },
         {
           "file": "google",
           "line": 631,
           "reason": "attribute filter",
-          "rule": "DOMAIN,cn.widevine.com,PROXY"
+          "rule": "DOMAIN,clickserver.googleads.com,PROXY"
         },
         {
           "file": "google",
           "line": 632,
           "reason": "attribute filter",
-          "rule": "DOMAIN,connectivitycheck.gstatic.com,PROXY"
+          "rule": "DOMAIN,clientservices.googleapis.com,PROXY"
         },
         {
           "file": "google",
           "line": 633,
           "reason": "attribute filter",
-          "rule": "DOMAIN,csi.gstatic.com,PROXY"
+          "rule": "DOMAIN,cn.widevine.com,PROXY"
         },
         {
           "file": "google",
           "line": 634,
           "reason": "attribute filter",
-          "rule": "DOMAIN,dartsearch-cn.net,PROXY"
+          "rule": "DOMAIN,connectivitycheck.gstatic.com,PROXY"
         },
         {
           "file": "google",
           "line": 635,
           "reason": "attribute filter",
-          "rule": "DOMAIN,dg-meta.video.google.com,PROXY"
+          "rule": "DOMAIN,csi.gstatic.com,PROXY"
         },
         {
           "file": "google",
           "line": 636,
           "reason": "attribute filter",
-          "rule": "DOMAIN,dl.google.com,PROXY"
+          "rule": "DOMAIN,dartsearch-cn.net,PROXY"
         },
         {
           "file": "google",
           "line": 637,
           "reason": "attribute filter",
-          "rule": "DOMAIN,dl.l.google.com,PROXY"
+          "rule": "DOMAIN,dg-meta.video.google.com,PROXY"
         },
         {
           "file": "google",
           "line": 638,
           "reason": "attribute filter",
-          "rule": "DOMAIN,doubleclick-cn.net,PROXY"
+          "rule": "DOMAIN,dl.google.com,PROXY"
         },
         {
           "file": "google",
           "line": 639,
           "reason": "attribute filter",
-          "rule": "DOMAIN,doubleclick.net,PROXY"
+          "rule": "DOMAIN,dl.l.google.com,PROXY"
         },
         {
           "file": "google",
           "line": 640,
           "reason": "attribute filter",
-          "rule": "DOMAIN,download.mlcc.google.com,PROXY"
+          "rule": "DOMAIN,doubleclick-cn.net,PROXY"
         },
         {
           "file": "google",
           "line": 641,
           "reason": "attribute filter",
-          "rule": "DOMAIN,download.tensorflow.google.com,PROXY"
+          "rule": "DOMAIN,doubleclick.net,PROXY"
         },
         {
           "file": "google",
           "line": 642,
           "reason": "attribute filter",
-          "rule": "DOMAIN,fontfiles.googleapis.com,PROXY"
+          "rule": "DOMAIN,download.mlcc.google.com,PROXY"
         },
         {
           "file": "google",
           "line": 643,
           "reason": "attribute filter",
-          "rule": "DOMAIN,fonts.googleapis.com,PROXY"
+          "rule": "DOMAIN,download.tensorflow.google.com,PROXY"
         },
         {
           "file": "google",
           "line": 644,
           "reason": "attribute filter",
-          "rule": "DOMAIN,fonts.gstatic.com,PROXY"
+          "rule": "DOMAIN,fontfiles.googleapis.com,PROXY"
         },
         {
           "file": "google",
           "line": 645,
           "reason": "attribute filter",
-          "rule": "DOMAIN,g0.gstatic.com,PROXY"
+          "rule": "DOMAIN,fonts.googleapis.com,PROXY"
         },
         {
           "file": "google",
           "line": 646,
           "reason": "attribute filter",
-          "rule": "DOMAIN,g1.gstatic.com,PROXY"
+          "rule": "DOMAIN,fonts.gstatic.com,PROXY"
         },
         {
           "file": "google",
           "line": 647,
           "reason": "attribute filter",
-          "rule": "DOMAIN,g2.gstatic.com,PROXY"
+          "rule": "DOMAIN,g0.gstatic.com,PROXY"
         },
         {
           "file": "google",
           "line": 648,
           "reason": "attribute filter",
-          "rule": "DOMAIN,g3.gstatic.com,PROXY"
+          "rule": "DOMAIN,g1.gstatic.com,PROXY"
         },
         {
           "file": "google",
           "line": 649,
           "reason": "attribute filter",
-          "rule": "DOMAIN,gonglchuangl.net,PROXY"
+          "rule": "DOMAIN,g2.gstatic.com,PROXY"
         },
         {
           "file": "google",
           "line": 650,
           "reason": "attribute filter",
-          "rule": "DOMAIN,gongyichuangyi.net,PROXY"
+          "rule": "DOMAIN,g3.gstatic.com,PROXY"
         },
         {
           "file": "google",
           "line": 651,
           "reason": "attribute filter",
-          "rule": "DOMAIN,google-analytics-cn.com,PROXY"
+          "rule": "DOMAIN,gonglchuangl.net,PROXY"
         },
         {
           "file": "google",
           "line": 652,
           "reason": "attribute filter",
-          "rule": "DOMAIN,google-analytics.com,PROXY"
+          "rule": "DOMAIN,gongyichuangyi.net,PROXY"
         },
         {
           "file": "google",
           "line": 653,
           "reason": "attribute filter",
-          "rule": "DOMAIN,googleadservices-cn.com,PROXY"
+          "rule": "DOMAIN,google-analytics-cn.com,PROXY"
         },
         {
           "file": "google",
           "line": 654,
           "reason": "attribute filter",
-          "rule": "DOMAIN,googleadservices.com,PROXY"
+          "rule": "DOMAIN,google-analytics.com,PROXY"
         },
         {
           "file": "google",
           "line": 655,
           "reason": "attribute filter",
-          "rule": "DOMAIN,googleanalytics.com,PROXY"
+          "rule": "DOMAIN,googleadservices-cn.com,PROXY"
         },
         {
           "file": "google",
           "line": 656,
           "reason": "attribute filter",
-          "rule": "DOMAIN,googleapis-cn.com,PROXY"
+          "rule": "DOMAIN,googleadservices.com,PROXY"
         },
         {
           "file": "google",
           "line": 657,
           "reason": "attribute filter",
-          "rule": "DOMAIN,googleapps-cn.com,PROXY"
+          "rule": "DOMAIN,googleanalytics.com,PROXY"
         },
         {
           "file": "google",
           "line": 658,
           "reason": "attribute filter",
-          "rule": "DOMAIN,googleflights-cn.net,PROXY"
+          "rule": "DOMAIN,googleapis-cn.com,PROXY"
         },
         {
           "file": "google",
           "line": 659,
           "reason": "attribute filter",
-          "rule": "DOMAIN,googleoptimize-cn.com,PROXY"
+          "rule": "DOMAIN,googleapps-cn.com,PROXY"
         },
         {
           "file": "google",
           "line": 660,
           "reason": "attribute filter",
-          "rule": "DOMAIN,googleoptimize.com,PROXY"
+          "rule": "DOMAIN,googleflights-cn.net,PROXY"
         },
         {
           "file": "google",
           "line": 661,
           "reason": "attribute filter",
-          "rule": "DOMAIN,googlesyndication-cn.com,PROXY"
+          "rule": "DOMAIN,googleoptimize-cn.com,PROXY"
         },
         {
           "file": "google",
           "line": 662,
           "reason": "attribute filter",
-          "rule": "DOMAIN,googlesyndication.com,PROXY"
+          "rule": "DOMAIN,googleoptimize.com,PROXY"
         },
         {
           "file": "google",
           "line": 663,
           "reason": "attribute filter",
-          "rule": "DOMAIN,googletagmanager-cn.com,PROXY"
+          "rule": "DOMAIN,googlesyndication-cn.com,PROXY"
         },
         {
           "file": "google",
           "line": 664,
           "reason": "attribute filter",
-          "rule": "DOMAIN,googletagmanager.com,PROXY"
+          "rule": "DOMAIN,googlesyndication.com,PROXY"
         },
         {
           "file": "google",
           "line": 665,
           "reason": "attribute filter",
-          "rule": "DOMAIN,googletagservices-cn.com,PROXY"
+          "rule": "DOMAIN,googletagmanager-cn.com,PROXY"
         },
         {
           "file": "google",
           "line": 666,
           "reason": "attribute filter",
-          "rule": "DOMAIN,googletagservices.com,PROXY"
+          "rule": "DOMAIN,googletagmanager.com,PROXY"
         },
         {
           "file": "google",
           "line": 667,
           "reason": "attribute filter",
-          "rule": "DOMAIN,googletraveladservices-cn.com,PROXY"
+          "rule": "DOMAIN,googletagservices-cn.com,PROXY"
         },
         {
           "file": "google",
           "line": 668,
           "reason": "attribute filter",
-          "rule": "DOMAIN,googletraveladservices.com,PROXY"
+          "rule": "DOMAIN,googletagservices.com,PROXY"
         },
         {
           "file": "google",
           "line": 669,
           "reason": "attribute filter",
-          "rule": "DOMAIN,googlevads-cn.com,PROXY"
+          "rule": "DOMAIN,googletraveladservices-cn.com,PROXY"
         },
         {
           "file": "google",
           "line": 670,
           "reason": "attribute filter",
-          "rule": "DOMAIN,gstatic-cn.com,PROXY"
+          "rule": "DOMAIN,googletraveladservices.com,PROXY"
         },
         {
           "file": "google",
           "line": 671,
           "reason": "attribute filter",
-          "rule": "DOMAIN,gstaticadssl.l.google.com,PROXY"
+          "rule": "DOMAIN,googlevads-cn.com,PROXY"
         },
         {
           "file": "google",
           "line": 672,
           "reason": "attribute filter",
-          "rule": "DOMAIN,gtm.oasisfeng.com,PROXY"
+          "rule": "DOMAIN,gstatic-cn.com,PROXY"
         },
         {
           "file": "google",
           "line": 673,
           "reason": "attribute filter",
-          "rule": "DOMAIN,imasdk.googleapis.com,PROXY"
+          "rule": "DOMAIN,gstaticadssl.l.google.com,PROXY"
         },
         {
           "file": "google",
           "line": 674,
           "reason": "attribute filter",
-          "rule": "DOMAIN,pagead-googlehosted.l.google.com,PROXY"
+          "rule": "DOMAIN,gtm.oasisfeng.com,PROXY"
         },
         {
           "file": "google",
           "line": 675,
           "reason": "attribute filter",
-          "rule": "DOMAIN,performanceparameters.googleapis.com,PROXY"
+          "rule": "DOMAIN,imasdk.googleapis.com,PROXY"
         },
         {
           "file": "google",
           "line": 676,
           "reason": "attribute filter",
-          "rule": "DOMAIN,prod-controlbe.floonet.goog,PROXY"
+          "rule": "DOMAIN,pagead-googlehosted.l.google.com,PROXY"
         },
         {
           "file": "google",
           "line": 677,
           "reason": "attribute filter",
-          "rule": "DOMAIN,prod-databe.floonet.goog,PROXY"
+          "rule": "DOMAIN,performanceparameters.googleapis.com,PROXY"
         },
         {
           "file": "google",
           "line": 678,
           "reason": "attribute filter",
-          "rule": "DOMAIN,prod.databe.floonet.goog,PROXY"
+          "rule": "DOMAIN,prod-controlbe.floonet.goog,PROXY"
         },
         {
           "file": "google",
           "line": 679,
           "reason": "attribute filter",
-          "rule": "DOMAIN,qiao-cn.com,PROXY"
+          "rule": "DOMAIN,prod-databe.floonet.goog,PROXY"
         },
         {
           "file": "google",
           "line": 680,
           "reason": "attribute filter",
-          "rule": "DOMAIN,qpx.googleflights.net,PROXY"
+          "rule": "DOMAIN,prod.databe.floonet.goog,PROXY"
         },
         {
           "file": "google",
           "line": 681,
           "reason": "attribute filter",
-          "rule": "DOMAIN,redirector.bdn.dev,PROXY"
+          "rule": "DOMAIN,qiao-cn.com,PROXY"
         },
         {
           "file": "google",
           "line": 682,
           "reason": "attribute filter",
-          "rule": "DOMAIN,redirector.c.chat.google.com,PROXY"
+          "rule": "DOMAIN,qpx.googleflights.net,PROXY"
         },
         {
           "file": "google",
           "line": 683,
           "reason": "attribute filter",
-          "rule": "DOMAIN,redirector.c.mail.google.com,PROXY"
+          "rule": "DOMAIN,redirector.bdn.dev,PROXY"
         },
         {
           "file": "google",
           "line": 684,
           "reason": "attribute filter",
-          "rule": "DOMAIN,redirector.c.pack.google.com,PROXY"
+          "rule": "DOMAIN,redirector.c.chat.google.com,PROXY"
         },
         {
           "file": "google",
           "line": 685,
           "reason": "attribute filter",
-          "rule": "DOMAIN,redirector.c.youtubeeducation.com,PROXY"
+          "rule": "DOMAIN,redirector.c.mail.google.com,PROXY"
         },
         {
           "file": "google",
           "line": 686,
           "reason": "attribute filter",
-          "rule": "DOMAIN,redirector.gcpcdn.gvt1.com,PROXY"
+          "rule": "DOMAIN,redirector.c.pack.google.com,PROXY"
         },
         {
           "file": "google",
           "line": 687,
           "reason": "attribute filter",
-          "rule": "DOMAIN,redirector.gvt1.com,PROXY"
+          "rule": "DOMAIN,redirector.c.youtubeeducation.com,PROXY"
         },
         {
           "file": "google",
           "line": 688,
           "reason": "attribute filter",
-          "rule": "DOMAIN,redirector.offline-maps.gvt1.com,PROXY"
+          "rule": "DOMAIN,redirector.gcpcdn.gvt1.com,PROXY"
         },
         {
           "file": "google",
           "line": 689,
           "reason": "attribute filter",
-          "rule": "DOMAIN,redirector.snap.gvt1.com,PROXY"
+          "rule": "DOMAIN,redirector.gvt1.com,PROXY"
         },
         {
           "file": "google",
           "line": 690,
           "reason": "attribute filter",
-          "rule": "DOMAIN,redirector.xn--ngstr-lra8j.com,PROXY"
+          "rule": "DOMAIN,redirector.offline-maps.gvt1.com,PROXY"
         },
         {
           "file": "google",
           "line": 691,
           "reason": "attribute filter",
-          "rule": "DOMAIN,safebrowsing-cache.google.com,PROXY"
+          "rule": "DOMAIN,redirector.snap.gvt1.com,PROXY"
         },
         {
           "file": "google",
           "line": 692,
           "reason": "attribute filter",
-          "rule": "DOMAIN,safebrowsing.googleapis.com,PROXY"
+          "rule": "DOMAIN,redirector.xn--ngstr-lra8j.com,PROXY"
         },
         {
           "file": "google",
           "line": 693,
           "reason": "attribute filter",
-          "rule": "DOMAIN,service.urchin.com,PROXY"
+          "rule": "DOMAIN,safebrowsing-cache.google.com,PROXY"
         },
         {
           "file": "google",
           "line": 694,
           "reason": "attribute filter",
-          "rule": "DOMAIN,ssl-google-analytics.l.google.com,PROXY"
+          "rule": "DOMAIN,safebrowsing.googleapis.com,PROXY"
         },
         {
           "file": "google",
           "line": 695,
           "reason": "attribute filter",
-          "rule": "DOMAIN,ssl.gstatic.com,PROXY"
+          "rule": "DOMAIN,service.urchin.com,PROXY"
         },
         {
           "file": "google",
           "line": 696,
           "reason": "attribute filter",
-          "rule": "DOMAIN,staging-controlbe.floonet.goog,PROXY"
+          "rule": "DOMAIN,ssl-google-analytics.l.google.com,PROXY"
         },
         {
           "file": "google",
           "line": 697,
           "reason": "attribute filter",
-          "rule": "DOMAIN,staging-databe.floonet.goog,PROXY"
+          "rule": "DOMAIN,ssl.gstatic.com,PROXY"
         },
         {
           "file": "google",
           "line": 698,
           "reason": "attribute filter",
-          "rule": "DOMAIN,staging.databe.floonet.goog,PROXY"
+          "rule": "DOMAIN,staging-controlbe.floonet.goog,PROXY"
         },
         {
           "file": "google",
           "line": 699,
           "reason": "attribute filter",
-          "rule": "DOMAIN,tac.googleapis.com,PROXY"
+          "rule": "DOMAIN,staging-databe.floonet.goog,PROXY"
         },
         {
           "file": "google",
           "line": 700,
           "reason": "attribute filter",
-          "rule": "DOMAIN,tools.google.com,PROXY"
+          "rule": "DOMAIN,staging.databe.floonet.goog,PROXY"
         },
         {
           "file": "google",
           "line": 701,
           "reason": "attribute filter",
-          "rule": "DOMAIN,update.googleapis.com,PROXY"
+          "rule": "DOMAIN,tac.googleapis.com,PROXY"
         },
         {
           "file": "google",
           "line": 702,
           "reason": "attribute filter",
-          "rule": "DOMAIN,wear.googleapis.com,PROXY"
+          "rule": "DOMAIN,tools.google.com,PROXY"
         },
         {
           "file": "google",
           "line": 703,
           "reason": "attribute filter",
-          "rule": "DOMAIN,www-google-analytics.l.google.com,PROXY"
+          "rule": "DOMAIN,update.googleapis.com,PROXY"
         },
         {
           "file": "google",
           "line": 704,
           "reason": "attribute filter",
-          "rule": "DOMAIN,www-googletagmanager.l.google.com,PROXY"
+          "rule": "DOMAIN,wear.googleapis.com,PROXY"
         },
         {
           "file": "google",
           "line": 705,
           "reason": "attribute filter",
-          "rule": "DOMAIN,www.destinationurl.com,PROXY"
+          "rule": "DOMAIN,www-google-analytics.l.google.com,PROXY"
         },
         {
           "file": "google",
           "line": 706,
           "reason": "attribute filter",
-          "rule": "DOMAIN,www.gstatic.com,PROXY"
+          "rule": "DOMAIN,www-googletagmanager.l.google.com,PROXY"
         },
         {
           "file": "google",
           "line": 707,
+          "reason": "attribute filter",
+          "rule": "DOMAIN,www.destinationurl.com,PROXY"
+        },
+        {
+          "file": "google",
+          "line": 708,
+          "reason": "attribute filter",
+          "rule": "DOMAIN,www.gstatic.com,PROXY"
+        },
+        {
+          "file": "google",
+          "line": 709,
           "reason": "attribute filter",
           "rule": "DOMAIN,www.pxcc.com,PROXY"
         }
       ]
     },
     "microsoft": {
-      "raw_count": 767,
-      "retained_count": 744,
+      "raw_count": 749,
+      "retained_count": 728,
       "rules": [
         "DOMAIN-SUFFIX,azure,DIRECT",
         "DOMAIN-SUFFIX,21vbc.com,DIRECT",
@@ -15828,6 +15855,7 @@
         "DOMAIN-SUFFIX,azurecosmosdb.net,DIRECT",
         "DOMAIN-SUFFIX,azurecr-test.cn,DIRECT",
         "DOMAIN-SUFFIX,azurecr.cn,DIRECT",
+        "DOMAIN-SUFFIX,azurecr.io,DIRECT",
         "DOMAIN-SUFFIX,azuredatabricks.net,DIRECT",
         "DOMAIN-SUFFIX,azuredevopslaunch.com,DIRECT",
         "DOMAIN-SUFFIX,azuredigitaltwin.com,DIRECT",
@@ -15870,6 +15898,7 @@
         "DOMAIN-SUFFIX,devopsms.com,DIRECT",
         "DOMAIN-SUFFIX,gotcosmos.com,DIRECT",
         "DOMAIN-SUFFIX,hdinsightservices.cn,DIRECT",
+        "DOMAIN-SUFFIX,int-azure-api.net,DIRECT",
         "DOMAIN-SUFFIX,management-azure-devices-int.net,DIRECT",
         "DOMAIN-SUFFIX,management-azure-devices-provisioning.cn,DIRECT",
         "DOMAIN-SUFFIX,management-azure-devices.cn,DIRECT",
@@ -16021,26 +16050,7 @@
         "DOMAIN,github-production-repository-image-32fea6.s3.amazonaws.com,DIRECT",
         "DOMAIN,github-production-upload-manifest-file-7fdce7.s3.amazonaws.com,DIRECT",
         "DOMAIN,github-production-user-asset-6210df.s3.amazonaws.com,DIRECT",
-        "DOMAIN,productionresultssa0.blob.core.windows.net,DIRECT",
-        "DOMAIN,productionresultssa1.blob.core.windows.net,DIRECT",
-        "DOMAIN,productionresultssa2.blob.core.windows.net,DIRECT",
-        "DOMAIN,productionresultssa3.blob.core.windows.net,DIRECT",
-        "DOMAIN,productionresultssa4.blob.core.windows.net,DIRECT",
-        "DOMAIN,productionresultssa5.blob.core.windows.net,DIRECT",
-        "DOMAIN,productionresultssa6.blob.core.windows.net,DIRECT",
-        "DOMAIN,productionresultssa7.blob.core.windows.net,DIRECT",
-        "DOMAIN,productionresultssa8.blob.core.windows.net,DIRECT",
-        "DOMAIN,productionresultssa9.blob.core.windows.net,DIRECT",
-        "DOMAIN,productionresultssa10.blob.core.windows.net,DIRECT",
-        "DOMAIN,productionresultssa11.blob.core.windows.net,DIRECT",
-        "DOMAIN,productionresultssa12.blob.core.windows.net,DIRECT",
-        "DOMAIN,productionresultssa13.blob.core.windows.net,DIRECT",
-        "DOMAIN,productionresultssa14.blob.core.windows.net,DIRECT",
-        "DOMAIN,productionresultssa15.blob.core.windows.net,DIRECT",
-        "DOMAIN,productionresultssa16.blob.core.windows.net,DIRECT",
-        "DOMAIN,productionresultssa17.blob.core.windows.net,DIRECT",
-        "DOMAIN,productionresultssa18.blob.core.windows.net,DIRECT",
-        "DOMAIN,productionresultssa19.blob.core.windows.net,DIRECT",
+        "DOMAIN-REGEX,^productionresultssa\\d+\\.blob\\.core\\.windows\\.net$,DIRECT",
         "DOMAIN-SUFFIX,adaptivecards.io,DIRECT",
         "DOMAIN-SUFFIX,api-extractor.com,DIRECT",
         "DOMAIN-SUFFIX,apisof.net,DIRECT",
@@ -16460,6 +16470,7 @@
         "DOMAIN-SUFFIX,wbd.ms,DIRECT",
         "DOMAIN-SUFFIX,what-fan.net,DIRECT",
         "DOMAIN-SUFFIX,windows-int.net,DIRECT",
+        "DOMAIN-SUFFIX,windows-ppe.net,DIRECT",
         "DOMAIN-SUFFIX,windows.com,DIRECT",
         "DOMAIN-SUFFIX,windows.net,DIRECT",
         "DOMAIN-SUFFIX,windows.nl,DIRECT",
@@ -16536,21 +16547,9 @@
       "skipped": [
         {
           "file": "azure",
-          "line": 88,
+          "line": 168,
           "reason": "telemetry attribute",
-          "rule": "DOMAIN-SUFFIX,in.applicationinsights.azure.com,DIRECT"
-        },
-        {
-          "file": "azure",
-          "line": 146,
-          "reason": "telemetry attribute",
-          "rule": "DOMAIN,dc.applicationinsights.azure.com,DIRECT"
-        },
-        {
-          "file": "azure",
-          "line": 147,
-          "reason": "telemetry attribute",
-          "rule": "DOMAIN,live.applicationinsights.azure.com,DIRECT"
+          "rule": "DOMAIN-SUFFIX,applicationinsights.azure.com,DIRECT"
         },
         {
           "file": "bing",
@@ -16572,13 +16571,13 @@
         },
         {
           "file": "github",
-          "line": 65,
+          "line": 46,
           "reason": "telemetry attribute",
           "rule": "DOMAIN-SUFFIX,cafe.github.com,DIRECT"
         },
         {
           "file": "github",
-          "line": 66,
+          "line": 47,
           "reason": "telemetry attribute",
           "rule": "DOMAIN-SUFFIX,collector.github.com,DIRECT"
         },
@@ -16638,25 +16637,25 @@
         },
         {
           "file": "microsoft",
-          "line": 320,
+          "line": 321,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,clarity.ms,DIRECT"
         },
         {
           "file": "microsoft",
-          "line": 321,
+          "line": 322,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,microsoftads.com,DIRECT"
         },
         {
           "file": "microsoft",
-          "line": 322,
+          "line": 323,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,msads.net,DIRECT"
         },
         {
           "file": "microsoft",
-          "line": 323,
+          "line": 324,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,nelreports.net,DIRECT"
         }
@@ -21253,8 +21252,8 @@
       "skipped": []
     },
     "proxy_v2fly": {
-      "raw_count": 2132,
-      "retained_count": 1966,
+      "raw_count": 2120,
+      "retained_count": 1949,
       "rules": [
         "DOMAIN-SUFFIX,bsky.app,PROXY",
         "DOMAIN-SUFFIX,bsky.network,PROXY",
@@ -21804,7 +21803,6 @@
         "DOMAIN-SUFFIX,twitter.biz,PROXY",
         "DOMAIN-SUFFIX,twitter.com,PROXY",
         "DOMAIN-SUFFIX,twitter.jp,PROXY",
-        "DOMAIN-SUFFIX,twitter.map.fastly.net,PROXY",
         "DOMAIN-SUFFIX,twittercommunity.com,PROXY",
         "DOMAIN-SUFFIX,twitterflightschool.com,PROXY",
         "DOMAIN-SUFFIX,twitterinc.com,PROXY",
@@ -21816,6 +21814,7 @@
         "DOMAIN-SUFFIX,twvid.com,PROXY",
         "DOMAIN-SUFFIX,vine.co,PROXY",
         "DOMAIN-SUFFIX,x.com,PROXY",
+        "DOMAIN-SUFFIX,twitter.map.fastly.net,PROXY",
         "DOMAIN-SUFFIX,mvk.com,PROXY",
         "DOMAIN-SUFFIX,vk.cc,PROXY",
         "DOMAIN-SUFFIX,vk.com,PROXY",
@@ -21856,10 +21855,12 @@
         "DOMAIN-SUFFIX,fansly.com,PROXY",
         "DOMAIN-SUFFIX,onlyfans.com,PROXY",
         "DOMAIN-SUFFIX,truthsocial.com,PROXY",
+        "DOMAIN-SUFFIX,alive.bar,PROXY",
         "DOMAIN-SUFFIX,joinmastodon.org,PROXY",
         "DOMAIN-SUFFIX,mastodon.online,PROXY",
         "DOMAIN-SUFFIX,mastodon.social,PROXY",
         "DOMAIN-SUFFIX,pawoo.net,PROXY",
+        "DOMAIN-SUFFIX,utopia.cool,PROXY",
         "DOMAIN-SUFFIX,clubhouse.com,PROXY",
         "DOMAIN-SUFFIX,clubhouseapi.com,PROXY",
         "DOMAIN-SUFFIX,joinclubhouse.com,PROXY",
@@ -22092,8 +22093,8 @@
         "DOMAIN-SUFFIX,ecr.aws,PROXY",
         "DOMAIN-SUFFIX,gcr.io,PROXY",
         "DOMAIN-SUFFIX,ghcr.io,PROXY",
-        "DOMAIN-SUFFIX,mcr.microsoft.com,PROXY",
         "DOMAIN-SUFFIX,quay.io,PROXY",
+        "DOMAIN-SUFFIX,mcr.microsoft.com,PROXY",
         "DOMAIN-SUFFIX,registry.gitlab.com,PROXY",
         "DOMAIN-SUFFIX,registry.k8s.io,PROXY",
         "DOMAIN-SUFFIX,codeberg.org,PROXY",
@@ -22248,26 +22249,6 @@
         "DOMAIN,github-production-repository-image-32fea6.s3.amazonaws.com,PROXY",
         "DOMAIN,github-production-upload-manifest-file-7fdce7.s3.amazonaws.com,PROXY",
         "DOMAIN,github-production-user-asset-6210df.s3.amazonaws.com,PROXY",
-        "DOMAIN,productionresultssa0.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa1.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa2.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa3.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa4.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa5.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa6.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa7.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa8.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa9.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa10.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa11.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa12.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa13.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa14.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa15.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa16.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa17.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa18.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa19.blob.core.windows.net,PROXY",
         "DOMAIN-SUFFIX,github1s.com,PROXY",
         "DOMAIN-SUFFIX,sourcegraph.com,PROXY",
         "DOMAIN-SUFFIX,gitlab.com,PROXY",
@@ -22675,6 +22656,7 @@
         "DOMAIN-SUFFIX,plasma-mobile.org,PROXY",
         "DOMAIN-SUFFIX,postgresql.org,PROXY",
         "DOMAIN-SUFFIX,postman.com,PROXY",
+        "DOMAIN-SUFFIX,protobuf.dev,PROXY",
         "DOMAIN-SUFFIX,putty.org,PROXY",
         "DOMAIN-SUFFIX,r-project.org,PROXY",
         "DOMAIN-SUFFIX,raspberrypi.org,PROXY",
@@ -23274,7 +23256,13 @@
         },
         {
           "file": "twitter",
-          "line": 26,
+          "line": 27,
+          "reason": "ads attribute",
+          "rule": "DOMAIN,ads-api.twitter.com,PROXY"
+        },
+        {
+          "file": "twitter",
+          "line": 28,
           "reason": "ads attribute",
           "rule": "DOMAIN,o30969.ingest.us.sentry.io,PROXY"
         },
@@ -23460,7 +23448,13 @@
         },
         {
           "file": "category-container",
-          "line": 12,
+          "line": 1,
+          "reason": "attribute filter",
+          "rule": "DOMAIN-SUFFIX,azurecr.cn,PROXY"
+        },
+        {
+          "file": "category-container",
+          "line": 13,
           "reason": "regex skipped",
           "rule": "DOMAIN-REGEX,.+\\.dkr\\.ecr\\.[^\\.]+\\.amazonaws\\.com$,PROXY"
         },
@@ -23508,13 +23502,19 @@
         },
         {
           "file": "github",
-          "line": 65,
+          "line": 43,
+          "reason": "regex skipped",
+          "rule": "DOMAIN-REGEX,^productionresultssa\\d+\\.blob\\.core\\.windows\\.net$,PROXY"
+        },
+        {
+          "file": "github",
+          "line": 46,
           "reason": "telemetry attribute",
           "rule": "DOMAIN-SUFFIX,cafe.github.com,PROXY"
         },
         {
           "file": "github",
-          "line": 66,
+          "line": 47,
           "reason": "telemetry attribute",
           "rule": "DOMAIN-SUFFIX,collector.github.com,PROXY"
         },
@@ -23625,6 +23625,18 @@
           "line": 14,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,unityads.unity3d.com,PROXY"
+        },
+        {
+          "file": "wordpress",
+          "line": 12,
+          "reason": "telemetry attribute",
+          "rule": "DOMAIN,stats.wordpress.com,PROXY"
+        },
+        {
+          "file": "wordpress",
+          "line": 13,
+          "reason": "telemetry attribute",
+          "rule": "DOMAIN,stats.wp.com,PROXY"
         },
         {
           "file": "youtube",
@@ -24554,7 +24566,7 @@
       "skipped": []
     },
     "tiktok": {
-      "raw_count": 40,
+      "raw_count": 44,
       "retained_count": 38,
       "rules": [
         "DOMAIN-SUFFIX,muscdn.com,PROXY",
@@ -24607,12 +24619,36 @@
           "file": "tiktok",
           "line": 43,
           "reason": "ads attribute",
+          "rule": "DOMAIN-SUFFIX,ads-api.tiktok.com,PROXY"
+        },
+        {
+          "file": "tiktok",
+          "line": 44,
+          "reason": "ads attribute",
+          "rule": "DOMAIN-SUFFIX,ads-sg.tiktok.com,PROXY"
+        },
+        {
+          "file": "tiktok",
+          "line": 45,
+          "reason": "ads attribute",
+          "rule": "DOMAIN-SUFFIX,ads.tiktok.com,PROXY"
+        },
+        {
+          "file": "tiktok",
+          "line": 46,
+          "reason": "telemetry attribute",
+          "rule": "DOMAIN-SUFFIX,analytics-sg.tiktok.com,PROXY"
+        },
+        {
+          "file": "tiktok",
+          "line": 47,
+          "reason": "telemetry attribute",
           "rule": "DOMAIN-SUFFIX,analytics.tiktok.com,PROXY"
         }
       ]
     },
     "twitter": {
-      "raw_count": 25,
+      "raw_count": 26,
       "retained_count": 23,
       "rules": [
         "DOMAIN-SUFFIX,cms-twdigitalassets.com,PROXY",
@@ -24626,7 +24662,6 @@
         "DOMAIN-SUFFIX,twitter.biz,PROXY",
         "DOMAIN-SUFFIX,twitter.com,PROXY",
         "DOMAIN-SUFFIX,twitter.jp,PROXY",
-        "DOMAIN-SUFFIX,twitter.map.fastly.net,PROXY",
         "DOMAIN-SUFFIX,twittercommunity.com,PROXY",
         "DOMAIN-SUFFIX,twitterflightschool.com,PROXY",
         "DOMAIN-SUFFIX,twitterinc.com,PROXY",
@@ -24637,7 +24672,8 @@
         "DOMAIN-SUFFIX,twttr.net,PROXY",
         "DOMAIN-SUFFIX,twvid.com,PROXY",
         "DOMAIN-SUFFIX,vine.co,PROXY",
-        "DOMAIN-SUFFIX,x.com,PROXY"
+        "DOMAIN-SUFFIX,x.com,PROXY",
+        "DOMAIN-SUFFIX,twitter.map.fastly.net,PROXY"
       ],
       "skipped": [
         {
@@ -24648,7 +24684,13 @@
         },
         {
           "file": "twitter",
-          "line": 26,
+          "line": 27,
+          "reason": "ads attribute",
+          "rule": "DOMAIN,ads-api.twitter.com,PROXY"
+        },
+        {
+          "file": "twitter",
+          "line": 28,
           "reason": "ads attribute",
           "rule": "DOMAIN,o30969.ingest.us.sentry.io,PROXY"
         }
@@ -25536,8 +25578,8 @@
   "schema_version": 2,
   "shadowrocket": {
     "apple": {
-      "raw_count": 1710,
-      "retained_count": 1703,
+      "raw_count": 1711,
+      "retained_count": 1704,
       "rules": [
         "DOMAIN-SUFFIX,appleswift.com,DIRECT",
         "DOMAIN-SUFFIX,swift.org,DIRECT",
@@ -27083,6 +27125,7 @@
         "DOMAIN,api-edge.apps.apple.com,DIRECT",
         "DOMAIN,communities.apple.com,DIRECT",
         "DOMAIN,configuration.ls.apple.com,DIRECT",
+        "DOMAIN,device-config.pcms.apple.com,DIRECT",
         "DOMAIN,discussionschinese.apple.com,DIRECT",
         "DOMAIN,fides-pol.apple.com,DIRECT",
         "DOMAIN,gspe12-cn-ssl.ls.apple.com,DIRECT",
@@ -27246,31 +27289,31 @@
       "skipped": [
         {
           "file": "apple",
-          "line": 929,
+          "line": 930,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,advertising.apple.com,DIRECT"
         },
         {
           "file": "apple",
-          "line": 930,
+          "line": 931,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,api-adservices.apple.com,DIRECT"
         },
         {
           "file": "apple",
-          "line": 931,
+          "line": 932,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,iadsdk.apple.com,DIRECT"
         },
         {
           "file": "apple",
-          "line": 932,
+          "line": 933,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,iad.apple.com,DIRECT"
         },
         {
           "file": "apple",
-          "line": 933,
+          "line": 934,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,qwapi.com,DIRECT"
         }
@@ -27358,8 +27401,8 @@
       ]
     },
     "china": {
-      "raw_count": 9212,
-      "retained_count": 8226,
+      "raw_count": 9248,
+      "retained_count": 8261,
       "rules": [
         "DOMAIN-SUFFIX,alibaba,DIRECT",
         "DOMAIN-SUFFIX,alipay,DIRECT",
@@ -27577,6 +27620,7 @@
         "DOMAIN-SUFFIX,gitee.io,DIRECT",
         "DOMAIN-SUFFIX,giteeusercontent.com,DIRECT",
         "DOMAIN-SUFFIX,moark.com,DIRECT",
+        "DOMAIN-SUFFIX,oschina.cn,DIRECT",
         "DOMAIN-SUFFIX,oschina.net,DIRECT",
         "DOMAIN-SUFFIX,pgyer.com,DIRECT",
         "DOMAIN-SUFFIX,tracup.com,DIRECT",
@@ -28494,6 +28538,17 @@
         "DOMAIN-SUFFIX,6.cn,DIRECT",
         "DOMAIN-SUFFIX,6rooms.com,DIRECT",
         "DOMAIN-SUFFIX,xiu123.cn,DIRECT",
+        "DOMAIN-SUFFIX,allsaints.group,DIRECT",
+        "DOMAIN-SUFFIX,allsaints.site,DIRECT",
+        "DOMAIN-SUFFIX,allsaints.tv,DIRECT",
+        "DOMAIN-SUFFIX,allsaintsapp.cn,DIRECT",
+        "DOMAIN-SUFFIX,allsaintsm.com,DIRECT",
+        "DOMAIN-SUFFIX,allsaintsmusic.com,DIRECT",
+        "DOMAIN-SUFFIX,asofme.cn,DIRECT",
+        "DOMAIN-SUFFIX,asofme.com,DIRECT",
+        "DOMAIN-SUFFIX,asofone.cn,DIRECT",
+        "DOMAIN-SUFFIX,asofone.com,DIRECT",
+        "DOMAIN-SUFFIX,asofone.xyz,DIRECT",
         "DOMAIN-SUFFIX,anitabi.cn,DIRECT",
         "DOMAIN-SUFFIX,b612kaji.com,DIRECT",
         "DOMAIN-SUFFIX,kajicam.com,DIRECT",
@@ -30611,6 +30666,7 @@
         "DOMAIN-SUFFIX,yaduo.com,DIRECT",
         "DOMAIN-SUFFIX,zhuge.com,DIRECT",
         "DOMAIN-SUFFIX,ziniao.com,DIRECT",
+        "DOMAIN-SUFFIX,zjxingyun.xin,DIRECT",
         "DOMAIN-SUFFIX,b3log.org,DIRECT",
         "DOMAIN-SUFFIX,b3logfile.com,DIRECT",
         "DOMAIN-SUFFIX,hacpai.com,DIRECT",
@@ -30714,6 +30770,7 @@
         "DOMAIN-SUFFIX,miaoshou.net,DIRECT",
         "DOMAIN-SUFFIX,miaoshoucdn.com,DIRECT",
         "DOMAIN-SUFFIX,mingxuan.store,DIRECT",
+        "DOMAIN-SUFFIX,ngarihealth.com,DIRECT",
         "DOMAIN-SUFFIX,phirda.com,DIRECT",
         "DOMAIN-SUFFIX,sxyygh.com,DIRECT",
         "DOMAIN-SUFFIX,wenwo.com,DIRECT",
@@ -30732,6 +30789,7 @@
         "DOMAIN-SUFFIX,96225.com,DIRECT",
         "DOMAIN-SUFFIX,acftu.org,DIRECT",
         "DOMAIN-SUFFIX,bigdatacq.com,DIRECT",
+        "DOMAIN-SUFFIX,cddyjy.com,DIRECT",
         "DOMAIN-SUFFIX,cgigc.com.cn,DIRECT",
         "DOMAIN-SUFFIX,chinacdc.cn,DIRECT",
         "DOMAIN-SUFFIX,cma.cn,DIRECT",
@@ -31138,6 +31196,7 @@
         "DOMAIN-SUFFIX,medalink.cn,DIRECT",
         "DOMAIN-SUFFIX,cae.cn,DIRECT",
         "DOMAIN-SUFFIX,cas.cn,DIRECT",
+        "DOMAIN-SUFFIX,cass.cn,DIRECT",
         "DOMAIN-SUFFIX,chinabooktrading.com,DIRECT",
         "DOMAIN-SUFFIX,chinaxiv.org,DIRECT",
         "DOMAIN-SUFFIX,cidp.com.cn,DIRECT",
@@ -31242,6 +31301,7 @@
         "DOMAIN-SUFFIX,instreet.com,DIRECT",
         "DOMAIN-SUFFIX,doubao-dev.com,DIRECT",
         "DOMAIN-SUFFIX,doubao.com,DIRECT",
+        "DOMAIN-SUFFIX,doubao.link,DIRECT",
         "DOMAIN-SUFFIX,doubaoapps.com,DIRECT",
         "DOMAIN-SUFFIX,doubaocdn.com,DIRECT",
         "DOMAIN-SUFFIX,hi-butterfly.cn,DIRECT",
@@ -31279,6 +31339,7 @@
         "DOMAIN-SUFFIX,qianwen.aliyun.com,DIRECT",
         "DOMAIN-SUFFIX,qianwen.com,DIRECT",
         "DOMAIN-SUFFIX,qianwenai.com,DIRECT",
+        "DOMAIN-SUFFIX,qianwenaiapi.com,DIRECT",
         "DOMAIN-SUFFIX,tongyi.aliyun.com,DIRECT",
         "DOMAIN-SUFFIX,tongyi.com,DIRECT",
         "DOMAIN-SUFFIX,antafu.com,DIRECT",
@@ -31287,7 +31348,10 @@
         "DOMAIN-SUFFIX,happyhorse.cn,DIRECT",
         "DOMAIN-SUFFIX,happyshrimp.cn,DIRECT",
         "DOMAIN-SUFFIX,sleeplesshorizon.cn,DIRECT",
+        "DOMAIN-SUFFIX,modelscope.cn,DIRECT",
+        "DOMAIN-SUFFIX,chat.baidu.com,DIRECT",
         "DOMAIN-SUFFIX,wenxin.baidu.com,DIRECT",
+        "DOMAIN-SUFFIX,yiyan.baidu.com,DIRECT",
         "DOMAIN-SUFFIX,dumate.cn,DIRECT",
         "DOMAIN-SUFFIX,appmiaoda.com,DIRECT",
         "DOMAIN-SUFFIX,miaoda.cn,DIRECT",
@@ -31303,6 +31367,7 @@
         "DOMAIN-SUFFIX,moonshot.cn,DIRECT",
         "DOMAIN-SUFFIX,xinghuo.xfyun.cn,DIRECT",
         "DOMAIN-SUFFIX,hailuoai.com,DIRECT",
+        "DOMAIN-SUFFIX,minimax.cn,DIRECT",
         "DOMAIN-SUFFIX,minimaxi.com,DIRECT",
         "DOMAIN-SUFFIX,xingyeai.com,DIRECT",
         "DOMAIN-SUFFIX,chatterfly.cn,DIRECT",
@@ -31356,6 +31421,7 @@
         "DOMAIN-SUFFIX,hivoice.cn,DIRECT",
         "DOMAIN-SUFFIX,unisound.com,DIRECT",
         "DOMAIN-SUFFIX,yunzhisheng.cn,DIRECT",
+        "DOMAIN-SUFFIX,siliconflow.cn,DIRECT",
         "DOMAIN-SUFFIX,asklink.com,DIRECT",
         "DOMAIN-SUFFIX,easytier.cn,DIRECT",
         "DOMAIN-SUFFIX,feihengip.com,DIRECT",
@@ -31749,6 +31815,7 @@
         "DOMAIN-SUFFIX,caoliao.net,DIRECT",
         "DOMAIN-SUFFIX,clewm.net,DIRECT",
         "DOMAIN-SUFFIX,cli.im,DIRECT",
+        "DOMAIN-SUFFIX,cgsan.com,DIRECT",
         "DOMAIN-SUFFIX,choiceform.com,DIRECT",
         "DOMAIN-SUFFIX,chuimg.com,DIRECT",
         "DOMAIN-SUFFIX,xiachufang.com,DIRECT",
@@ -31983,6 +32050,8 @@
         "DOMAIN-SUFFIX,oss-cn-zhangjiakou.aliyuncs.com,DIRECT",
         "DOMAIN-SUFFIX,oss-enet.aliyuncs.com,DIRECT",
         "DOMAIN-SUFFIX,registry.aliyuncs.com,DIRECT",
+        "DOMAIN-SUFFIX,cn-beijing.maas.aliyuncs.com,DIRECT",
+        "DOMAIN-SUFFIX,dashscope.aliyuncs.com,DIRECT",
         "DOMAIN-SUFFIX,a-map.cn,DIRECT",
         "DOMAIN-SUFFIX,a-map.co,DIRECT",
         "DOMAIN-SUFFIX,a-map.link,DIRECT",
@@ -32025,6 +32094,7 @@
         "DOMAIN-SUFFIX,ucweb.com,DIRECT",
         "DOMAIN-SUFFIX,uczzd.cn,DIRECT",
         "DOMAIN-SUFFIX,cnzz.com,DIRECT",
+        "DOMAIN-SUFFIX,effirst.com,DIRECT",
         "DOMAIN-SUFFIX,mobmore.com,DIRECT",
         "DOMAIN-SUFFIX,puata.info,DIRECT",
         "DOMAIN-SUFFIX,shujupie.com,DIRECT",
@@ -32243,6 +32313,7 @@
         "DOMAIN-SUFFIX,shuyifuwu.com.cn,DIRECT",
         "DOMAIN-SUFFIX,solarcloud.top,DIRECT",
         "DOMAIN-SUFFIX,91.com,DIRECT",
+        "DOMAIN-SUFFIX,aipage.cn,DIRECT",
         "DOMAIN-SUFFIX,aipage.com,DIRECT",
         "DOMAIN-SUFFIX,antpcdn.com,DIRECT",
         "DOMAIN-SUFFIX,apollo.auto,DIRECT",
@@ -32258,6 +32329,7 @@
         "DOMAIN-SUFFIX,baiducontent.com,DIRECT",
         "DOMAIN-SUFFIX,baidupcs.com,DIRECT",
         "DOMAIN-SUFFIX,baidustatic.com,DIRECT",
+        "DOMAIN-SUFFIX,baiduyijian.com,DIRECT",
         "DOMAIN-SUFFIX,baiduyuncdn.cn,DIRECT",
         "DOMAIN-SUFFIX,baiduyuncdn.com,DIRECT",
         "DOMAIN-SUFFIX,baiduyuncdn.net,DIRECT",
@@ -32267,6 +32339,7 @@
         "DOMAIN-SUFFIX,bce-cdn.com,DIRECT",
         "DOMAIN-SUFFIX,bce-cdn.net,DIRECT",
         "DOMAIN-SUFFIX,bcebos.com,DIRECT",
+        "DOMAIN-SUFFIX,bcehost.com,DIRECT",
         "DOMAIN-SUFFIX,bcelive.com,DIRECT",
         "DOMAIN-SUFFIX,bdcloudapi.com,DIRECT",
         "DOMAIN-SUFFIX,bdimg.com,DIRECT",
@@ -32279,6 +32352,7 @@
         "DOMAIN-SUFFIX,bdydns.com,DIRECT",
         "DOMAIN-SUFFIX,bdydns.net,DIRECT",
         "DOMAIN-SUFFIX,chuanke.com,DIRECT",
+        "DOMAIN-SUFFIX,cysuo.com,DIRECT",
         "DOMAIN-SUFFIX,dlnel.com,DIRECT",
         "DOMAIN-SUFFIX,dlnel.org,DIRECT",
         "DOMAIN-SUFFIX,duapp.com,DIRECT",
@@ -33920,6 +33994,7 @@
         "DOMAIN-SUFFIX,tencentcloudapi.com,DIRECT",
         "DOMAIN-SUFFIX,tencentcloudclub.com,DIRECT",
         "DOMAIN-SUFFIX,tencentcloudcr.com,DIRECT",
+        "DOMAIN-SUFFIX,tencentcloudmaas.com,DIRECT",
         "DOMAIN-SUFFIX,tencentcloudmarket.com,DIRECT",
         "DOMAIN-SUFFIX,tencentcloudns.com,DIRECT",
         "DOMAIN-SUFFIX,tencentcloudsec.com,DIRECT",
@@ -33938,6 +34013,7 @@
         "DOMAIN-SUFFIX,tencentelasticsearch.com,DIRECT",
         "DOMAIN-SUFFIX,tencentid.com,DIRECT",
         "DOMAIN-SUFFIX,tencentidentity.com,DIRECT",
+        "DOMAIN-SUFFIX,tencentmaas.com,DIRECT",
         "DOMAIN-SUFFIX,tencentproxy.com,DIRECT",
         "DOMAIN-SUFFIX,tencentrio.com,DIRECT",
         "DOMAIN-SUFFIX,tencenttid.com,DIRECT",
@@ -35035,6 +35111,7 @@
         "DOMAIN-SUFFIX,kanzhun.com,DIRECT",
         "DOMAIN-SUFFIX,kaopu001.com,DIRECT",
         "DOMAIN-SUFFIX,kcttpa.com,DIRECT",
+        "DOMAIN-SUFFIX,kdgalaxy.com,DIRECT",
         "DOMAIN-SUFFIX,kejet.net,DIRECT",
         "DOMAIN-SUFFIX,keyoo.com,DIRECT",
         "DOMAIN-SUFFIX,kimiss.com,DIRECT",
@@ -35482,6 +35559,7 @@
         "DOMAIN-SUFFIX,yinhang123.net,DIRECT",
         "DOMAIN-SUFFIX,yinyuetai.com,DIRECT",
         "DOMAIN-SUFFIX,yinzhaowang.com,DIRECT",
+        "DOMAIN-SUFFIX,yiqiaigc.com,DIRECT",
         "DOMAIN-SUFFIX,yiqifa.com,DIRECT",
         "DOMAIN-SUFFIX,yiqifa.org,DIRECT",
         "DOMAIN-SUFFIX,yitaifang.com,DIRECT",
@@ -36857,55 +36935,55 @@
         },
         {
           "file": "aliyun",
-          "line": 86,
+          "line": 90,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,acjs.aliyun.com,DIRECT"
         },
         {
           "file": "aliyun",
-          "line": 87,
+          "line": 91,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,adash-emas.cn-hangzhou.aliyuncs.com,DIRECT"
         },
         {
           "file": "aliyun",
-          "line": 88,
+          "line": 92,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,adash.man.aliyuncs.com,DIRECT"
         },
         {
           "file": "aliyun",
-          "line": 89,
+          "line": 93,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,alimama.alicdn.com,DIRECT"
         },
         {
           "file": "aliyun",
-          "line": 90,
+          "line": 94,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,atanx.alicdn.com,DIRECT"
         },
         {
           "file": "aliyun",
-          "line": 91,
+          "line": 95,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,atanx2.alicdn.com,DIRECT"
         },
         {
           "file": "aliyun",
-          "line": 92,
+          "line": 96,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,baichuan-sdk.alicdn.com,DIRECT"
         },
         {
           "file": "aliyun",
-          "line": 93,
+          "line": 97,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,nbsdk-baichuan.alicdn.com,DIRECT"
         },
         {
           "file": "aliyun",
-          "line": 94,
+          "line": 98,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,tce.alicdn.com,DIRECT"
         },
@@ -36983,133 +37061,133 @@
         },
         {
           "file": "umeng",
-          "line": 13,
+          "line": 14,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,aaid.umeng.com,DIRECT"
         },
         {
           "file": "umeng",
-          "line": 14,
+          "line": 15,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,alog.umeng.com,DIRECT"
         },
         {
           "file": "umeng",
-          "line": 15,
+          "line": 16,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,alog.umengcloud.com,DIRECT"
         },
         {
           "file": "umeng",
-          "line": 16,
+          "line": 17,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,alogs.umeng.com,DIRECT"
         },
         {
           "file": "umeng",
-          "line": 17,
+          "line": 18,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,alogus.umeng.com,DIRECT"
         },
         {
           "file": "umeng",
-          "line": 18,
+          "line": 19,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,ar.umeng.com,DIRECT"
         },
         {
           "file": "umeng",
-          "line": 19,
+          "line": 20,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,aspect-upush.umeng.com,DIRECT"
         },
         {
           "file": "umeng",
-          "line": 20,
+          "line": 21,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,audid.umeng.com,DIRECT"
         },
         {
           "file": "umeng",
-          "line": 21,
+          "line": 22,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,ccs.umeng.com,DIRECT"
         },
         {
           "file": "umeng",
-          "line": 22,
+          "line": 23,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,cnlogs.umeng.com,DIRECT"
         },
         {
           "file": "umeng",
-          "line": 23,
+          "line": 24,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,cnlogs.umengcloud.com,DIRECT"
         },
         {
           "file": "umeng",
-          "line": 24,
+          "line": 25,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,log.umtrack.com,DIRECT"
         },
         {
           "file": "umeng",
-          "line": 25,
+          "line": 26,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,new-aaid.umeng.com,DIRECT"
         },
         {
           "file": "umeng",
-          "line": 26,
+          "line": 27,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,new-aaid.umeng.com.gds.alibabadns.com,DIRECT"
         },
         {
           "file": "umeng",
-          "line": 27,
+          "line": 28,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,oc.umeng.com,DIRECT"
         },
         {
           "file": "umeng",
-          "line": 28,
+          "line": 29,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,plbslog.umeng.com,DIRECT"
         },
         {
           "file": "umeng",
-          "line": 29,
+          "line": 30,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,resolve.umeng.com,DIRECT"
         },
         {
           "file": "umeng",
-          "line": 30,
+          "line": 31,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,ulogs.umeng.com,DIRECT"
         },
         {
           "file": "umeng",
-          "line": 31,
+          "line": 32,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,ulogs.umengcloud.com,DIRECT"
         },
         {
           "file": "umeng",
-          "line": 32,
+          "line": 33,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,utoken.umeng.com,DIRECT"
         },
         {
           "file": "umeng",
-          "line": 33,
+          "line": 34,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,w.cnzz.com,DIRECT"
         },
         {
           "file": "umeng",
-          "line": 34,
+          "line": 35,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,z.gds.cnzz.com,DIRECT"
         },
@@ -37391,301 +37469,301 @@
         },
         {
           "file": "baidu",
-          "line": 89,
+          "line": 93,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,adscdn.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 90,
+          "line": 94,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,adx.xiaodutv.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 91,
+          "line": 95,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,afd.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 92,
+          "line": 96,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,afdconf.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 93,
+          "line": 97,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,baifen.music.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 94,
+          "line": 98,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,bzclk.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 95,
+          "line": 99,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,cb.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 96,
+          "line": 100,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,cbjs.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 97,
+          "line": 101,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,cm.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 98,
+          "line": 102,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,cpro.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 99,
+          "line": 103,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,cpro.baidustatic.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 100,
+          "line": 104,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,cpu.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 101,
+          "line": 105,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,cstm.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 102,
+          "line": 106,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,drmcmm.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 103,
+          "line": 107,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,duiwai.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 104,
+          "line": 108,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,dup.baidustatic.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 105,
+          "line": 109,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,eclick.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 106,
+          "line": 110,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,ecma.bdimg.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 107,
+          "line": 111,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,ecmb.bdimg.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 108,
+          "line": 112,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,ecmc.bdimg.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 109,
+          "line": 113,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,eduad.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 110,
+          "line": 114,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,eiv.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 111,
+          "line": 115,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,fclick.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 112,
+          "line": 116,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,fclog.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 113,
+          "line": 117,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,h2tcbox.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 114,
+          "line": 118,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,hao123union.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 115,
+          "line": 119,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,hm.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 116,
+          "line": 120,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,hmma.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 117,
+          "line": 121,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,imgstat.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 118,
+          "line": 122,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,iwanad.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 119,
+          "line": 123,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,miaowu.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 120,
+          "line": 124,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,mipcache.bdstatic.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 121,
+          "line": 125,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,mobads.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 122,
+          "line": 126,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,mobads-logs.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 123,
+          "line": 127,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,mobads-pre-config.cdn.bcebos.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 124,
+          "line": 128,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,mountain.zhidao.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 125,
+          "line": 129,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,nsclick.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 126,
+          "line": 130,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,nsclickvideo.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 127,
+          "line": 131,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,pimlog.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 128,
+          "line": 132,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,pos.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 129,
+          "line": 133,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,sclick.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 130,
+          "line": 134,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,spcode.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 131,
+          "line": 135,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,tcbox.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 132,
+          "line": 136,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,ubmcvideo.baidustatic.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 133,
+          "line": 137,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,union.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 134,
+          "line": 138,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,unionimage.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 135,
+          "line": 139,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,wangmeng.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 136,
+          "line": 140,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,wkctj.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 137,
+          "line": 141,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,wm.baidu.com,DIRECT"
         },
         {
           "file": "baidu",
-          "line": 138,
+          "line": 142,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,zz.bdstatic.com,DIRECT"
         },
@@ -37793,169 +37871,169 @@
         },
         {
           "file": "bytedance",
-          "line": 398,
+          "line": 400,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,ad.toutiao.com,DIRECT"
         },
         {
           "file": "bytedance",
-          "line": 399,
+          "line": 401,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,bds.snssdk.com,DIRECT"
         },
         {
           "file": "bytedance",
-          "line": 400,
+          "line": 402,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,byteadverts.com,DIRECT"
         },
         {
           "file": "bytedance",
-          "line": 401,
+          "line": 403,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,csjplatform.com,DIRECT"
         },
         {
           "file": "bytedance",
-          "line": 402,
+          "line": 404,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,ctobsnssdk.com,DIRECT"
         },
         {
           "file": "bytedance",
-          "line": 403,
+          "line": 405,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,dig.bdurl.net,DIRECT"
         },
         {
           "file": "bytedance",
-          "line": 404,
+          "line": 406,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,extlog.snssdk.com,DIRECT"
         },
         {
           "file": "bytedance",
-          "line": 405,
+          "line": 407,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,i.snssdk.com,DIRECT"
         },
         {
           "file": "bytedance",
-          "line": 406,
+          "line": 408,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,log.zijieapi.com,DIRECT"
         },
         {
           "file": "bytedance",
-          "line": 407,
+          "line": 409,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,mcs.snssdk.com,DIRECT"
         },
         {
           "file": "bytedance",
-          "line": 408,
+          "line": 410,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,pangle.cn,DIRECT"
         },
         {
           "file": "bytedance",
-          "line": 409,
+          "line": 411,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,pangolin-dsp-toutiao-b.com,DIRECT"
         },
         {
           "file": "bytedance",
-          "line": 410,
+          "line": 412,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,pangolin-dsp-toutiao.com,DIRECT"
         },
         {
           "file": "bytedance",
-          "line": 411,
+          "line": 413,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,pangolin-hl.snssdk.com,DIRECT"
         },
         {
           "file": "bytedance",
-          "line": 412,
+          "line": 414,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,pangolin-lf.snssdk.com,DIRECT"
         },
         {
           "file": "bytedance",
-          "line": 413,
+          "line": 415,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,pangolin-lq.snssdk.com,DIRECT"
         },
         {
           "file": "bytedance",
-          "line": 414,
+          "line": 416,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,pangolin-sdk-toutiao-b.com,DIRECT"
         },
         {
           "file": "bytedance",
-          "line": 415,
+          "line": 417,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,pangolin-sdk-toutiao.com,DIRECT"
         },
         {
           "file": "bytedance",
-          "line": 416,
+          "line": 418,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,pangolin-sdk-toutiao1.com,DIRECT"
         },
         {
           "file": "bytedance",
-          "line": 417,
+          "line": 419,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,pangolin.snssdk.com,DIRECT"
         },
         {
           "file": "bytedance",
-          "line": 418,
+          "line": 420,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,panplayable-toutiao-b.com,DIRECT"
         },
         {
           "file": "bytedance",
-          "line": 419,
+          "line": 421,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,panplayable-toutiao.com,DIRECT"
         },
         {
           "file": "bytedance",
-          "line": 420,
+          "line": 422,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,pglstatp-sdk-toutiao.com,DIRECT"
         },
         {
           "file": "bytedance",
-          "line": 421,
+          "line": 423,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,pglstatp-snssdk-toutiao.com,DIRECT"
         },
         {
           "file": "bytedance",
-          "line": 422,
+          "line": 424,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,pglstatp-toutiao-b.com,DIRECT"
         },
         {
           "file": "bytedance",
-          "line": 423,
+          "line": 425,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,pglstatp-toutiao.com,DIRECT"
         },
         {
           "file": "bytedance",
-          "line": 424,
+          "line": 426,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,sf3-ttcdn-tos.pstatp.com,DIRECT"
         },
         {
           "file": "bytedance",
-          "line": 425,
+          "line": 427,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,shoppingads.cn,DIRECT"
         },
@@ -38811,8 +38889,8 @@
       ]
     },
     "crypto": {
-      "raw_count": 248,
-      "retained_count": 246,
+      "raw_count": 249,
+      "retained_count": 247,
       "rules": [
         "DOMAIN-SUFFIX,asproex.com,PROXY",
         "DOMAIN-SUFFIX,asproexapi.com,PROXY",
@@ -39031,6 +39109,7 @@
         "DOMAIN-SUFFIX,mexc.com,PROXY",
         "DOMAIN-SUFFIX,mexcsensors.com,PROXY",
         "DOMAIN-SUFFIX,mytokenapi.com,PROXY",
+        "DOMAIN-SUFFIX,nano.org,PROXY",
         "DOMAIN-SUFFIX,nodereal.io,PROXY",
         "DOMAIN-SUFFIX,oasis.io,PROXY",
         "DOMAIN-SUFFIX,onemoment.cc,PROXY",
@@ -39077,8 +39156,8 @@
       ]
     },
     "gemini": {
-      "raw_count": 63,
-      "retained_count": 63,
+      "raw_count": 64,
+      "retained_count": 64,
       "rules": [
         "DOMAIN-SUFFIX,deepmind.com,PROXY",
         "DOMAIN-SUFFIX,deepmind.google,PROXY",
@@ -39111,6 +39190,7 @@
         "DOMAIN,appsgenaiserver-pa.clients6.google.com,PROXY",
         "DOMAIN,appsgenaiserver-pa.googleapis.com,PROXY",
         "DOMAIN-SUFFIX,g.ai,PROXY",
+        "DOMAIN-SUFFIX,google.ai,PROXY",
         "DOMAIN,cloudaicompanion.googleapis.com,PROXY",
         "DOMAIN,cloudcode-pa.googleapis.com,PROXY",
         "DOMAIN,daily-cloudcode-pa.googleapis.com,PROXY",
@@ -39147,8 +39227,8 @@
       "skipped": []
     },
     "github": {
-      "raw_count": 66,
-      "retained_count": 62,
+      "raw_count": 47,
+      "retained_count": 43,
       "rules": [
         "DOMAIN-SUFFIX,githubcopilot.com,PROXY",
         "DOMAIN,copilot-proxy.githubusercontent.com,PROXY",
@@ -39192,26 +39272,7 @@
         "DOMAIN,github-production-repository-image-32fea6.s3.amazonaws.com,PROXY",
         "DOMAIN,github-production-upload-manifest-file-7fdce7.s3.amazonaws.com,PROXY",
         "DOMAIN,github-production-user-asset-6210df.s3.amazonaws.com,PROXY",
-        "DOMAIN,productionresultssa0.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa1.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa2.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa3.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa4.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa5.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa6.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa7.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa8.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa9.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa10.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa11.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa12.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa13.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa14.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa15.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa16.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa17.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa18.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa19.blob.core.windows.net,PROXY"
+        "DOMAIN-WILDCARD,productionresultssa*.blob.core.windows.net,PROXY"
       ],
       "skipped": [
         {
@@ -39228,21 +39289,21 @@
         },
         {
           "file": "github",
-          "line": 65,
+          "line": 46,
           "reason": "telemetry attribute",
           "rule": "DOMAIN-SUFFIX,cafe.github.com,PROXY"
         },
         {
           "file": "github",
-          "line": 66,
+          "line": 47,
           "reason": "telemetry attribute",
           "rule": "DOMAIN-SUFFIX,collector.github.com,PROXY"
         }
       ]
     },
     "google": {
-      "raw_count": 1156,
-      "retained_count": 973,
+      "raw_count": 1159,
+      "retained_count": 975,
       "rules": [
         "DOMAIN-SUFFIX,android,PROXY",
         "DOMAIN-SUFFIX,android.com,PROXY",
@@ -39389,6 +39450,7 @@
         "DOMAIN,appsgenaiserver-pa.clients6.google.com,PROXY",
         "DOMAIN,appsgenaiserver-pa.googleapis.com,PROXY",
         "DOMAIN-SUFFIX,g.ai,PROXY",
+        "DOMAIN-SUFFIX,google.ai,PROXY",
         "DOMAIN,cloudaicompanion.googleapis.com,PROXY",
         "DOMAIN,cloudcode-pa.googleapis.com,PROXY",
         "DOMAIN,daily-cloudcode-pa.googleapis.com,PROXY",
@@ -40060,6 +40122,7 @@
         "DOMAIN-SUFFIX,googlefiber.com,PROXY",
         "DOMAIN-SUFFIX,googlefiber.net,PROXY",
         "DOMAIN-SUFFIX,googlefinland.com,PROXY",
+        "DOMAIN-SUFFIX,googlegroups.com,PROXY",
         "DOMAIN-SUFFIX,googlemail.com,PROXY",
         "DOMAIN-SUFFIX,googlemaps.com,PROXY",
         "DOMAIN-SUFFIX,googlepagecreator.com,PROXY",
@@ -40347,981 +40410,987 @@
         },
         {
           "file": "google",
-          "line": 390,
+          "line": 391,
           "reason": "attribute filter",
           "rule": "DOMAIN-SUFFIX,gstatic.cn,PROXY"
         },
         {
           "file": "google",
-          "line": 392,
+          "line": 393,
           "reason": "attribute filter",
           "rule": "DOMAIN-SUFFIX,gstaticcnapps.cn,PROXY"
         },
         {
           "file": "google",
-          "line": 538,
+          "line": 539,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,2mdn-cn.net,PROXY"
         },
         {
           "file": "google",
-          "line": 539,
+          "line": 540,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,2mdn.net,PROXY"
         },
         {
           "file": "google",
-          "line": 540,
+          "line": 541,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,admob-cn.com,PROXY"
         },
         {
           "file": "google",
-          "line": 541,
+          "line": 542,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,admob.com,PROXY"
         },
         {
           "file": "google",
-          "line": 542,
-          "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,adsense.com,PROXY"
-        },
-        {
-          "file": "google",
           "line": 543,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,adsensecustomsearchads.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,adsbygoogle.com,PROXY"
         },
         {
           "file": "google",
           "line": 544,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,adsenseformobileapps.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,adsense.com,PROXY"
         },
         {
           "file": "google",
           "line": 545,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,adservice.google.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,adsensecustomsearchads.com,PROXY"
         },
         {
           "file": "google",
           "line": 546,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,adtrafficquality.google,PROXY"
+          "rule": "DOMAIN-SUFFIX,adsenseformobileapps.com,PROXY"
         },
         {
           "file": "google",
           "line": 547,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,advertisercommunity.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,adservice.google.com,PROXY"
         },
         {
           "file": "google",
           "line": 548,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,advertiserscommunity.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,adtrafficquality.google,PROXY"
         },
         {
           "file": "google",
           "line": 549,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,adwords-community.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,advertisercommunity.com,PROXY"
         },
         {
           "file": "google",
           "line": 550,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,adwords.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,advertiserscommunity.com,PROXY"
         },
         {
           "file": "google",
           "line": 551,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,adwordsexpress.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,adwords-community.com,PROXY"
         },
         {
           "file": "google",
           "line": 552,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,analytics-alv.google.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,adwords.com,PROXY"
         },
         {
           "file": "google",
           "line": 553,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,app-ads-services.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,adwordsexpress.com,PROXY"
         },
         {
           "file": "google",
           "line": 554,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,app-analytics-services.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,analytics-alv.google.com,PROXY"
         },
         {
           "file": "google",
           "line": 555,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,app-analytics-services-att.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,app-ads-services.com,PROXY"
         },
         {
           "file": "google",
           "line": 556,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,app-measurement-cn.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,app-analytics-services.com,PROXY"
         },
         {
           "file": "google",
           "line": 557,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,app-measurement.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,app-analytics-services-att.com,PROXY"
         },
         {
           "file": "google",
           "line": 558,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,doubleclick-cn.net,PROXY"
+          "rule": "DOMAIN-SUFFIX,app-measurement-cn.com,PROXY"
         },
         {
           "file": "google",
           "line": 559,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,doubleclick.cn,PROXY"
+          "rule": "DOMAIN-SUFFIX,app-measurement.com,PROXY"
         },
         {
           "file": "google",
           "line": 560,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,doubleclick.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,doubleclick-cn.net,PROXY"
         },
         {
           "file": "google",
           "line": 561,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,doubleclick.net,PROXY"
+          "rule": "DOMAIN-SUFFIX,doubleclick.cn,PROXY"
         },
         {
           "file": "google",
           "line": 562,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,doubleclick.ne.jp,PROXY"
+          "rule": "DOMAIN-SUFFIX,doubleclick.com,PROXY"
         },
         {
           "file": "google",
           "line": 563,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,fcmatch.google.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,doubleclick.net,PROXY"
         },
         {
           "file": "google",
           "line": 564,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,google-analytics-cn.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,doubleclick.ne.jp,PROXY"
         },
         {
           "file": "google",
           "line": 565,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,google-analytics.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,fcmatch.google.com,PROXY"
         },
         {
           "file": "google",
           "line": 566,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,googleadapis.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,google-analytics-cn.com,PROXY"
         },
         {
           "file": "google",
           "line": 567,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,googleadapis.l.google.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,google-analytics.com,PROXY"
         },
         {
           "file": "google",
           "line": 568,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,googleads-cn.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,googleadapis.com,PROXY"
         },
         {
           "file": "google",
           "line": 569,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,googleads.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,googleadapis.l.google.com,PROXY"
         },
         {
           "file": "google",
           "line": 570,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,googleadservices-cn.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,googleads-cn.com,PROXY"
         },
         {
           "file": "google",
           "line": 571,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,googleadservices.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,googleads.com,PROXY"
         },
         {
           "file": "google",
           "line": 572,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,googleadsserving.cn,PROXY"
+          "rule": "DOMAIN-SUFFIX,googleadservices-cn.com,PROXY"
         },
         {
           "file": "google",
           "line": 573,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,googleanalytics.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,googleadservices.com,PROXY"
         },
         {
           "file": "google",
           "line": 574,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,googleoptimize-cn.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,googleadsserving.cn,PROXY"
         },
         {
           "file": "google",
           "line": 575,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,googleoptimize.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,googleanalytics.com,PROXY"
         },
         {
           "file": "google",
           "line": 576,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,googlesyndication-cn.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,googleoptimize-cn.com,PROXY"
         },
         {
           "file": "google",
           "line": 577,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,googlesyndication.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,googleoptimize.com,PROXY"
         },
         {
           "file": "google",
           "line": 578,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,googletagmanager-cn.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,googlesyndication-cn.com,PROXY"
         },
         {
           "file": "google",
           "line": 579,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,googletagmanager.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,googlesyndication.com,PROXY"
         },
         {
           "file": "google",
           "line": 580,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,googletagservices-cn.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,googletagmanager-cn.com,PROXY"
         },
         {
           "file": "google",
           "line": 581,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,googletagservices.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,googletagmanager.com,PROXY"
         },
         {
           "file": "google",
           "line": 582,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,googletraveladservices-cn.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,googletagservices-cn.com,PROXY"
         },
         {
           "file": "google",
           "line": 583,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,googletraveladservices.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,googletagservices.com,PROXY"
         },
         {
           "file": "google",
           "line": 584,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,googlevads-cn.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,googletraveladservices-cn.com,PROXY"
         },
         {
           "file": "google",
           "line": 585,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,mail-ads.google.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,googletraveladservices.com,PROXY"
         },
         {
           "file": "google",
           "line": 586,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,mobileads.google.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,googlevads-cn.com,PROXY"
         },
         {
           "file": "google",
           "line": 587,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,marketingplatform.google.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,mail-ads.google.com,PROXY"
         },
         {
           "file": "google",
           "line": 588,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,pagead.l.google.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,mobileads.google.com,PROXY"
         },
         {
           "file": "google",
           "line": 589,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,partnerad.l.google.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,marketingplatform.google.com,PROXY"
         },
         {
           "file": "google",
           "line": 590,
           "reason": "ads attribute",
-          "rule": "DOMAIN-SUFFIX,urchin.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,pagead.l.google.com,PROXY"
         },
         {
           "file": "google",
           "line": 591,
           "reason": "ads attribute",
+          "rule": "DOMAIN-SUFFIX,partnerad.l.google.com,PROXY"
+        },
+        {
+          "file": "google",
+          "line": 592,
+          "reason": "ads attribute",
+          "rule": "DOMAIN-SUFFIX,urchin.com,PROXY"
+        },
+        {
+          "file": "google",
+          "line": 593,
+          "reason": "ads attribute",
           "rule": "DOMAIN,analytics.google.com,PROXY"
-        },
-        {
-          "file": "google",
-          "line": 597,
-          "reason": "attribute filter",
-          "rule": "DOMAIN-SUFFIX,265.com,PROXY"
-        },
-        {
-          "file": "google",
-          "line": 598,
-          "reason": "attribute filter",
-          "rule": "DOMAIN-SUFFIX,gvt1-cn.com,PROXY"
         },
         {
           "file": "google",
           "line": 599,
           "reason": "attribute filter",
-          "rule": "DOMAIN-SUFFIX,gvt2-cn.com,PROXY"
+          "rule": "DOMAIN-SUFFIX,265.com,PROXY"
         },
         {
           "file": "google",
           "line": 600,
           "reason": "attribute filter",
-          "rule": "DOMAIN,recaptcha-cn.net,PROXY"
+          "rule": "DOMAIN-SUFFIX,gvt1-cn.com,PROXY"
         },
         {
           "file": "google",
           "line": 601,
           "reason": "attribute filter",
-          "rule": "DOMAIN,recaptcha.net,PROXY"
+          "rule": "DOMAIN-SUFFIX,gvt2-cn.com,PROXY"
         },
         {
           "file": "google",
           "line": 602,
           "reason": "attribute filter",
-          "rule": "DOMAIN,www.recaptcha-cn.net,PROXY"
+          "rule": "DOMAIN,recaptcha-cn.net,PROXY"
         },
         {
           "file": "google",
           "line": 603,
           "reason": "attribute filter",
+          "rule": "DOMAIN,recaptcha.net,PROXY"
+        },
+        {
+          "file": "google",
+          "line": 604,
+          "reason": "attribute filter",
+          "rule": "DOMAIN,www.recaptcha-cn.net,PROXY"
+        },
+        {
+          "file": "google",
+          "line": 605,
+          "reason": "attribute filter",
           "rule": "DOMAIN,www.recaptcha.net,PROXY"
-        },
-        {
-          "file": "google",
-          "line": 609,
-          "reason": "attribute filter",
-          "rule": "DOMAIN,2mdn-cn.net,PROXY"
-        },
-        {
-          "file": "google",
-          "line": 610,
-          "reason": "attribute filter",
-          "rule": "DOMAIN,2mdn.net,PROXY"
         },
         {
           "file": "google",
           "line": 611,
           "reason": "attribute filter",
-          "rule": "DOMAIN,admob-cn.com,PROXY"
+          "rule": "DOMAIN,2mdn-cn.net,PROXY"
         },
         {
           "file": "google",
           "line": 612,
           "reason": "attribute filter",
-          "rule": "DOMAIN,adservice.google.com,PROXY"
+          "rule": "DOMAIN,2mdn.net,PROXY"
         },
         {
           "file": "google",
           "line": 613,
           "reason": "attribute filter",
-          "rule": "DOMAIN,app-analytics-services.com,PROXY"
+          "rule": "DOMAIN,admob-cn.com,PROXY"
         },
         {
           "file": "google",
           "line": 614,
           "reason": "attribute filter",
-          "rule": "DOMAIN,app-measurement-cn.com,PROXY"
+          "rule": "DOMAIN,adservice.google.com,PROXY"
         },
         {
           "file": "google",
           "line": 615,
           "reason": "attribute filter",
-          "rule": "DOMAIN,app-measurement.com,PROXY"
+          "rule": "DOMAIN,app-analytics-services.com,PROXY"
         },
         {
           "file": "google",
           "line": 616,
           "reason": "attribute filter",
-          "rule": "DOMAIN,apps5.oingo.com,PROXY"
+          "rule": "DOMAIN,app-measurement-cn.com,PROXY"
         },
         {
           "file": "google",
           "line": 617,
           "reason": "attribute filter",
-          "rule": "DOMAIN,avail.googleflights.net,PROXY"
+          "rule": "DOMAIN,app-measurement.com,PROXY"
         },
         {
           "file": "google",
           "line": 618,
           "reason": "attribute filter",
-          "rule": "DOMAIN,beacons.gcp.gvt2.com,PROXY"
+          "rule": "DOMAIN,apps5.oingo.com,PROXY"
         },
         {
           "file": "google",
           "line": 619,
           "reason": "attribute filter",
-          "rule": "DOMAIN,beacons.gvt2.com,PROXY"
+          "rule": "DOMAIN,avail.googleflights.net,PROXY"
         },
         {
           "file": "google",
           "line": 620,
           "reason": "attribute filter",
-          "rule": "DOMAIN,beacons2.gvt2.com,PROXY"
+          "rule": "DOMAIN,beacons.gcp.gvt2.com,PROXY"
         },
         {
           "file": "google",
           "line": 621,
           "reason": "attribute filter",
-          "rule": "DOMAIN,beacons3.gvt2.com,PROXY"
+          "rule": "DOMAIN,beacons.gvt2.com,PROXY"
         },
         {
           "file": "google",
           "line": 622,
           "reason": "attribute filter",
-          "rule": "DOMAIN,c.admob.com,PROXY"
+          "rule": "DOMAIN,beacons2.gvt2.com,PROXY"
         },
         {
           "file": "google",
           "line": 623,
           "reason": "attribute filter",
-          "rule": "DOMAIN,c.android.clients.google.com,PROXY"
+          "rule": "DOMAIN,beacons3.gvt2.com,PROXY"
         },
         {
           "file": "google",
           "line": 624,
           "reason": "attribute filter",
-          "rule": "DOMAIN,cache-management-prod.google.com,PROXY"
+          "rule": "DOMAIN,c.admob.com,PROXY"
         },
         {
           "file": "google",
           "line": 625,
           "reason": "attribute filter",
-          "rule": "DOMAIN,cache.pack.google.com,PROXY"
+          "rule": "DOMAIN,c.android.clients.google.com,PROXY"
         },
         {
           "file": "google",
           "line": 626,
           "reason": "attribute filter",
-          "rule": "DOMAIN,checkin.gstatic.com,PROXY"
+          "rule": "DOMAIN,cache-management-prod.google.com,PROXY"
         },
         {
           "file": "google",
           "line": 627,
           "reason": "attribute filter",
-          "rule": "DOMAIN,clickserve.cc-dt.com,PROXY"
+          "rule": "DOMAIN,cache.pack.google.com,PROXY"
         },
         {
           "file": "google",
           "line": 628,
           "reason": "attribute filter",
-          "rule": "DOMAIN,clickserve.dartsearch.net,PROXY"
+          "rule": "DOMAIN,checkin.gstatic.com,PROXY"
         },
         {
           "file": "google",
           "line": 629,
           "reason": "attribute filter",
-          "rule": "DOMAIN,clickserver.googleads.com,PROXY"
+          "rule": "DOMAIN,clickserve.cc-dt.com,PROXY"
         },
         {
           "file": "google",
           "line": 630,
           "reason": "attribute filter",
-          "rule": "DOMAIN,clientservices.googleapis.com,PROXY"
+          "rule": "DOMAIN,clickserve.dartsearch.net,PROXY"
         },
         {
           "file": "google",
           "line": 631,
           "reason": "attribute filter",
-          "rule": "DOMAIN,cn.widevine.com,PROXY"
+          "rule": "DOMAIN,clickserver.googleads.com,PROXY"
         },
         {
           "file": "google",
           "line": 632,
           "reason": "attribute filter",
-          "rule": "DOMAIN,connectivitycheck.gstatic.com,PROXY"
+          "rule": "DOMAIN,clientservices.googleapis.com,PROXY"
         },
         {
           "file": "google",
           "line": 633,
           "reason": "attribute filter",
-          "rule": "DOMAIN,csi.gstatic.com,PROXY"
+          "rule": "DOMAIN,cn.widevine.com,PROXY"
         },
         {
           "file": "google",
           "line": 634,
           "reason": "attribute filter",
-          "rule": "DOMAIN,dartsearch-cn.net,PROXY"
+          "rule": "DOMAIN,connectivitycheck.gstatic.com,PROXY"
         },
         {
           "file": "google",
           "line": 635,
           "reason": "attribute filter",
-          "rule": "DOMAIN,dg-meta.video.google.com,PROXY"
+          "rule": "DOMAIN,csi.gstatic.com,PROXY"
         },
         {
           "file": "google",
           "line": 636,
           "reason": "attribute filter",
-          "rule": "DOMAIN,dl.google.com,PROXY"
+          "rule": "DOMAIN,dartsearch-cn.net,PROXY"
         },
         {
           "file": "google",
           "line": 637,
           "reason": "attribute filter",
-          "rule": "DOMAIN,dl.l.google.com,PROXY"
+          "rule": "DOMAIN,dg-meta.video.google.com,PROXY"
         },
         {
           "file": "google",
           "line": 638,
           "reason": "attribute filter",
-          "rule": "DOMAIN,doubleclick-cn.net,PROXY"
+          "rule": "DOMAIN,dl.google.com,PROXY"
         },
         {
           "file": "google",
           "line": 639,
           "reason": "attribute filter",
-          "rule": "DOMAIN,doubleclick.net,PROXY"
+          "rule": "DOMAIN,dl.l.google.com,PROXY"
         },
         {
           "file": "google",
           "line": 640,
           "reason": "attribute filter",
-          "rule": "DOMAIN,download.mlcc.google.com,PROXY"
+          "rule": "DOMAIN,doubleclick-cn.net,PROXY"
         },
         {
           "file": "google",
           "line": 641,
           "reason": "attribute filter",
-          "rule": "DOMAIN,download.tensorflow.google.com,PROXY"
+          "rule": "DOMAIN,doubleclick.net,PROXY"
         },
         {
           "file": "google",
           "line": 642,
           "reason": "attribute filter",
-          "rule": "DOMAIN,fontfiles.googleapis.com,PROXY"
+          "rule": "DOMAIN,download.mlcc.google.com,PROXY"
         },
         {
           "file": "google",
           "line": 643,
           "reason": "attribute filter",
-          "rule": "DOMAIN,fonts.googleapis.com,PROXY"
+          "rule": "DOMAIN,download.tensorflow.google.com,PROXY"
         },
         {
           "file": "google",
           "line": 644,
           "reason": "attribute filter",
-          "rule": "DOMAIN,fonts.gstatic.com,PROXY"
+          "rule": "DOMAIN,fontfiles.googleapis.com,PROXY"
         },
         {
           "file": "google",
           "line": 645,
           "reason": "attribute filter",
-          "rule": "DOMAIN,g0.gstatic.com,PROXY"
+          "rule": "DOMAIN,fonts.googleapis.com,PROXY"
         },
         {
           "file": "google",
           "line": 646,
           "reason": "attribute filter",
-          "rule": "DOMAIN,g1.gstatic.com,PROXY"
+          "rule": "DOMAIN,fonts.gstatic.com,PROXY"
         },
         {
           "file": "google",
           "line": 647,
           "reason": "attribute filter",
-          "rule": "DOMAIN,g2.gstatic.com,PROXY"
+          "rule": "DOMAIN,g0.gstatic.com,PROXY"
         },
         {
           "file": "google",
           "line": 648,
           "reason": "attribute filter",
-          "rule": "DOMAIN,g3.gstatic.com,PROXY"
+          "rule": "DOMAIN,g1.gstatic.com,PROXY"
         },
         {
           "file": "google",
           "line": 649,
           "reason": "attribute filter",
-          "rule": "DOMAIN,gonglchuangl.net,PROXY"
+          "rule": "DOMAIN,g2.gstatic.com,PROXY"
         },
         {
           "file": "google",
           "line": 650,
           "reason": "attribute filter",
-          "rule": "DOMAIN,gongyichuangyi.net,PROXY"
+          "rule": "DOMAIN,g3.gstatic.com,PROXY"
         },
         {
           "file": "google",
           "line": 651,
           "reason": "attribute filter",
-          "rule": "DOMAIN,google-analytics-cn.com,PROXY"
+          "rule": "DOMAIN,gonglchuangl.net,PROXY"
         },
         {
           "file": "google",
           "line": 652,
           "reason": "attribute filter",
-          "rule": "DOMAIN,google-analytics.com,PROXY"
+          "rule": "DOMAIN,gongyichuangyi.net,PROXY"
         },
         {
           "file": "google",
           "line": 653,
           "reason": "attribute filter",
-          "rule": "DOMAIN,googleadservices-cn.com,PROXY"
+          "rule": "DOMAIN,google-analytics-cn.com,PROXY"
         },
         {
           "file": "google",
           "line": 654,
           "reason": "attribute filter",
-          "rule": "DOMAIN,googleadservices.com,PROXY"
+          "rule": "DOMAIN,google-analytics.com,PROXY"
         },
         {
           "file": "google",
           "line": 655,
           "reason": "attribute filter",
-          "rule": "DOMAIN,googleanalytics.com,PROXY"
+          "rule": "DOMAIN,googleadservices-cn.com,PROXY"
         },
         {
           "file": "google",
           "line": 656,
           "reason": "attribute filter",
-          "rule": "DOMAIN,googleapis-cn.com,PROXY"
+          "rule": "DOMAIN,googleadservices.com,PROXY"
         },
         {
           "file": "google",
           "line": 657,
           "reason": "attribute filter",
-          "rule": "DOMAIN,googleapps-cn.com,PROXY"
+          "rule": "DOMAIN,googleanalytics.com,PROXY"
         },
         {
           "file": "google",
           "line": 658,
           "reason": "attribute filter",
-          "rule": "DOMAIN,googleflights-cn.net,PROXY"
+          "rule": "DOMAIN,googleapis-cn.com,PROXY"
         },
         {
           "file": "google",
           "line": 659,
           "reason": "attribute filter",
-          "rule": "DOMAIN,googleoptimize-cn.com,PROXY"
+          "rule": "DOMAIN,googleapps-cn.com,PROXY"
         },
         {
           "file": "google",
           "line": 660,
           "reason": "attribute filter",
-          "rule": "DOMAIN,googleoptimize.com,PROXY"
+          "rule": "DOMAIN,googleflights-cn.net,PROXY"
         },
         {
           "file": "google",
           "line": 661,
           "reason": "attribute filter",
-          "rule": "DOMAIN,googlesyndication-cn.com,PROXY"
+          "rule": "DOMAIN,googleoptimize-cn.com,PROXY"
         },
         {
           "file": "google",
           "line": 662,
           "reason": "attribute filter",
-          "rule": "DOMAIN,googlesyndication.com,PROXY"
+          "rule": "DOMAIN,googleoptimize.com,PROXY"
         },
         {
           "file": "google",
           "line": 663,
           "reason": "attribute filter",
-          "rule": "DOMAIN,googletagmanager-cn.com,PROXY"
+          "rule": "DOMAIN,googlesyndication-cn.com,PROXY"
         },
         {
           "file": "google",
           "line": 664,
           "reason": "attribute filter",
-          "rule": "DOMAIN,googletagmanager.com,PROXY"
+          "rule": "DOMAIN,googlesyndication.com,PROXY"
         },
         {
           "file": "google",
           "line": 665,
           "reason": "attribute filter",
-          "rule": "DOMAIN,googletagservices-cn.com,PROXY"
+          "rule": "DOMAIN,googletagmanager-cn.com,PROXY"
         },
         {
           "file": "google",
           "line": 666,
           "reason": "attribute filter",
-          "rule": "DOMAIN,googletagservices.com,PROXY"
+          "rule": "DOMAIN,googletagmanager.com,PROXY"
         },
         {
           "file": "google",
           "line": 667,
           "reason": "attribute filter",
-          "rule": "DOMAIN,googletraveladservices-cn.com,PROXY"
+          "rule": "DOMAIN,googletagservices-cn.com,PROXY"
         },
         {
           "file": "google",
           "line": 668,
           "reason": "attribute filter",
-          "rule": "DOMAIN,googletraveladservices.com,PROXY"
+          "rule": "DOMAIN,googletagservices.com,PROXY"
         },
         {
           "file": "google",
           "line": 669,
           "reason": "attribute filter",
-          "rule": "DOMAIN,googlevads-cn.com,PROXY"
+          "rule": "DOMAIN,googletraveladservices-cn.com,PROXY"
         },
         {
           "file": "google",
           "line": 670,
           "reason": "attribute filter",
-          "rule": "DOMAIN,gstatic-cn.com,PROXY"
+          "rule": "DOMAIN,googletraveladservices.com,PROXY"
         },
         {
           "file": "google",
           "line": 671,
           "reason": "attribute filter",
-          "rule": "DOMAIN,gstaticadssl.l.google.com,PROXY"
+          "rule": "DOMAIN,googlevads-cn.com,PROXY"
         },
         {
           "file": "google",
           "line": 672,
           "reason": "attribute filter",
-          "rule": "DOMAIN,gtm.oasisfeng.com,PROXY"
+          "rule": "DOMAIN,gstatic-cn.com,PROXY"
         },
         {
           "file": "google",
           "line": 673,
           "reason": "attribute filter",
-          "rule": "DOMAIN,imasdk.googleapis.com,PROXY"
+          "rule": "DOMAIN,gstaticadssl.l.google.com,PROXY"
         },
         {
           "file": "google",
           "line": 674,
           "reason": "attribute filter",
-          "rule": "DOMAIN,pagead-googlehosted.l.google.com,PROXY"
+          "rule": "DOMAIN,gtm.oasisfeng.com,PROXY"
         },
         {
           "file": "google",
           "line": 675,
           "reason": "attribute filter",
-          "rule": "DOMAIN,performanceparameters.googleapis.com,PROXY"
+          "rule": "DOMAIN,imasdk.googleapis.com,PROXY"
         },
         {
           "file": "google",
           "line": 676,
           "reason": "attribute filter",
-          "rule": "DOMAIN,prod-controlbe.floonet.goog,PROXY"
+          "rule": "DOMAIN,pagead-googlehosted.l.google.com,PROXY"
         },
         {
           "file": "google",
           "line": 677,
           "reason": "attribute filter",
-          "rule": "DOMAIN,prod-databe.floonet.goog,PROXY"
+          "rule": "DOMAIN,performanceparameters.googleapis.com,PROXY"
         },
         {
           "file": "google",
           "line": 678,
           "reason": "attribute filter",
-          "rule": "DOMAIN,prod.databe.floonet.goog,PROXY"
+          "rule": "DOMAIN,prod-controlbe.floonet.goog,PROXY"
         },
         {
           "file": "google",
           "line": 679,
           "reason": "attribute filter",
-          "rule": "DOMAIN,qiao-cn.com,PROXY"
+          "rule": "DOMAIN,prod-databe.floonet.goog,PROXY"
         },
         {
           "file": "google",
           "line": 680,
           "reason": "attribute filter",
-          "rule": "DOMAIN,qpx.googleflights.net,PROXY"
+          "rule": "DOMAIN,prod.databe.floonet.goog,PROXY"
         },
         {
           "file": "google",
           "line": 681,
           "reason": "attribute filter",
-          "rule": "DOMAIN,redirector.bdn.dev,PROXY"
+          "rule": "DOMAIN,qiao-cn.com,PROXY"
         },
         {
           "file": "google",
           "line": 682,
           "reason": "attribute filter",
-          "rule": "DOMAIN,redirector.c.chat.google.com,PROXY"
+          "rule": "DOMAIN,qpx.googleflights.net,PROXY"
         },
         {
           "file": "google",
           "line": 683,
           "reason": "attribute filter",
-          "rule": "DOMAIN,redirector.c.mail.google.com,PROXY"
+          "rule": "DOMAIN,redirector.bdn.dev,PROXY"
         },
         {
           "file": "google",
           "line": 684,
           "reason": "attribute filter",
-          "rule": "DOMAIN,redirector.c.pack.google.com,PROXY"
+          "rule": "DOMAIN,redirector.c.chat.google.com,PROXY"
         },
         {
           "file": "google",
           "line": 685,
           "reason": "attribute filter",
-          "rule": "DOMAIN,redirector.c.youtubeeducation.com,PROXY"
+          "rule": "DOMAIN,redirector.c.mail.google.com,PROXY"
         },
         {
           "file": "google",
           "line": 686,
           "reason": "attribute filter",
-          "rule": "DOMAIN,redirector.gcpcdn.gvt1.com,PROXY"
+          "rule": "DOMAIN,redirector.c.pack.google.com,PROXY"
         },
         {
           "file": "google",
           "line": 687,
           "reason": "attribute filter",
-          "rule": "DOMAIN,redirector.gvt1.com,PROXY"
+          "rule": "DOMAIN,redirector.c.youtubeeducation.com,PROXY"
         },
         {
           "file": "google",
           "line": 688,
           "reason": "attribute filter",
-          "rule": "DOMAIN,redirector.offline-maps.gvt1.com,PROXY"
+          "rule": "DOMAIN,redirector.gcpcdn.gvt1.com,PROXY"
         },
         {
           "file": "google",
           "line": 689,
           "reason": "attribute filter",
-          "rule": "DOMAIN,redirector.snap.gvt1.com,PROXY"
+          "rule": "DOMAIN,redirector.gvt1.com,PROXY"
         },
         {
           "file": "google",
           "line": 690,
           "reason": "attribute filter",
-          "rule": "DOMAIN,redirector.xn--ngstr-lra8j.com,PROXY"
+          "rule": "DOMAIN,redirector.offline-maps.gvt1.com,PROXY"
         },
         {
           "file": "google",
           "line": 691,
           "reason": "attribute filter",
-          "rule": "DOMAIN,safebrowsing-cache.google.com,PROXY"
+          "rule": "DOMAIN,redirector.snap.gvt1.com,PROXY"
         },
         {
           "file": "google",
           "line": 692,
           "reason": "attribute filter",
-          "rule": "DOMAIN,safebrowsing.googleapis.com,PROXY"
+          "rule": "DOMAIN,redirector.xn--ngstr-lra8j.com,PROXY"
         },
         {
           "file": "google",
           "line": 693,
           "reason": "attribute filter",
-          "rule": "DOMAIN,service.urchin.com,PROXY"
+          "rule": "DOMAIN,safebrowsing-cache.google.com,PROXY"
         },
         {
           "file": "google",
           "line": 694,
           "reason": "attribute filter",
-          "rule": "DOMAIN,ssl-google-analytics.l.google.com,PROXY"
+          "rule": "DOMAIN,safebrowsing.googleapis.com,PROXY"
         },
         {
           "file": "google",
           "line": 695,
           "reason": "attribute filter",
-          "rule": "DOMAIN,ssl.gstatic.com,PROXY"
+          "rule": "DOMAIN,service.urchin.com,PROXY"
         },
         {
           "file": "google",
           "line": 696,
           "reason": "attribute filter",
-          "rule": "DOMAIN,staging-controlbe.floonet.goog,PROXY"
+          "rule": "DOMAIN,ssl-google-analytics.l.google.com,PROXY"
         },
         {
           "file": "google",
           "line": 697,
           "reason": "attribute filter",
-          "rule": "DOMAIN,staging-databe.floonet.goog,PROXY"
+          "rule": "DOMAIN,ssl.gstatic.com,PROXY"
         },
         {
           "file": "google",
           "line": 698,
           "reason": "attribute filter",
-          "rule": "DOMAIN,staging.databe.floonet.goog,PROXY"
+          "rule": "DOMAIN,staging-controlbe.floonet.goog,PROXY"
         },
         {
           "file": "google",
           "line": 699,
           "reason": "attribute filter",
-          "rule": "DOMAIN,tac.googleapis.com,PROXY"
+          "rule": "DOMAIN,staging-databe.floonet.goog,PROXY"
         },
         {
           "file": "google",
           "line": 700,
           "reason": "attribute filter",
-          "rule": "DOMAIN,tools.google.com,PROXY"
+          "rule": "DOMAIN,staging.databe.floonet.goog,PROXY"
         },
         {
           "file": "google",
           "line": 701,
           "reason": "attribute filter",
-          "rule": "DOMAIN,update.googleapis.com,PROXY"
+          "rule": "DOMAIN,tac.googleapis.com,PROXY"
         },
         {
           "file": "google",
           "line": 702,
           "reason": "attribute filter",
-          "rule": "DOMAIN,wear.googleapis.com,PROXY"
+          "rule": "DOMAIN,tools.google.com,PROXY"
         },
         {
           "file": "google",
           "line": 703,
           "reason": "attribute filter",
-          "rule": "DOMAIN,www-google-analytics.l.google.com,PROXY"
+          "rule": "DOMAIN,update.googleapis.com,PROXY"
         },
         {
           "file": "google",
           "line": 704,
           "reason": "attribute filter",
-          "rule": "DOMAIN,www-googletagmanager.l.google.com,PROXY"
+          "rule": "DOMAIN,wear.googleapis.com,PROXY"
         },
         {
           "file": "google",
           "line": 705,
           "reason": "attribute filter",
-          "rule": "DOMAIN,www.destinationurl.com,PROXY"
+          "rule": "DOMAIN,www-google-analytics.l.google.com,PROXY"
         },
         {
           "file": "google",
           "line": 706,
           "reason": "attribute filter",
-          "rule": "DOMAIN,www.gstatic.com,PROXY"
+          "rule": "DOMAIN,www-googletagmanager.l.google.com,PROXY"
         },
         {
           "file": "google",
           "line": 707,
+          "reason": "attribute filter",
+          "rule": "DOMAIN,www.destinationurl.com,PROXY"
+        },
+        {
+          "file": "google",
+          "line": 708,
+          "reason": "attribute filter",
+          "rule": "DOMAIN,www.gstatic.com,PROXY"
+        },
+        {
+          "file": "google",
+          "line": 709,
           "reason": "attribute filter",
           "rule": "DOMAIN,www.pxcc.com,PROXY"
         }
       ]
     },
     "microsoft": {
-      "raw_count": 767,
-      "retained_count": 744,
+      "raw_count": 749,
+      "retained_count": 728,
       "rules": [
         "DOMAIN-SUFFIX,azure,DIRECT",
         "DOMAIN-SUFFIX,21vbc.com,DIRECT",
@@ -41363,6 +41432,7 @@
         "DOMAIN-SUFFIX,azurecosmosdb.net,DIRECT",
         "DOMAIN-SUFFIX,azurecr-test.cn,DIRECT",
         "DOMAIN-SUFFIX,azurecr.cn,DIRECT",
+        "DOMAIN-SUFFIX,azurecr.io,DIRECT",
         "DOMAIN-SUFFIX,azuredatabricks.net,DIRECT",
         "DOMAIN-SUFFIX,azuredevopslaunch.com,DIRECT",
         "DOMAIN-SUFFIX,azuredigitaltwin.com,DIRECT",
@@ -41405,6 +41475,7 @@
         "DOMAIN-SUFFIX,devopsms.com,DIRECT",
         "DOMAIN-SUFFIX,gotcosmos.com,DIRECT",
         "DOMAIN-SUFFIX,hdinsightservices.cn,DIRECT",
+        "DOMAIN-SUFFIX,int-azure-api.net,DIRECT",
         "DOMAIN-SUFFIX,management-azure-devices-int.net,DIRECT",
         "DOMAIN-SUFFIX,management-azure-devices-provisioning.cn,DIRECT",
         "DOMAIN-SUFFIX,management-azure-devices.cn,DIRECT",
@@ -41556,26 +41627,7 @@
         "DOMAIN,github-production-repository-image-32fea6.s3.amazonaws.com,DIRECT",
         "DOMAIN,github-production-upload-manifest-file-7fdce7.s3.amazonaws.com,DIRECT",
         "DOMAIN,github-production-user-asset-6210df.s3.amazonaws.com,DIRECT",
-        "DOMAIN,productionresultssa0.blob.core.windows.net,DIRECT",
-        "DOMAIN,productionresultssa1.blob.core.windows.net,DIRECT",
-        "DOMAIN,productionresultssa2.blob.core.windows.net,DIRECT",
-        "DOMAIN,productionresultssa3.blob.core.windows.net,DIRECT",
-        "DOMAIN,productionresultssa4.blob.core.windows.net,DIRECT",
-        "DOMAIN,productionresultssa5.blob.core.windows.net,DIRECT",
-        "DOMAIN,productionresultssa6.blob.core.windows.net,DIRECT",
-        "DOMAIN,productionresultssa7.blob.core.windows.net,DIRECT",
-        "DOMAIN,productionresultssa8.blob.core.windows.net,DIRECT",
-        "DOMAIN,productionresultssa9.blob.core.windows.net,DIRECT",
-        "DOMAIN,productionresultssa10.blob.core.windows.net,DIRECT",
-        "DOMAIN,productionresultssa11.blob.core.windows.net,DIRECT",
-        "DOMAIN,productionresultssa12.blob.core.windows.net,DIRECT",
-        "DOMAIN,productionresultssa13.blob.core.windows.net,DIRECT",
-        "DOMAIN,productionresultssa14.blob.core.windows.net,DIRECT",
-        "DOMAIN,productionresultssa15.blob.core.windows.net,DIRECT",
-        "DOMAIN,productionresultssa16.blob.core.windows.net,DIRECT",
-        "DOMAIN,productionresultssa17.blob.core.windows.net,DIRECT",
-        "DOMAIN,productionresultssa18.blob.core.windows.net,DIRECT",
-        "DOMAIN,productionresultssa19.blob.core.windows.net,DIRECT",
+        "DOMAIN-WILDCARD,productionresultssa*.blob.core.windows.net,DIRECT",
         "DOMAIN-SUFFIX,adaptivecards.io,DIRECT",
         "DOMAIN-SUFFIX,api-extractor.com,DIRECT",
         "DOMAIN-SUFFIX,apisof.net,DIRECT",
@@ -41995,6 +42047,7 @@
         "DOMAIN-SUFFIX,wbd.ms,DIRECT",
         "DOMAIN-SUFFIX,what-fan.net,DIRECT",
         "DOMAIN-SUFFIX,windows-int.net,DIRECT",
+        "DOMAIN-SUFFIX,windows-ppe.net,DIRECT",
         "DOMAIN-SUFFIX,windows.com,DIRECT",
         "DOMAIN-SUFFIX,windows.net,DIRECT",
         "DOMAIN-SUFFIX,windows.nl,DIRECT",
@@ -42071,21 +42124,9 @@
       "skipped": [
         {
           "file": "azure",
-          "line": 88,
+          "line": 168,
           "reason": "telemetry attribute",
-          "rule": "DOMAIN-SUFFIX,in.applicationinsights.azure.com,DIRECT"
-        },
-        {
-          "file": "azure",
-          "line": 146,
-          "reason": "telemetry attribute",
-          "rule": "DOMAIN,dc.applicationinsights.azure.com,DIRECT"
-        },
-        {
-          "file": "azure",
-          "line": 147,
-          "reason": "telemetry attribute",
-          "rule": "DOMAIN,live.applicationinsights.azure.com,DIRECT"
+          "rule": "DOMAIN-SUFFIX,applicationinsights.azure.com,DIRECT"
         },
         {
           "file": "bing",
@@ -42107,13 +42148,13 @@
         },
         {
           "file": "github",
-          "line": 65,
+          "line": 46,
           "reason": "telemetry attribute",
           "rule": "DOMAIN-SUFFIX,cafe.github.com,DIRECT"
         },
         {
           "file": "github",
-          "line": 66,
+          "line": 47,
           "reason": "telemetry attribute",
           "rule": "DOMAIN-SUFFIX,collector.github.com,DIRECT"
         },
@@ -42173,25 +42214,25 @@
         },
         {
           "file": "microsoft",
-          "line": 320,
+          "line": 321,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,clarity.ms,DIRECT"
         },
         {
           "file": "microsoft",
-          "line": 321,
+          "line": 322,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,microsoftads.com,DIRECT"
         },
         {
           "file": "microsoft",
-          "line": 322,
+          "line": 323,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,msads.net,DIRECT"
         },
         {
           "file": "microsoft",
-          "line": 323,
+          "line": 324,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,nelreports.net,DIRECT"
         }
@@ -46788,8 +46829,8 @@
       "skipped": []
     },
     "proxy_v2fly": {
-      "raw_count": 2132,
-      "retained_count": 1966,
+      "raw_count": 2120,
+      "retained_count": 1949,
       "rules": [
         "DOMAIN-SUFFIX,bsky.app,PROXY",
         "DOMAIN-SUFFIX,bsky.network,PROXY",
@@ -47339,7 +47380,6 @@
         "DOMAIN-SUFFIX,twitter.biz,PROXY",
         "DOMAIN-SUFFIX,twitter.com,PROXY",
         "DOMAIN-SUFFIX,twitter.jp,PROXY",
-        "DOMAIN-SUFFIX,twitter.map.fastly.net,PROXY",
         "DOMAIN-SUFFIX,twittercommunity.com,PROXY",
         "DOMAIN-SUFFIX,twitterflightschool.com,PROXY",
         "DOMAIN-SUFFIX,twitterinc.com,PROXY",
@@ -47351,6 +47391,7 @@
         "DOMAIN-SUFFIX,twvid.com,PROXY",
         "DOMAIN-SUFFIX,vine.co,PROXY",
         "DOMAIN-SUFFIX,x.com,PROXY",
+        "DOMAIN-SUFFIX,twitter.map.fastly.net,PROXY",
         "DOMAIN-SUFFIX,mvk.com,PROXY",
         "DOMAIN-SUFFIX,vk.cc,PROXY",
         "DOMAIN-SUFFIX,vk.com,PROXY",
@@ -47391,10 +47432,12 @@
         "DOMAIN-SUFFIX,fansly.com,PROXY",
         "DOMAIN-SUFFIX,onlyfans.com,PROXY",
         "DOMAIN-SUFFIX,truthsocial.com,PROXY",
+        "DOMAIN-SUFFIX,alive.bar,PROXY",
         "DOMAIN-SUFFIX,joinmastodon.org,PROXY",
         "DOMAIN-SUFFIX,mastodon.online,PROXY",
         "DOMAIN-SUFFIX,mastodon.social,PROXY",
         "DOMAIN-SUFFIX,pawoo.net,PROXY",
+        "DOMAIN-SUFFIX,utopia.cool,PROXY",
         "DOMAIN-SUFFIX,clubhouse.com,PROXY",
         "DOMAIN-SUFFIX,clubhouseapi.com,PROXY",
         "DOMAIN-SUFFIX,joinclubhouse.com,PROXY",
@@ -47627,8 +47670,8 @@
         "DOMAIN-SUFFIX,ecr.aws,PROXY",
         "DOMAIN-SUFFIX,gcr.io,PROXY",
         "DOMAIN-SUFFIX,ghcr.io,PROXY",
-        "DOMAIN-SUFFIX,mcr.microsoft.com,PROXY",
         "DOMAIN-SUFFIX,quay.io,PROXY",
+        "DOMAIN-SUFFIX,mcr.microsoft.com,PROXY",
         "DOMAIN-SUFFIX,registry.gitlab.com,PROXY",
         "DOMAIN-SUFFIX,registry.k8s.io,PROXY",
         "DOMAIN-SUFFIX,codeberg.org,PROXY",
@@ -47783,26 +47826,6 @@
         "DOMAIN,github-production-repository-image-32fea6.s3.amazonaws.com,PROXY",
         "DOMAIN,github-production-upload-manifest-file-7fdce7.s3.amazonaws.com,PROXY",
         "DOMAIN,github-production-user-asset-6210df.s3.amazonaws.com,PROXY",
-        "DOMAIN,productionresultssa0.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa1.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa2.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa3.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa4.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa5.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa6.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa7.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa8.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa9.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa10.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa11.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa12.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa13.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa14.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa15.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa16.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa17.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa18.blob.core.windows.net,PROXY",
-        "DOMAIN,productionresultssa19.blob.core.windows.net,PROXY",
         "DOMAIN-SUFFIX,github1s.com,PROXY",
         "DOMAIN-SUFFIX,sourcegraph.com,PROXY",
         "DOMAIN-SUFFIX,gitlab.com,PROXY",
@@ -48210,6 +48233,7 @@
         "DOMAIN-SUFFIX,plasma-mobile.org,PROXY",
         "DOMAIN-SUFFIX,postgresql.org,PROXY",
         "DOMAIN-SUFFIX,postman.com,PROXY",
+        "DOMAIN-SUFFIX,protobuf.dev,PROXY",
         "DOMAIN-SUFFIX,putty.org,PROXY",
         "DOMAIN-SUFFIX,r-project.org,PROXY",
         "DOMAIN-SUFFIX,raspberrypi.org,PROXY",
@@ -48809,7 +48833,13 @@
         },
         {
           "file": "twitter",
-          "line": 26,
+          "line": 27,
+          "reason": "ads attribute",
+          "rule": "DOMAIN,ads-api.twitter.com,PROXY"
+        },
+        {
+          "file": "twitter",
+          "line": 28,
           "reason": "ads attribute",
           "rule": "DOMAIN,o30969.ingest.us.sentry.io,PROXY"
         },
@@ -48995,7 +49025,13 @@
         },
         {
           "file": "category-container",
-          "line": 12,
+          "line": 1,
+          "reason": "attribute filter",
+          "rule": "DOMAIN-SUFFIX,azurecr.cn,PROXY"
+        },
+        {
+          "file": "category-container",
+          "line": 13,
           "reason": "regex skipped",
           "rule": "DOMAIN-REGEX,.+\\.dkr\\.ecr\\.[^\\.]+\\.amazonaws\\.com$,PROXY"
         },
@@ -49043,13 +49079,19 @@
         },
         {
           "file": "github",
-          "line": 65,
+          "line": 43,
+          "reason": "regex skipped",
+          "rule": "DOMAIN-REGEX,^productionresultssa\\d+\\.blob\\.core\\.windows\\.net$,PROXY"
+        },
+        {
+          "file": "github",
+          "line": 46,
           "reason": "telemetry attribute",
           "rule": "DOMAIN-SUFFIX,cafe.github.com,PROXY"
         },
         {
           "file": "github",
-          "line": 66,
+          "line": 47,
           "reason": "telemetry attribute",
           "rule": "DOMAIN-SUFFIX,collector.github.com,PROXY"
         },
@@ -49160,6 +49202,18 @@
           "line": 14,
           "reason": "ads attribute",
           "rule": "DOMAIN-SUFFIX,unityads.unity3d.com,PROXY"
+        },
+        {
+          "file": "wordpress",
+          "line": 12,
+          "reason": "telemetry attribute",
+          "rule": "DOMAIN,stats.wordpress.com,PROXY"
+        },
+        {
+          "file": "wordpress",
+          "line": 13,
+          "reason": "telemetry attribute",
+          "rule": "DOMAIN,stats.wp.com,PROXY"
         },
         {
           "file": "youtube",
@@ -50089,7 +50143,7 @@
       "skipped": []
     },
     "tiktok": {
-      "raw_count": 40,
+      "raw_count": 44,
       "retained_count": 38,
       "rules": [
         "DOMAIN-SUFFIX,muscdn.com,PROXY",
@@ -50142,12 +50196,36 @@
           "file": "tiktok",
           "line": 43,
           "reason": "ads attribute",
+          "rule": "DOMAIN-SUFFIX,ads-api.tiktok.com,PROXY"
+        },
+        {
+          "file": "tiktok",
+          "line": 44,
+          "reason": "ads attribute",
+          "rule": "DOMAIN-SUFFIX,ads-sg.tiktok.com,PROXY"
+        },
+        {
+          "file": "tiktok",
+          "line": 45,
+          "reason": "ads attribute",
+          "rule": "DOMAIN-SUFFIX,ads.tiktok.com,PROXY"
+        },
+        {
+          "file": "tiktok",
+          "line": 46,
+          "reason": "telemetry attribute",
+          "rule": "DOMAIN-SUFFIX,analytics-sg.tiktok.com,PROXY"
+        },
+        {
+          "file": "tiktok",
+          "line": 47,
+          "reason": "telemetry attribute",
           "rule": "DOMAIN-SUFFIX,analytics.tiktok.com,PROXY"
         }
       ]
     },
     "twitter": {
-      "raw_count": 25,
+      "raw_count": 26,
       "retained_count": 23,
       "rules": [
         "DOMAIN-SUFFIX,cms-twdigitalassets.com,PROXY",
@@ -50161,7 +50239,6 @@
         "DOMAIN-SUFFIX,twitter.biz,PROXY",
         "DOMAIN-SUFFIX,twitter.com,PROXY",
         "DOMAIN-SUFFIX,twitter.jp,PROXY",
-        "DOMAIN-SUFFIX,twitter.map.fastly.net,PROXY",
         "DOMAIN-SUFFIX,twittercommunity.com,PROXY",
         "DOMAIN-SUFFIX,twitterflightschool.com,PROXY",
         "DOMAIN-SUFFIX,twitterinc.com,PROXY",
@@ -50172,7 +50249,8 @@
         "DOMAIN-SUFFIX,twttr.net,PROXY",
         "DOMAIN-SUFFIX,twvid.com,PROXY",
         "DOMAIN-SUFFIX,vine.co,PROXY",
-        "DOMAIN-SUFFIX,x.com,PROXY"
+        "DOMAIN-SUFFIX,x.com,PROXY",
+        "DOMAIN-SUFFIX,twitter.map.fastly.net,PROXY"
       ],
       "skipped": [
         {
@@ -50183,7 +50261,13 @@
         },
         {
           "file": "twitter",
-          "line": 26,
+          "line": 27,
+          "reason": "ads attribute",
+          "rule": "DOMAIN,ads-api.twitter.com,PROXY"
+        },
+        {
+          "file": "twitter",
+          "line": 28,
           "reason": "ads attribute",
           "rule": "DOMAIN,o30969.ingest.us.sentry.io,PROXY"
         }

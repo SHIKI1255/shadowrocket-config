@@ -1,8 +1,8 @@
 {
-  "bundle_sha256": "201619ebf4fdef3a653a8e82b3a80ee1a116b3b06563872eef648dc1002b7441",
-  "provenance_sha256": "b4755b732c5312a5775fef02518c8bdcda4f62f5e9ad9644a72e0b1fe511a43c",
+  "bundle_sha256": "cdcf94aa8f0bc809ed31f80a9d2d37e5694bdf1c8783b8e757c7c33385cec26b",
+  "provenance_sha256": "34456fa75e8e145febfcb40aeda23df4009a2ef8e553f47ed061b1d78f78a745",
   "schema_version": 1,
-  "shared_version": "a35f555873abc14c6d4689411b467917b205691b2d6fec2ab9fb20b74f64d33e",
+  "shared_version": "535ca8990a65e88b8e1bcc37aba64f9eb984478c7d71068f5364c404fce406fc",
   "source_files_sha256": {
     "shared/README.md": "81f32598da091f16cb6c50dd4814b088f211cb558fe5ccb895959cf13f512515",
     "shared/__init__.py": "72d5697377f9b7450ac2fea5bdcdb23d3e38afff30e14470b8c403ccf5496540",
@@ -13,12 +13,12 @@
     "shared/engine.py": "fe20379725f561e1a93b208e9f103820dce4a07a6b54715fc53b0276cfb08b63",
     "shared/platforms.json": "9b643e1fc056cc14723d085312f5b8f1dff34df1410cbf1bd353b8f9250edbb3",
     "shared/quantumult.py": "6c9db71793715c73c16f7c632b1bf1e4e990e59a3ec24c9b8ca0f273b375f89d",
-    "shared/routing_cases.json": "7dd704dfcb915d1729dc8b7d3d5df86d5fd34d726b4232d8eb1019afafa70134",
-    "shared/sources.yaml": "c2108d6203510e3dba45bd17609f6741a5f97635506143f15b0c6be08774a17c"
+    "shared/routing_cases.json": "0a6e0c8ddc830fcf6d4632a7e54dccae324227dd77cbb9ee9332d91b37da6104",
+    "shared/sources.yaml": "3ab942df9777369466d84d5b48b34b24bd81faf06230f221fdcfaf26e8895350"
   },
   "upstreams": {
     "metacubex": {
-      "commit": "339cbd70d827d5461fa04a83a11319a637cb5a87",
+      "commit": "27b4681be210b4c2fcda963c48c5e8e1dfdead32",
       "license": "GPL-3.0",
       "license_commit": "1c2632157e3aa3e80c66d0ac74a9bc620a61e18d",
       "license_ref": "master",
@@ -26,11 +26,11 @@
       "repo": "MetaCubeX/meta-rules-dat"
     },
     "v2fly": {
-      "commit": "3a53715eba601416e75ec5b656bf8ca2f7d08dcb",
+      "commit": "47dcab5ee1862c9ac8c0599be2135e2412baef93",
       "license": "MIT",
       "ref": "master",
       "repo": "v2fly/domain-list-community",
-      "tarball_sha256": "a055698b6f42c1f0631f9b6b6885b710c4f03855a80606603059d2a4262a86ff"
+      "tarball_sha256": "b28226f02309c77d2b9692f6e0a6defdaf0dd1c787494c7a4a58025330fe63c9"
     }
   }
 }

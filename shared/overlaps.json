@@ -373,6 +373,11 @@
     {
       "category": "apple",
       "earlier": "DOMAIN-SUFFIX,apple.com,DIRECT",
+      "rule": "DOMAIN,device-config.pcms.apple.com,DIRECT"
+    },
+    {
+      "category": "apple",
+      "earlier": "DOMAIN-SUFFIX,apple.com,DIRECT",
       "rule": "DOMAIN,discussionschinese.apple.com,DIRECT"
     },
     {
@@ -1763,6 +1768,11 @@
     {
       "category": "china",
       "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,oschina.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
       "rule": "DOMAIN-SUFFIX,pingcap.cn,DIRECT"
     },
     {
@@ -2494,6 +2504,21 @@
       "category": "china",
       "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
       "rule": "DOMAIN-SUFFIX,xiu123.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,allsaintsapp.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,asofme.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,asofone.cn,DIRECT"
     },
     {
       "category": "china",
@@ -6498,6 +6523,11 @@
     {
       "category": "china",
       "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,cass.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
       "rule": "DOMAIN-SUFFIX,cidp.com.cn,DIRECT"
     },
     {
@@ -6723,6 +6753,11 @@
     {
       "category": "china",
       "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,modelscope.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
       "rule": "DOMAIN-SUFFIX,dumate.cn,DIRECT"
     },
     {
@@ -6759,6 +6794,11 @@
       "category": "china",
       "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
       "rule": "DOMAIN-SUFFIX,xinghuo.xfyun.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,minimax.cn,DIRECT"
     },
     {
       "category": "china",
@@ -6839,6 +6879,11 @@
       "category": "china",
       "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
       "rule": "DOMAIN-SUFFIX,yunzhisheng.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,siliconflow.cn,DIRECT"
     },
     {
       "category": "china",
@@ -7689,6 +7734,11 @@
       "category": "china",
       "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
       "rule": "DOMAIN-SUFFIX,shuyifuwu.com.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,aipage.cn,DIRECT"
     },
     {
       "category": "china",
@@ -10990,6 +11040,11 @@
     {
       "category": "apple",
       "earlier": "DOMAIN-SUFFIX,apple.com,DIRECT",
+      "rule": "DOMAIN,device-config.pcms.apple.com,DIRECT"
+    },
+    {
+      "category": "apple",
+      "earlier": "DOMAIN-SUFFIX,apple.com,DIRECT",
       "rule": "DOMAIN,discussionschinese.apple.com,DIRECT"
     },
     {
@@ -12380,6 +12435,11 @@
     {
       "category": "china",
       "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,oschina.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
       "rule": "DOMAIN-SUFFIX,pingcap.cn,DIRECT"
     },
     {
@@ -13111,6 +13171,21 @@
       "category": "china",
       "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
       "rule": "DOMAIN-SUFFIX,xiu123.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,allsaintsapp.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,asofme.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,asofone.cn,DIRECT"
     },
     {
       "category": "china",
@@ -17115,6 +17190,11 @@
     {
       "category": "china",
       "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,cass.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
       "rule": "DOMAIN-SUFFIX,cidp.com.cn,DIRECT"
     },
     {
@@ -17340,6 +17420,11 @@
     {
       "category": "china",
       "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,modelscope.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
       "rule": "DOMAIN-SUFFIX,dumate.cn,DIRECT"
     },
     {
@@ -17376,6 +17461,11 @@
       "category": "china",
       "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
       "rule": "DOMAIN-SUFFIX,xinghuo.xfyun.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,minimax.cn,DIRECT"
     },
     {
       "category": "china",
@@ -17456,6 +17546,11 @@
       "category": "china",
       "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
       "rule": "DOMAIN-SUFFIX,yunzhisheng.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,siliconflow.cn,DIRECT"
     },
     {
       "category": "china",
@@ -18306,6 +18401,11 @@
       "category": "china",
       "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
       "rule": "DOMAIN-SUFFIX,shuyifuwu.com.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,aipage.cn,DIRECT"
     },
     {
       "category": "china",
@@ -21607,6 +21707,11 @@
     {
       "category": "apple",
       "earlier": "DOMAIN-SUFFIX,apple.com,DIRECT",
+      "rule": "DOMAIN,device-config.pcms.apple.com,DIRECT"
+    },
+    {
+      "category": "apple",
+      "earlier": "DOMAIN-SUFFIX,apple.com,DIRECT",
       "rule": "DOMAIN,discussionschinese.apple.com,DIRECT"
     },
     {
@@ -22997,6 +23102,11 @@
     {
       "category": "china",
       "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,oschina.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
       "rule": "DOMAIN-SUFFIX,pingcap.cn,DIRECT"
     },
     {
@@ -23728,6 +23838,21 @@
       "category": "china",
       "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
       "rule": "DOMAIN-SUFFIX,xiu123.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,allsaintsapp.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,asofme.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,asofone.cn,DIRECT"
     },
     {
       "category": "china",
@@ -27732,6 +27857,11 @@
     {
       "category": "china",
       "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,cass.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
       "rule": "DOMAIN-SUFFIX,cidp.com.cn,DIRECT"
     },
     {
@@ -27957,6 +28087,11 @@
     {
       "category": "china",
       "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,modelscope.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
       "rule": "DOMAIN-SUFFIX,dumate.cn,DIRECT"
     },
     {
@@ -27993,6 +28128,11 @@
       "category": "china",
       "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
       "rule": "DOMAIN-SUFFIX,xinghuo.xfyun.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,minimax.cn,DIRECT"
     },
     {
       "category": "china",
@@ -28073,6 +28213,11 @@
       "category": "china",
       "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
       "rule": "DOMAIN-SUFFIX,yunzhisheng.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,siliconflow.cn,DIRECT"
     },
     {
       "category": "china",
@@ -28923,6 +29068,11 @@
       "category": "china",
       "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
       "rule": "DOMAIN-SUFFIX,shuyifuwu.com.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "earlier": "DOMAIN-SUFFIX,cn,DIRECT",
+      "rule": "DOMAIN-SUFFIX,aipage.cn,DIRECT"
     },
     {
       "category": "china",

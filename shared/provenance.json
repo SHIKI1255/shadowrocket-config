@@ -1290,6 +1290,15 @@
       "category": "gemini",
       "origins": [
         "gemini",
+        "google",
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,google.ai,PROXY"
+    },
+    {
+      "category": "gemini",
+      "origins": [
+        "gemini",
         "google"
       ],
       "rule": "DOMAIN,cloudaicompanion.googleapis.com,PROXY"
@@ -7931,162 +7940,9 @@
     {
       "category": "github",
       "origins": [
-        "github",
-        "proxy_v2fly"
+        "github"
       ],
-      "rule": "DOMAIN,productionresultssa0.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa1.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa2.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa3.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa4.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa5.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa6.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa7.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa8.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa9.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa10.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa11.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa12.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa13.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa14.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa15.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa16.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa17.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa18.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa19.blob.core.windows.net,PROXY"
+      "rule": "DOMAIN-REGEX,^productionresultssa\\d+\\.blob\\.core\\.windows\\.net$,PROXY"
     },
     {
       "category": "telegram",
@@ -14199,6 +14055,14 @@
         "google",
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,googlegroups.com,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,googlemail.com,PROXY"
     },
     {
@@ -15434,14 +15298,6 @@
         "twitter",
         "proxy_v2fly"
       ],
-      "rule": "DOMAIN-SUFFIX,twitter.map.fastly.net,PROXY"
-    },
-    {
-      "category": "twitter",
-      "origins": [
-        "twitter",
-        "proxy_v2fly"
-      ],
       "rule": "DOMAIN-SUFFIX,twittercommunity.com,PROXY"
     },
     {
@@ -15526,6 +15382,14 @@
         "proxy_v2fly"
       ],
       "rule": "DOMAIN-SUFFIX,x.com,PROXY"
+    },
+    {
+      "category": "twitter",
+      "origins": [
+        "twitter",
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,twitter.map.fastly.net,PROXY"
     },
     {
       "category": "tiktok",
@@ -17348,6 +17212,13 @@
         "crypto"
       ],
       "rule": "DOMAIN-SUFFIX,mytokenapi.com,PROXY"
+    },
+    {
+      "category": "crypto",
+      "origins": [
+        "crypto"
+      ],
+      "rule": "DOMAIN-SUFFIX,nano.org,PROXY"
     },
     {
       "category": "crypto",
@@ -28800,6 +28671,13 @@
       "origins": [
         "apple"
       ],
+      "rule": "DOMAIN,device-config.pcms.apple.com,DIRECT"
+    },
+    {
+      "category": "apple",
+      "origins": [
+        "apple"
+      ],
       "rule": "DOMAIN,discussionschinese.apple.com,DIRECT"
     },
     {
@@ -30193,6 +30071,13 @@
       "origins": [
         "microsoft"
       ],
+      "rule": "DOMAIN-SUFFIX,azurecr.io,DIRECT"
+    },
+    {
+      "category": "microsoft",
+      "origins": [
+        "microsoft"
+      ],
       "rule": "DOMAIN-SUFFIX,azuredatabricks.net,DIRECT"
     },
     {
@@ -30481,6 +30366,13 @@
         "microsoft"
       ],
       "rule": "DOMAIN-SUFFIX,hdinsightservices.cn,DIRECT"
+    },
+    {
+      "category": "microsoft",
+      "origins": [
+        "microsoft"
+      ],
+      "rule": "DOMAIN-SUFFIX,int-azure-api.net,DIRECT"
     },
     {
       "category": "microsoft",
@@ -31544,140 +31436,7 @@
       "origins": [
         "microsoft"
       ],
-      "rule": "DOMAIN,productionresultssa0.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa1.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa2.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa3.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa4.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa5.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa6.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa7.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa8.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa9.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa10.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa11.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa12.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa13.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa14.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa15.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa16.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa17.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa18.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa19.blob.core.windows.net,DIRECT"
+      "rule": "DOMAIN-REGEX,^productionresultssa\\d+\\.blob\\.core\\.windows\\.net$,DIRECT"
     },
     {
       "category": "microsoft",
@@ -34603,6 +34362,13 @@
       "origins": [
         "microsoft"
       ],
+      "rule": "DOMAIN-SUFFIX,windows-ppe.net,DIRECT"
+    },
+    {
+      "category": "microsoft",
+      "origins": [
+        "microsoft"
+      ],
       "rule": "DOMAIN-SUFFIX,windows.com,DIRECT"
     },
     {
@@ -36569,7 +36335,8 @@
     {
       "category": "proxy",
       "origins": [
-        "proxy"
+        "proxy",
+        "proxy_v2fly"
       ],
       "rule": "DOMAIN-SUFFIX,alive.bar,PROXY"
     },
@@ -45614,13 +45381,6 @@
       "origins": [
         "proxy"
       ],
-      "rule": "DOMAIN-SUFFIX,google.ai,PROXY"
-    },
-    {
-      "category": "proxy",
-      "origins": [
-        "proxy"
-      ],
       "rule": "DOMAIN-SUFFIX,google.cn,PROXY"
     },
     {
@@ -45699,13 +45459,6 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,googlechinawebmaster.com,PROXY"
-    },
-    {
-      "category": "proxy",
-      "origins": [
-        "proxy"
-      ],
-      "rule": "DOMAIN-SUFFIX,googlegroups.com,PROXY"
     },
     {
       "category": "proxy",
@@ -67923,6 +67676,13 @@
       "origins": [
         "proxy_v2fly"
       ],
+      "rule": "DOMAIN-SUFFIX,utopia.cool,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
       "rule": "DOMAIN-SUFFIX,clubhouse.com,PROXY"
     },
     {
@@ -69183,14 +68943,14 @@
       "origins": [
         "proxy_v2fly"
       ],
-      "rule": "DOMAIN-SUFFIX,mcr.microsoft.com,PROXY"
+      "rule": "DOMAIN-SUFFIX,quay.io,PROXY"
     },
     {
       "category": "proxy",
       "origins": [
         "proxy_v2fly"
       ],
-      "rule": "DOMAIN-SUFFIX,quay.io,PROXY"
+      "rule": "DOMAIN-SUFFIX,mcr.microsoft.com,PROXY"
     },
     {
       "category": "proxy",
@@ -72446,6 +72206,13 @@
         "proxy_v2fly"
       ],
       "rule": "DOMAIN-SUFFIX,postman.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,protobuf.dev,PROXY"
     },
     {
       "category": "proxy",
@@ -76198,6 +75965,13 @@
         "china"
       ],
       "rule": "DOMAIN-SUFFIX,moark.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,oschina.cn,DIRECT"
     },
     {
       "category": "china",
@@ -82274,6 +82048,83 @@
         "china"
       ],
       "rule": "DOMAIN-SUFFIX,xiu123.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,allsaints.group,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,allsaints.site,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,allsaints.tv,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,allsaintsapp.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,allsaintsm.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,allsaintsmusic.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,asofme.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,asofme.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,asofone.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,asofone.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,asofone.xyz,DIRECT"
     },
     {
       "category": "china",
@@ -97092,6 +96943,13 @@
       "origins": [
         "china"
       ],
+      "rule": "DOMAIN-SUFFIX,zjxingyun.xin,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
       "rule": "DOMAIN-SUFFIX,b3log.org,DIRECT"
     },
     {
@@ -97813,6 +97671,13 @@
       "origins": [
         "china"
       ],
+      "rule": "DOMAIN-SUFFIX,ngarihealth.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
       "rule": "DOMAIN-SUFFIX,phirda.com,DIRECT"
     },
     {
@@ -97933,6 +97798,13 @@
         "china"
       ],
       "rule": "DOMAIN-SUFFIX,bigdatacq.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,cddyjy.com,DIRECT"
     },
     {
       "category": "china",
@@ -100781,6 +100653,13 @@
       "origins": [
         "china"
       ],
+      "rule": "DOMAIN-SUFFIX,cass.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
       "rule": "DOMAIN-SUFFIX,chinabooktrading.com,DIRECT"
     },
     {
@@ -101509,6 +101388,13 @@
       "origins": [
         "china"
       ],
+      "rule": "DOMAIN-SUFFIX,doubao.link,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
       "rule": "DOMAIN-SUFFIX,doubaoapps.com,DIRECT"
     },
     {
@@ -101768,6 +101654,13 @@
       "origins": [
         "china"
       ],
+      "rule": "DOMAIN-SUFFIX,qianwenaiapi.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
       "rule": "DOMAIN-SUFFIX,tongyi.aliyun.com,DIRECT"
     },
     {
@@ -101824,7 +101717,28 @@
       "origins": [
         "china"
       ],
+      "rule": "DOMAIN-SUFFIX,modelscope.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,chat.baidu.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
       "rule": "DOMAIN-SUFFIX,wenxin.baidu.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,yiyan.baidu.com,DIRECT"
     },
     {
       "category": "china",
@@ -101930,6 +101844,13 @@
         "china"
       ],
       "rule": "DOMAIN-SUFFIX,hailuoai.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,minimax.cn,DIRECT"
     },
     {
       "category": "china",
@@ -102301,6 +102222,13 @@
         "china"
       ],
       "rule": "DOMAIN-SUFFIX,yunzhisheng.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,siliconflow.cn,DIRECT"
     },
     {
       "category": "china",
@@ -105051,6 +104979,13 @@
       "origins": [
         "china"
       ],
+      "rule": "DOMAIN-SUFFIX,cgsan.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
       "rule": "DOMAIN-SUFFIX,choiceform.com,DIRECT"
     },
     {
@@ -106689,6 +106624,20 @@
       "origins": [
         "china"
       ],
+      "rule": "DOMAIN-SUFFIX,cn-beijing.maas.aliyuncs.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,dashscope.aliyuncs.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
       "rule": "DOMAIN-SUFFIX,a-map.cn,DIRECT"
     },
     {
@@ -106977,6 +106926,13 @@
         "china"
       ],
       "rule": "DOMAIN-SUFFIX,cnzz.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,effirst.com,DIRECT"
     },
     {
       "category": "china",
@@ -108509,6 +108465,13 @@
       "origins": [
         "china"
       ],
+      "rule": "DOMAIN-SUFFIX,aipage.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
       "rule": "DOMAIN-SUFFIX,aipage.com,DIRECT"
     },
     {
@@ -108614,6 +108577,13 @@
       "origins": [
         "china"
       ],
+      "rule": "DOMAIN-SUFFIX,baiduyijian.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
       "rule": "DOMAIN-SUFFIX,baiduyuncdn.cn,DIRECT"
     },
     {
@@ -108671,6 +108641,13 @@
         "china"
       ],
       "rule": "DOMAIN-SUFFIX,bcebos.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,bcehost.com,DIRECT"
     },
     {
       "category": "china",
@@ -108755,6 +108732,13 @@
         "china"
       ],
       "rule": "DOMAIN-SUFFIX,chuanke.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,cysuo.com,DIRECT"
     },
     {
       "category": "china",
@@ -120213,6 +120197,13 @@
       "origins": [
         "china"
       ],
+      "rule": "DOMAIN-SUFFIX,tencentcloudmaas.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
       "rule": "DOMAIN-SUFFIX,tencentcloudmarket.com,DIRECT"
     },
     {
@@ -120333,6 +120324,13 @@
         "china"
       ],
       "rule": "DOMAIN-SUFFIX,tencentidentity.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,tencentmaas.com,DIRECT"
     },
     {
       "category": "china",
@@ -128018,6 +128016,13 @@
       "origins": [
         "china"
       ],
+      "rule": "DOMAIN-SUFFIX,kdgalaxy.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
       "rule": "DOMAIN-SUFFIX,kejet.net,DIRECT"
     },
     {
@@ -131141,6 +131146,13 @@
         "china"
       ],
       "rule": "DOMAIN-SUFFIX,yinzhaowang.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,yiqiaigc.com,DIRECT"
     },
     {
       "category": "china",
@@ -133076,6 +133088,15 @@
       "category": "gemini",
       "origins": [
         "gemini",
+        "google",
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,google.ai,PROXY"
+    },
+    {
+      "category": "gemini",
+      "origins": [
+        "gemini",
         "google"
       ],
       "rule": "DOMAIN,cloudaicompanion.googleapis.com,PROXY"
@@ -139717,162 +139738,9 @@
     {
       "category": "github",
       "origins": [
-        "github",
-        "proxy_v2fly"
+        "github"
       ],
-      "rule": "DOMAIN,productionresultssa0.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa1.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa2.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa3.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa4.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa5.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa6.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa7.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa8.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa9.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa10.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa11.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa12.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa13.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa14.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa15.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa16.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa17.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa18.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa19.blob.core.windows.net,PROXY"
+      "rule": "DOMAIN-WILDCARD,productionresultssa*.blob.core.windows.net,PROXY"
     },
     {
       "category": "telegram",
@@ -145985,6 +145853,14 @@
         "google",
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,googlegroups.com,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,googlemail.com,PROXY"
     },
     {
@@ -147220,14 +147096,6 @@
         "twitter",
         "proxy_v2fly"
       ],
-      "rule": "DOMAIN-SUFFIX,twitter.map.fastly.net,PROXY"
-    },
-    {
-      "category": "twitter",
-      "origins": [
-        "twitter",
-        "proxy_v2fly"
-      ],
       "rule": "DOMAIN-SUFFIX,twittercommunity.com,PROXY"
     },
     {
@@ -147312,6 +147180,14 @@
         "proxy_v2fly"
       ],
       "rule": "DOMAIN-SUFFIX,x.com,PROXY"
+    },
+    {
+      "category": "twitter",
+      "origins": [
+        "twitter",
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,twitter.map.fastly.net,PROXY"
     },
     {
       "category": "tiktok",
@@ -149134,6 +149010,13 @@
         "crypto"
       ],
       "rule": "DOMAIN-SUFFIX,mytokenapi.com,PROXY"
+    },
+    {
+      "category": "crypto",
+      "origins": [
+        "crypto"
+      ],
+      "rule": "DOMAIN-SUFFIX,nano.org,PROXY"
     },
     {
       "category": "crypto",
@@ -160586,6 +160469,13 @@
       "origins": [
         "apple"
       ],
+      "rule": "DOMAIN,device-config.pcms.apple.com,DIRECT"
+    },
+    {
+      "category": "apple",
+      "origins": [
+        "apple"
+      ],
       "rule": "DOMAIN,discussionschinese.apple.com,DIRECT"
     },
     {
@@ -161979,6 +161869,13 @@
       "origins": [
         "microsoft"
       ],
+      "rule": "DOMAIN-SUFFIX,azurecr.io,DIRECT"
+    },
+    {
+      "category": "microsoft",
+      "origins": [
+        "microsoft"
+      ],
       "rule": "DOMAIN-SUFFIX,azuredatabricks.net,DIRECT"
     },
     {
@@ -162267,6 +162164,13 @@
         "microsoft"
       ],
       "rule": "DOMAIN-SUFFIX,hdinsightservices.cn,DIRECT"
+    },
+    {
+      "category": "microsoft",
+      "origins": [
+        "microsoft"
+      ],
+      "rule": "DOMAIN-SUFFIX,int-azure-api.net,DIRECT"
     },
     {
       "category": "microsoft",
@@ -163330,140 +163234,7 @@
       "origins": [
         "microsoft"
       ],
-      "rule": "DOMAIN,productionresultssa0.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa1.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa2.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa3.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa4.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa5.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa6.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa7.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa8.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa9.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa10.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa11.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa12.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa13.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa14.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa15.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa16.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa17.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa18.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa19.blob.core.windows.net,DIRECT"
+      "rule": "DOMAIN-WILDCARD,productionresultssa*.blob.core.windows.net,DIRECT"
     },
     {
       "category": "microsoft",
@@ -166403,6 +166174,13 @@
       "origins": [
         "microsoft"
       ],
+      "rule": "DOMAIN-SUFFIX,windows-ppe.net,DIRECT"
+    },
+    {
+      "category": "microsoft",
+      "origins": [
+        "microsoft"
+      ],
       "rule": "DOMAIN-SUFFIX,windows.com,DIRECT"
     },
     {
@@ -168369,7 +168147,8 @@
     {
       "category": "proxy",
       "origins": [
-        "proxy"
+        "proxy",
+        "proxy_v2fly"
       ],
       "rule": "DOMAIN-SUFFIX,alive.bar,PROXY"
     },
@@ -177414,13 +177193,6 @@
       "origins": [
         "proxy"
       ],
-      "rule": "DOMAIN-SUFFIX,google.ai,PROXY"
-    },
-    {
-      "category": "proxy",
-      "origins": [
-        "proxy"
-      ],
       "rule": "DOMAIN-SUFFIX,google.cn,PROXY"
     },
     {
@@ -177499,13 +177271,6 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,googlechinawebmaster.com,PROXY"
-    },
-    {
-      "category": "proxy",
-      "origins": [
-        "proxy"
-      ],
-      "rule": "DOMAIN-SUFFIX,googlegroups.com,PROXY"
     },
     {
       "category": "proxy",
@@ -199723,6 +199488,13 @@
       "origins": [
         "proxy_v2fly"
       ],
+      "rule": "DOMAIN-SUFFIX,utopia.cool,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
       "rule": "DOMAIN-SUFFIX,clubhouse.com,PROXY"
     },
     {
@@ -200983,14 +200755,14 @@
       "origins": [
         "proxy_v2fly"
       ],
-      "rule": "DOMAIN-SUFFIX,mcr.microsoft.com,PROXY"
+      "rule": "DOMAIN-SUFFIX,quay.io,PROXY"
     },
     {
       "category": "proxy",
       "origins": [
         "proxy_v2fly"
       ],
-      "rule": "DOMAIN-SUFFIX,quay.io,PROXY"
+      "rule": "DOMAIN-SUFFIX,mcr.microsoft.com,PROXY"
     },
     {
       "category": "proxy",
@@ -204246,6 +204018,13 @@
         "proxy_v2fly"
       ],
       "rule": "DOMAIN-SUFFIX,postman.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,protobuf.dev,PROXY"
     },
     {
       "category": "proxy",
@@ -207998,6 +207777,13 @@
         "china"
       ],
       "rule": "DOMAIN-SUFFIX,moark.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,oschina.cn,DIRECT"
     },
     {
       "category": "china",
@@ -214074,6 +213860,83 @@
         "china"
       ],
       "rule": "DOMAIN-SUFFIX,xiu123.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,allsaints.group,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,allsaints.site,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,allsaints.tv,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,allsaintsapp.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,allsaintsm.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,allsaintsmusic.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,asofme.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,asofme.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,asofone.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,asofone.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,asofone.xyz,DIRECT"
     },
     {
       "category": "china",
@@ -228892,6 +228755,13 @@
       "origins": [
         "china"
       ],
+      "rule": "DOMAIN-SUFFIX,zjxingyun.xin,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
       "rule": "DOMAIN-SUFFIX,b3log.org,DIRECT"
     },
     {
@@ -229613,6 +229483,13 @@
       "origins": [
         "china"
       ],
+      "rule": "DOMAIN-SUFFIX,ngarihealth.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
       "rule": "DOMAIN-SUFFIX,phirda.com,DIRECT"
     },
     {
@@ -229733,6 +229610,13 @@
         "china"
       ],
       "rule": "DOMAIN-SUFFIX,bigdatacq.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,cddyjy.com,DIRECT"
     },
     {
       "category": "china",
@@ -232581,6 +232465,13 @@
       "origins": [
         "china"
       ],
+      "rule": "DOMAIN-SUFFIX,cass.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
       "rule": "DOMAIN-SUFFIX,chinabooktrading.com,DIRECT"
     },
     {
@@ -233309,6 +233200,13 @@
       "origins": [
         "china"
       ],
+      "rule": "DOMAIN-SUFFIX,doubao.link,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
       "rule": "DOMAIN-SUFFIX,doubaoapps.com,DIRECT"
     },
     {
@@ -233568,6 +233466,13 @@
       "origins": [
         "china"
       ],
+      "rule": "DOMAIN-SUFFIX,qianwenaiapi.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
       "rule": "DOMAIN-SUFFIX,tongyi.aliyun.com,DIRECT"
     },
     {
@@ -233624,7 +233529,28 @@
       "origins": [
         "china"
       ],
+      "rule": "DOMAIN-SUFFIX,modelscope.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,chat.baidu.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
       "rule": "DOMAIN-SUFFIX,wenxin.baidu.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,yiyan.baidu.com,DIRECT"
     },
     {
       "category": "china",
@@ -233730,6 +233656,13 @@
         "china"
       ],
       "rule": "DOMAIN-SUFFIX,hailuoai.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,minimax.cn,DIRECT"
     },
     {
       "category": "china",
@@ -234101,6 +234034,13 @@
         "china"
       ],
       "rule": "DOMAIN-SUFFIX,yunzhisheng.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,siliconflow.cn,DIRECT"
     },
     {
       "category": "china",
@@ -236851,6 +236791,13 @@
       "origins": [
         "china"
       ],
+      "rule": "DOMAIN-SUFFIX,cgsan.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
       "rule": "DOMAIN-SUFFIX,choiceform.com,DIRECT"
     },
     {
@@ -238489,6 +238436,20 @@
       "origins": [
         "china"
       ],
+      "rule": "DOMAIN-SUFFIX,cn-beijing.maas.aliyuncs.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,dashscope.aliyuncs.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
       "rule": "DOMAIN-SUFFIX,a-map.cn,DIRECT"
     },
     {
@@ -238777,6 +238738,13 @@
         "china"
       ],
       "rule": "DOMAIN-SUFFIX,cnzz.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,effirst.com,DIRECT"
     },
     {
       "category": "china",
@@ -240309,6 +240277,13 @@
       "origins": [
         "china"
       ],
+      "rule": "DOMAIN-SUFFIX,aipage.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
       "rule": "DOMAIN-SUFFIX,aipage.com,DIRECT"
     },
     {
@@ -240414,6 +240389,13 @@
       "origins": [
         "china"
       ],
+      "rule": "DOMAIN-SUFFIX,baiduyijian.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
       "rule": "DOMAIN-SUFFIX,baiduyuncdn.cn,DIRECT"
     },
     {
@@ -240471,6 +240453,13 @@
         "china"
       ],
       "rule": "DOMAIN-SUFFIX,bcebos.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,bcehost.com,DIRECT"
     },
     {
       "category": "china",
@@ -240555,6 +240544,13 @@
         "china"
       ],
       "rule": "DOMAIN-SUFFIX,chuanke.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,cysuo.com,DIRECT"
     },
     {
       "category": "china",
@@ -252013,6 +252009,13 @@
       "origins": [
         "china"
       ],
+      "rule": "DOMAIN-SUFFIX,tencentcloudmaas.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
       "rule": "DOMAIN-SUFFIX,tencentcloudmarket.com,DIRECT"
     },
     {
@@ -252133,6 +252136,13 @@
         "china"
       ],
       "rule": "DOMAIN-SUFFIX,tencentidentity.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,tencentmaas.com,DIRECT"
     },
     {
       "category": "china",
@@ -259818,6 +259828,13 @@
       "origins": [
         "china"
       ],
+      "rule": "DOMAIN-SUFFIX,kdgalaxy.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
       "rule": "DOMAIN-SUFFIX,kejet.net,DIRECT"
     },
     {
@@ -262941,6 +262958,13 @@
         "china"
       ],
       "rule": "DOMAIN-SUFFIX,yinzhaowang.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,yiqiaigc.com,DIRECT"
     },
     {
       "category": "china",
@@ -264876,6 +264900,15 @@
       "category": "gemini",
       "origins": [
         "gemini",
+        "google",
+        "proxy"
+      ],
+      "rule": "DOMAIN-SUFFIX,google.ai,PROXY"
+    },
+    {
+      "category": "gemini",
+      "origins": [
+        "gemini",
         "google"
       ],
       "rule": "DOMAIN,cloudaicompanion.googleapis.com,PROXY"
@@ -271517,162 +271550,9 @@
     {
       "category": "github",
       "origins": [
-        "github",
-        "proxy_v2fly"
+        "github"
       ],
-      "rule": "DOMAIN,productionresultssa0.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa1.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa2.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa3.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa4.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa5.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa6.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa7.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa8.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa9.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa10.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa11.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa12.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa13.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa14.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa15.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa16.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa17.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa18.blob.core.windows.net,PROXY"
-    },
-    {
-      "category": "github",
-      "origins": [
-        "github",
-        "proxy_v2fly"
-      ],
-      "rule": "DOMAIN,productionresultssa19.blob.core.windows.net,PROXY"
+      "rule": "DOMAIN-WILDCARD,productionresultssa*.blob.core.windows.net,PROXY"
     },
     {
       "category": "telegram",
@@ -277785,6 +277665,14 @@
         "google",
         "proxy"
       ],
+      "rule": "DOMAIN-SUFFIX,googlegroups.com,PROXY"
+    },
+    {
+      "category": "google",
+      "origins": [
+        "google",
+        "proxy"
+      ],
       "rule": "DOMAIN-SUFFIX,googlemail.com,PROXY"
     },
     {
@@ -279020,14 +278908,6 @@
         "twitter",
         "proxy_v2fly"
       ],
-      "rule": "DOMAIN-SUFFIX,twitter.map.fastly.net,PROXY"
-    },
-    {
-      "category": "twitter",
-      "origins": [
-        "twitter",
-        "proxy_v2fly"
-      ],
       "rule": "DOMAIN-SUFFIX,twittercommunity.com,PROXY"
     },
     {
@@ -279112,6 +278992,14 @@
         "proxy_v2fly"
       ],
       "rule": "DOMAIN-SUFFIX,x.com,PROXY"
+    },
+    {
+      "category": "twitter",
+      "origins": [
+        "twitter",
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,twitter.map.fastly.net,PROXY"
     },
     {
       "category": "tiktok",
@@ -280934,6 +280822,13 @@
         "crypto"
       ],
       "rule": "DOMAIN-SUFFIX,mytokenapi.com,PROXY"
+    },
+    {
+      "category": "crypto",
+      "origins": [
+        "crypto"
+      ],
+      "rule": "DOMAIN-SUFFIX,nano.org,PROXY"
     },
     {
       "category": "crypto",
@@ -292386,6 +292281,13 @@
       "origins": [
         "apple"
       ],
+      "rule": "DOMAIN,device-config.pcms.apple.com,DIRECT"
+    },
+    {
+      "category": "apple",
+      "origins": [
+        "apple"
+      ],
       "rule": "DOMAIN,discussionschinese.apple.com,DIRECT"
     },
     {
@@ -293779,6 +293681,13 @@
       "origins": [
         "microsoft"
       ],
+      "rule": "DOMAIN-SUFFIX,azurecr.io,DIRECT"
+    },
+    {
+      "category": "microsoft",
+      "origins": [
+        "microsoft"
+      ],
       "rule": "DOMAIN-SUFFIX,azuredatabricks.net,DIRECT"
     },
     {
@@ -294067,6 +293976,13 @@
         "microsoft"
       ],
       "rule": "DOMAIN-SUFFIX,hdinsightservices.cn,DIRECT"
+    },
+    {
+      "category": "microsoft",
+      "origins": [
+        "microsoft"
+      ],
+      "rule": "DOMAIN-SUFFIX,int-azure-api.net,DIRECT"
     },
     {
       "category": "microsoft",
@@ -295130,140 +295046,7 @@
       "origins": [
         "microsoft"
       ],
-      "rule": "DOMAIN,productionresultssa0.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa1.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa2.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa3.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa4.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa5.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa6.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa7.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa8.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa9.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa10.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa11.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa12.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa13.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa14.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa15.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa16.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa17.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa18.blob.core.windows.net,DIRECT"
-    },
-    {
-      "category": "microsoft",
-      "origins": [
-        "microsoft"
-      ],
-      "rule": "DOMAIN,productionresultssa19.blob.core.windows.net,DIRECT"
+      "rule": "DOMAIN-WILDCARD,productionresultssa*.blob.core.windows.net,DIRECT"
     },
     {
       "category": "microsoft",
@@ -298203,6 +297986,13 @@
       "origins": [
         "microsoft"
       ],
+      "rule": "DOMAIN-SUFFIX,windows-ppe.net,DIRECT"
+    },
+    {
+      "category": "microsoft",
+      "origins": [
+        "microsoft"
+      ],
       "rule": "DOMAIN-SUFFIX,windows.com,DIRECT"
     },
     {
@@ -300169,7 +299959,8 @@
     {
       "category": "proxy",
       "origins": [
-        "proxy"
+        "proxy",
+        "proxy_v2fly"
       ],
       "rule": "DOMAIN-SUFFIX,alive.bar,PROXY"
     },
@@ -309214,13 +309005,6 @@
       "origins": [
         "proxy"
       ],
-      "rule": "DOMAIN-SUFFIX,google.ai,PROXY"
-    },
-    {
-      "category": "proxy",
-      "origins": [
-        "proxy"
-      ],
       "rule": "DOMAIN-SUFFIX,google.cn,PROXY"
     },
     {
@@ -309299,13 +309083,6 @@
         "proxy"
       ],
       "rule": "DOMAIN-SUFFIX,googlechinawebmaster.com,PROXY"
-    },
-    {
-      "category": "proxy",
-      "origins": [
-        "proxy"
-      ],
-      "rule": "DOMAIN-SUFFIX,googlegroups.com,PROXY"
     },
     {
       "category": "proxy",
@@ -331523,6 +331300,13 @@
       "origins": [
         "proxy_v2fly"
       ],
+      "rule": "DOMAIN-SUFFIX,utopia.cool,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
       "rule": "DOMAIN-SUFFIX,clubhouse.com,PROXY"
     },
     {
@@ -332783,14 +332567,14 @@
       "origins": [
         "proxy_v2fly"
       ],
-      "rule": "DOMAIN-SUFFIX,mcr.microsoft.com,PROXY"
+      "rule": "DOMAIN-SUFFIX,quay.io,PROXY"
     },
     {
       "category": "proxy",
       "origins": [
         "proxy_v2fly"
       ],
-      "rule": "DOMAIN-SUFFIX,quay.io,PROXY"
+      "rule": "DOMAIN-SUFFIX,mcr.microsoft.com,PROXY"
     },
     {
       "category": "proxy",
@@ -336046,6 +335830,13 @@
         "proxy_v2fly"
       ],
       "rule": "DOMAIN-SUFFIX,postman.com,PROXY"
+    },
+    {
+      "category": "proxy",
+      "origins": [
+        "proxy_v2fly"
+      ],
+      "rule": "DOMAIN-SUFFIX,protobuf.dev,PROXY"
     },
     {
       "category": "proxy",
@@ -339798,6 +339589,13 @@
         "china"
       ],
       "rule": "DOMAIN-SUFFIX,moark.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,oschina.cn,DIRECT"
     },
     {
       "category": "china",
@@ -345874,6 +345672,83 @@
         "china"
       ],
       "rule": "DOMAIN-SUFFIX,xiu123.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,allsaints.group,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,allsaints.site,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,allsaints.tv,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,allsaintsapp.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,allsaintsm.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,allsaintsmusic.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,asofme.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,asofme.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,asofone.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,asofone.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,asofone.xyz,DIRECT"
     },
     {
       "category": "china",
@@ -360692,6 +360567,13 @@
       "origins": [
         "china"
       ],
+      "rule": "DOMAIN-SUFFIX,zjxingyun.xin,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
       "rule": "DOMAIN-SUFFIX,b3log.org,DIRECT"
     },
     {
@@ -361413,6 +361295,13 @@
       "origins": [
         "china"
       ],
+      "rule": "DOMAIN-SUFFIX,ngarihealth.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
       "rule": "DOMAIN-SUFFIX,phirda.com,DIRECT"
     },
     {
@@ -361533,6 +361422,13 @@
         "china"
       ],
       "rule": "DOMAIN-SUFFIX,bigdatacq.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,cddyjy.com,DIRECT"
     },
     {
       "category": "china",
@@ -364381,6 +364277,13 @@
       "origins": [
         "china"
       ],
+      "rule": "DOMAIN-SUFFIX,cass.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
       "rule": "DOMAIN-SUFFIX,chinabooktrading.com,DIRECT"
     },
     {
@@ -365109,6 +365012,13 @@
       "origins": [
         "china"
       ],
+      "rule": "DOMAIN-SUFFIX,doubao.link,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
       "rule": "DOMAIN-SUFFIX,doubaoapps.com,DIRECT"
     },
     {
@@ -365368,6 +365278,13 @@
       "origins": [
         "china"
       ],
+      "rule": "DOMAIN-SUFFIX,qianwenaiapi.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
       "rule": "DOMAIN-SUFFIX,tongyi.aliyun.com,DIRECT"
     },
     {
@@ -365424,7 +365341,28 @@
       "origins": [
         "china"
       ],
+      "rule": "DOMAIN-SUFFIX,modelscope.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,chat.baidu.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
       "rule": "DOMAIN-SUFFIX,wenxin.baidu.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,yiyan.baidu.com,DIRECT"
     },
     {
       "category": "china",
@@ -365530,6 +365468,13 @@
         "china"
       ],
       "rule": "DOMAIN-SUFFIX,hailuoai.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,minimax.cn,DIRECT"
     },
     {
       "category": "china",
@@ -365901,6 +365846,13 @@
         "china"
       ],
       "rule": "DOMAIN-SUFFIX,yunzhisheng.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,siliconflow.cn,DIRECT"
     },
     {
       "category": "china",
@@ -368651,6 +368603,13 @@
       "origins": [
         "china"
       ],
+      "rule": "DOMAIN-SUFFIX,cgsan.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
       "rule": "DOMAIN-SUFFIX,choiceform.com,DIRECT"
     },
     {
@@ -370289,6 +370248,20 @@
       "origins": [
         "china"
       ],
+      "rule": "DOMAIN-SUFFIX,cn-beijing.maas.aliyuncs.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,dashscope.aliyuncs.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
       "rule": "DOMAIN-SUFFIX,a-map.cn,DIRECT"
     },
     {
@@ -370577,6 +370550,13 @@
         "china"
       ],
       "rule": "DOMAIN-SUFFIX,cnzz.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,effirst.com,DIRECT"
     },
     {
       "category": "china",
@@ -372109,6 +372089,13 @@
       "origins": [
         "china"
       ],
+      "rule": "DOMAIN-SUFFIX,aipage.cn,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
       "rule": "DOMAIN-SUFFIX,aipage.com,DIRECT"
     },
     {
@@ -372214,6 +372201,13 @@
       "origins": [
         "china"
       ],
+      "rule": "DOMAIN-SUFFIX,baiduyijian.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
       "rule": "DOMAIN-SUFFIX,baiduyuncdn.cn,DIRECT"
     },
     {
@@ -372271,6 +372265,13 @@
         "china"
       ],
       "rule": "DOMAIN-SUFFIX,bcebos.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,bcehost.com,DIRECT"
     },
     {
       "category": "china",
@@ -372355,6 +372356,13 @@
         "china"
       ],
       "rule": "DOMAIN-SUFFIX,chuanke.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,cysuo.com,DIRECT"
     },
     {
       "category": "china",
@@ -383813,6 +383821,13 @@
       "origins": [
         "china"
       ],
+      "rule": "DOMAIN-SUFFIX,tencentcloudmaas.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
       "rule": "DOMAIN-SUFFIX,tencentcloudmarket.com,DIRECT"
     },
     {
@@ -383933,6 +383948,13 @@
         "china"
       ],
       "rule": "DOMAIN-SUFFIX,tencentidentity.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,tencentmaas.com,DIRECT"
     },
     {
       "category": "china",
@@ -391618,6 +391640,13 @@
       "origins": [
         "china"
       ],
+      "rule": "DOMAIN-SUFFIX,kdgalaxy.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
       "rule": "DOMAIN-SUFFIX,kejet.net,DIRECT"
     },
     {
@@ -394741,6 +394770,13 @@
         "china"
       ],
       "rule": "DOMAIN-SUFFIX,yinzhaowang.com,DIRECT"
+    },
+    {
+      "category": "china",
+      "origins": [
+        "china"
+      ],
+      "rule": "DOMAIN-SUFFIX,yiqiaigc.com,DIRECT"
     },
     {
       "category": "china",
