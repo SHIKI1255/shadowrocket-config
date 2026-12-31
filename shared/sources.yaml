@@ -81,7 +81,10 @@
       "format": "v2fly",
       "policy": "PROXY",
       "min_rules": 20,
-      "max_rules": 500
+      "max_rules": 500,
+      "regex_overrides": {
+        "^productionresultssa\\d+\\.blob\\.core\\.windows\\.net$": "DOMAIN-WILDCARD,productionresultssa*.blob.core.windows.net"
+      }
     },
     {
       "id": "telegram",
@@ -196,7 +199,10 @@
       "format": "v2fly",
       "policy": "DIRECT",
       "min_rules": 200,
-      "max_rules": 3000
+      "max_rules": 3000,
+      "regex_overrides": {
+        "^productionresultssa\\d+\\.blob\\.core\\.windows\\.net$": "DOMAIN-WILDCARD,productionresultssa*.blob.core.windows.net"
+      }
     },
     {
       "id": "bilibili",

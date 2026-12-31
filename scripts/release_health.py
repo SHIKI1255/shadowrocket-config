@@ -12,6 +12,7 @@ from shared_data import RAW, fetch, digest, json_bytes, require, release_sha
 from publish import api, verified_files
 
 MARKER = "<!-- release-watch:v1 -->"
+ROLLING_READBACK_DELAYS = (5, 15, 25, 30)
 
 
 def incidents():
@@ -87,13 +88,14 @@ def public_readback(directory):
         path, data = item
         expected = digest(data)
         for revision in (sha, "release"):
-            for attempt in range(3):
+            attempts = len(ROLLING_READBACK_DELAYS) + 1 if revision == "release" else 1
+            for attempt in range(attempts):
                 actual = fetch(RAW + REPOSITORY + "/" + revision + "/" + path)
                 if digest(actual) == expected:
                     break
-                if revision != "release" or attempt == 2:
+                if revision != "release" or attempt == attempts - 1:
                     raise ValueError("Public download hash mismatch: " + path)
-                time.sleep((5, 15)[attempt])
+                time.sleep(ROLLING_READBACK_DELAYS[attempt])
     with ThreadPoolExecutor(max_workers=6) as pool:
         list(pool.map(check, files.items()))
     require(release_sha(REPOSITORY) == sha, "Release advanced during readback")

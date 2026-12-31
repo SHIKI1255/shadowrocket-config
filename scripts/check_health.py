@@ -19,7 +19,13 @@ from release_health import identity
 ROOT = Path(__file__).resolve().parents[1]
 PRODUCER = "SHIKI1255/shadowrocket-config"
 REPOSITORIES = (PRODUCER, "SHIKI1255/quantumultx-config", "SHIKI1255/clash-config")
-LIMITS = {"producer_hours": 36, "consumer_hours": 24, "lag_hours": 24}
+UPSTREAMS = (
+    {"id": "v2fly", "repository": "v2fly/domain-list-community", "ref": "master"},
+    {"id": "metacubex", "repository": "MetaCubeX/meta-rules-dat", "ref": "meta"},
+)
+UPSTREAM_REPOSITORIES = tuple(u["repository"] for u in UPSTREAMS)
+APPROVED_REPOSITORIES = REPOSITORIES + UPSTREAM_REPOSITORIES
+LIMITS = {"producer_hours": 36, "consumer_hours": 24, "lag_hours": 24, "upstream_days": 30}
 MARKER = "<!-- repository-health:v1 -->"
 MAX_HISTORY = 96
 EVENTS = {"push", "schedule", "workflow_dispatch"}
@@ -45,15 +51,18 @@ def sha(value):
     return value
 
 
-def read_api(repo, path):
-    require(repo in REPOSITORIES and not path.startswith("/") and ".." not in path.split("/") and
-            re.fullmatch(r"[a-zA-Z0-9_./?=&-]+", path), "Unapproved API path")
+def read_api(repo, path=""):
+    require(repo in APPROVED_REPOSITORIES, "Unapproved repository")
+    if path:
+        require(not path.startswith("/") and ".." not in path.split("/") and
+                re.fullmatch(r"[a-zA-Z0-9_./?=&-]+", path), "Unapproved API path")
     headers = {"User-Agent": "SHIKI1255-Repository-Health/1", "Accept": "application/vnd.github+json"}
     token = os.environ.get("GITHUB_TOKEN")
     if token:
         headers["Authorization"] = "Bearer " + token
     try:
-        data = request_bytes(urllib.request.Request(API+"repos/"+repo+"/"+path, headers=headers),
+        url = API + "repos/" + repo + ("/" + path if path else "")
+        data = request_bytes(urllib.request.Request(url, headers=headers),
                              limit=8*1024*1024, expected_host="api.github.com")
         require(0 < len(data) <= 8*1024*1024, "Invalid API response size")
         result = json.loads(data)
@@ -166,7 +175,31 @@ def lag_since(consumer, producer, now):
     return continuous_lag(comparison["commits"], old, current, consumer["bundle_sha256"], now)
 
 
-def assess(observations, errors, now):
+def inspect_upstream(spec, now):
+    repo, ref = spec["repository"], spec["ref"]
+    meta = read_api(repo, "")
+    require(meta.get("full_name", "").lower() == repo.lower() and isinstance(meta.get("archived"), bool),
+            "Invalid upstream repository metadata")
+    commit = read_api(repo, "commits/" + ref)
+    commit_sha = sha(commit["sha"])
+    when = utc(commit["commit"]["committer"]["date"])
+    require(when <= now, "Upstream commit timestamp is in the future")
+    return {"repository": repo, "ref": ref, "commit": commit_sha,
+            "archived": meta["archived"], "last_commit_at": stamp(when)}
+
+
+def collect_upstreams(now):
+    upstreams, upstream_errors = {}, {}
+    for spec in UPSTREAMS:
+        repo = spec["repository"]
+        try:
+            upstreams[repo] = inspect_upstream(spec, now)
+        except (ValueError, OSError, KeyError, TypeError, AttributeError, IndexError):
+            upstream_errors[repo] = "upstream_inspection_failed"
+    return upstreams, upstream_errors
+
+
+def assess(observations, errors, now, upstreams=None, upstream_errors=None):
     problems = []
     for repo in REPOSITORIES:
         if repo in errors:
@@ -182,6 +215,21 @@ def assess(observations, errors, now):
         if row.get("sync_status") == "content_pending":
             if now - utc(row["lag_since"]) > timedelta(hours=LIMITS["lag_hours"]):
                 problems.append({"repository": repo, "kind": "content_lag"})
+    if upstreams is not None or upstream_errors is not None:
+        up_obs = upstreams or {}
+        up_err = upstream_errors or {}
+        for spec in UPSTREAMS:
+            repo = spec["repository"]
+            if repo in up_err:
+                problems.append({"repository": repo, "kind": "upstream_inspection_unavailable"})
+                continue
+            if repo not in up_obs:
+                continue
+            row = up_obs[repo]
+            if row["archived"]:
+                problems.append({"repository": repo, "kind": "upstream_archived"})
+            if now - utc(row["last_commit_at"]) > timedelta(days=LIMITS["upstream_days"]):
+                problems.append({"repository": repo, "kind": "upstream_stale"})
     return problems
 
 
@@ -218,12 +266,14 @@ def collect(now=None):
     else:
         for repo in REPOSITORIES[1:]:
             errors.setdefault(repo, "producer_inspection_unavailable")
+    upstreams, upstream_errors = collect_upstreams(fixed_now or datetime.now(timezone.utc))
     now = fixed_now or datetime.now(timezone.utc)
     return {"schema_version": 1, "checked_at": stamp(now), "limits": LIMITS,
             "source_commit": os.environ.get("GITHUB_SHA", ""),
             "run_id": os.environ.get("GITHUB_RUN_ID", ""),
             "observations": observations, "errors": errors,
-            "problems": assess(observations, errors, now)}
+            "upstreams": upstreams, "upstream_errors": upstream_errors,
+            "problems": assess(observations, errors, now, upstreams, upstream_errors)}
 
 
 def health_issues():
@@ -246,7 +296,10 @@ def notify(report, now=None):
             "Health report/run mismatch")
     require(timedelta(0) <= now - utc(report["checked_at"]) <= timedelta(minutes=30), "Stale health report")
     require(set(report["observations"]) | set(report["errors"]) == set(REPOSITORIES), "Incomplete assessment")
-    require(report["problems"] == assess(report["observations"], report["errors"], utc(report["checked_at"])),
+    require(set(report["upstreams"]) | set(report["upstream_errors"]) == set(UPSTREAM_REPOSITORIES),
+            "Incomplete upstream assessment")
+    require(report["problems"] == assess(report["observations"], report["errors"], utc(report["checked_at"]),
+                                         report["upstreams"], report["upstream_errors"]),
             "Health verdict mismatch")
     # Legitimate publication during inspection must not produce a stale alert or close an old one.
     for repo, row in report["observations"].items():
@@ -269,7 +322,10 @@ def notify(report, now=None):
     if existing and fingerprint in existing[0]["body"]:
         return {"status":"deduplicated"}
     labels = {"workflow_disabled":"发布工作流未启用", "activity_overdue":"成功验证/检查已过期",
-              "content_lag":"实际规则内容持续超过 24 小时未同步", "inspection_unavailable":"公开状态无法核实"}
+              "content_lag":"实际规则内容持续超过 24 小时未同步", "inspection_unavailable":"公开状态无法核实",
+              "upstream_archived":"上游规则仓库已归档，请评估替换上游",
+              "upstream_stale":f"上游规则仓库超过 {LIMITS['upstream_days']} 天未更新，请评估替换上游",
+              "upstream_inspection_unavailable":"上游规则仓库公开状态无法核实"}
     body = MARKER+"\n"+fingerprint+"\n\n三端更新健康检查需要处理；不代表设备连接已失效。\n\n"
     body += "\n".join("- "+p["repository"]+"："+labels[p["kind"]] for p in problems)
     body += "\n\n本次通知采样时间："+report["checked_at"]+"\n证据运行："+url

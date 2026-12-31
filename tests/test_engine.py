@@ -22,6 +22,20 @@ class ConversionTests(unittest.TestCase):
         with self.assertRaises(b.BuildError):
             b.parse_source(conf, b'regexp:.*azure.com')
 
+    def test_github_and_microsoft_productionresultssa_regexp_override(self):
+        sources = {s['id']: s for s in b.load_config(b.ROOT)['sources']}
+        expr = r'^productionresultssa\d+\.blob\.core\.windows\.net$'
+        for sid, expected_policy in (('github', 'PROXY'), ('microsoft', 'DIRECT')):
+            spec = sources[sid]
+            result, _ = b.parse_source(spec, ('regexp:' + expr).encode())
+            self.assertEqual(result[0].line, f'DOMAIN-WILDCARD,productionresultssa*.blob.core.windows.net,{expected_policy}')
+            self.assertEqual(q.convert(result[0]).line, f'host-wildcard, productionresultssa*.blob.core.windows.net, {expected_policy.lower()}')
+            clash_spec = next(s for s in core.source_specs({'sources': [spec]}, 'clash'))
+            clash_res, _ = b.parse_source(clash_spec, ('regexp:' + expr).encode())
+            self.assertEqual(clash_res[0].kind, 'DOMAIN-REGEX')
+            with self.assertRaises(b.BuildError):
+                b.parse_source(spec, b'regexp:^unreviewed\\d+\\.example\\.com$')
+
     def test_unknown_include_does_not_expand_scope(self):
         with self.assertRaises(b.BuildError):
             self.parse('include:bytedance')

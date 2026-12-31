@@ -4502,17 +4502,17 @@
     "expect": {
       "shadowrocket": {
         "policy": "PROXY",
-        "expected_rule": "DOMAIN,productionresultssa0.blob.core.windows.net,PROXY",
+        "expected_rule": "DOMAIN-WILDCARD,productionresultssa*.blob.core.windows.net,PROXY",
         "expected_category": "github"
       },
       "quantumultx": {
         "policy": "PROXY",
-        "expected_rule": "DOMAIN,productionresultssa0.blob.core.windows.net,PROXY",
+        "expected_rule": "DOMAIN-WILDCARD,productionresultssa*.blob.core.windows.net,PROXY",
         "expected_category": "github"
       },
       "clash": {
         "policy": "PROXY",
-        "expected_rule": "DOMAIN,productionresultssa0.blob.core.windows.net,PROXY",
+        "expected_rule": "DOMAIN-REGEX,^productionresultssa\\d+\\.blob\\.core\\.windows\\.net$,PROXY",
         "expected_category": "github"
       }
     }

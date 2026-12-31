@@ -112,12 +112,14 @@ class MonitoringTests(unittest.TestCase):
         def fetch(url):
             seen.append(url);attempts[url]=attempts.get(url,0)+1
             name=url.rsplit("/",1)[1]
-            return b"old" if "/release/" in url and attempts[url]==1 else files[name]
-        with patch.object(health,"verified_files",return_value=files), patch.object(health,"release_sha",return_value="a"*40), patch.object(health,"fetch",side_effect=fetch), patch.object(health.time,"sleep"):
+            return b"old" if "/release/" in url and attempts[url]<5 else files[name]
+        with patch.object(health,"verified_files",return_value=files), patch.object(health,"release_sha",return_value="a"*40), patch.object(health,"fetch",side_effect=fetch), patch.object(health.time,"sleep") as sleep:
             self.assertEqual(health.public_readback(Path("unused"))["files"],2)
-        self.assertEqual(len(seen),6)
-        with patch.object(health,"verified_files",return_value=files), patch.object(health,"release_sha",return_value="a"*40), patch.object(health,"fetch",return_value=b"wrong"), self.assertRaises(ValueError):
+        self.assertEqual(len(seen),12)
+        self.assertEqual(sorted(c.args[0] for c in sleep.call_args_list), sorted([5, 15, 25, 30] * 2))
+        with patch.object(health,"verified_files",return_value=files), patch.object(health,"release_sha",return_value="a"*40), patch.object(health,"fetch",return_value=b"wrong"), patch.object(health.time,"sleep") as sleep, self.assertRaises(ValueError):
             health.public_readback(Path("unused"))
+        sleep.assert_not_called()
 
     def test_workflow_preserves_validation_and_restricts_monitor(self):
         text=(health.ROOT/".github/workflows/update.yml").read_text()

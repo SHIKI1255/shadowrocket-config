@@ -22,11 +22,19 @@ def observations():
                    "sync_status": "current"} for repo in h.REPOSITORIES}
 
 
-def report(rows=None, errors=None):
+def upstream_observations():
+    return {u["repository"]: {"repository": u["repository"], "ref": u["ref"], "commit": A,
+                              "archived": False, "last_commit_at": h.stamp(NOW)} for u in h.UPSTREAMS}
+
+
+def report(rows=None, errors=None, upstreams=None, upstream_errors=None):
     rows, errors = rows or observations(), errors or {}
+    upstreams = upstream_observations() if upstreams is None else upstreams
+    upstream_errors = {} if upstream_errors is None else upstream_errors
     return {"schema_version": 1, "checked_at": h.stamp(NOW), "limits": h.LIMITS,
             "source_commit": A, "run_id": "123", "observations": rows, "errors": errors,
-            "problems": h.assess(rows, errors, NOW)}
+            "upstreams": upstreams, "upstream_errors": upstream_errors,
+            "problems": h.assess(rows, errors, NOW, upstreams, upstream_errors)}
 
 
 def commit(sha, parent, hours):
@@ -114,6 +122,7 @@ class AssessmentTests(unittest.TestCase):
              patch.object(h, "release_ref", return_value=A), \
              patch.object(h, "release_data", side_effect=lambda repo, _: values[repo]), \
              patch.object(h, "last_verified", return_value={"at": h.stamp(NOW), "run_id": 1}), \
+             patch.object(h, "collect_upstreams", return_value=(upstream_observations(), {})), \
              patch.object(h, "lag_since") as history, patch.object(h, "issue_api") as write:
             result = h.collect(NOW)
         self.assertEqual(result["problems"], [])
@@ -126,6 +135,7 @@ class AssessmentTests(unittest.TestCase):
              patch.object(h, "release_ref", return_value=A), \
              patch.object(h, "release_data", side_effect=lambda repo, _: values[repo]), \
              patch.object(h, "last_verified", return_value={"at": h.stamp(NOW), "run_id": 1}), \
+             patch.object(h, "collect_upstreams", return_value=(upstream_observations(), {})), \
              patch.object(h, "lag_since", return_value=h.stamp(NOW-timedelta(hours=25))) as lag:
             self.assertEqual(h.collect(NOW)["problems"][0]["kind"], "content_lag")
             lag.side_effect = ValueError()
@@ -134,8 +144,48 @@ class AssessmentTests(unittest.TestCase):
     def test_producer_unavailable_never_claims_consumers_synced(self):
         with patch.object(h, "read_api", side_effect=OSError()):
             result = h.collect(NOW)
-        self.assertEqual(len(result["problems"]), 3)
-        self.assertTrue(all(p["kind"] == "inspection_unavailable" for p in result["problems"]))
+        self.assertEqual(len(result["problems"]), 5)
+        self.assertEqual([p["kind"] for p in result["problems"]],
+                         ["inspection_unavailable"]*3 + ["upstream_inspection_unavailable"]*2)
+
+    def test_upstream_staleness_boundary_archive_and_unavailable(self):
+        rows = observations()
+        for spec in h.UPSTREAMS:
+            repo = spec["repository"]
+            ups = upstream_observations()
+            ups[repo]["last_commit_at"] = h.stamp(NOW-timedelta(days=30))
+            self.assertEqual(h.assess(rows, {}, NOW, ups, {}), [])
+            self.assertEqual(h.assess(rows, {}, NOW+timedelta(seconds=1), ups, {}),
+                             [{"repository": repo, "kind": "upstream_stale"}])
+            ups[repo]["archived"] = True
+            self.assertEqual(h.assess(rows, {}, NOW, ups, {}),
+                             [{"repository": repo, "kind": "upstream_archived"}])
+        self.assertEqual(h.assess(rows, {}, NOW, {}, {h.UPSTREAM_REPOSITORIES[0]: "upstream_inspection_failed"}),
+                         [{"repository": h.UPSTREAM_REPOSITORIES[0], "kind": "upstream_inspection_unavailable"}])
+
+    def test_upstreams_match_sources_yaml(self):
+        conf = json.loads((h.ROOT/"shared/sources.yaml").read_text(encoding="utf-8"))
+        expected = tuple({"id": k, "repository": v["repo"], "ref": v["ref"]}
+                         for k, v in conf["repositories"].items())
+        self.assertEqual(h.UPSTREAMS, expected)
+
+    def test_inspect_upstream_validates_repo_metadata_and_future_commit(self):
+        spec = h.UPSTREAMS[0]
+        repo = spec["repository"]
+        good_meta = {"full_name": repo, "archived": False}
+        good_commit = {"sha": A, "commit": {"committer": {"date": h.stamp(NOW-timedelta(hours=2))}}}
+        with patch.object(h, "read_api", side_effect=[good_meta, good_commit]):
+            info = h.inspect_upstream(spec, NOW)
+        self.assertEqual(info["archived"], False)
+        self.assertEqual(info["commit"], A)
+        for bad_meta, bad_commit in (
+            ({"full_name": "other/repo", "archived": False}, good_commit),
+            ({"full_name": repo, "archived": "no"}, good_commit),
+            (good_meta, {"sha": "bad", "commit": {"committer": {"date": h.stamp(NOW)}}}),
+            (good_meta, {"sha": A, "commit": {"committer": {"date": h.stamp(NOW+timedelta(seconds=1))}}}),
+        ):
+            with patch.object(h, "read_api", side_effect=[bad_meta, bad_commit]), self.assertRaises(ValueError):
+                h.inspect_upstream(spec, NOW)
 
 
 class HistoryTests(unittest.TestCase):
@@ -303,6 +353,26 @@ class NotificationTests(unittest.TestCase):
              patch.object(h, "identity", side_effect=release_health.identity), patch.object(h, "issue_api") as api, self.assertRaises(ValueError):
             h.notify(self.stale(), NOW)
         api.assert_not_called()
+
+    def test_notify_labels_deduplicates_and_recovers_upstream_alerts(self):
+        ups = upstream_observations()
+        repo = h.UPSTREAM_REPOSITORIES[0]
+        ups[repo]["last_commit_at"] = h.stamp(NOW-timedelta(days=31))
+        stale_rep = report(upstreams=ups)
+        opened = []
+        def api(path, payload, method):
+            opened.append((path, payload, method))
+            return {**payload, "state": payload.get("state", "open"), "number": 9}
+        with patch.object(h, "health_issues", return_value=[]), patch.object(h, "issue_api", side_effect=api):
+            self.assertEqual(h.notify(stale_rep, NOW)["status"], "opened")
+        self.assertIn(f"{repo}：上游规则仓库超过 30 天未更新，请评估替换上游", opened[0][1]["body"])
+        with patch.object(h, "health_issues", return_value=[{"number": 9, "body": opened[0][1]["body"]}]), \
+             patch.object(h, "issue_api") as noop:
+            self.assertEqual(h.notify(stale_rep, NOW+timedelta(minutes=5))["status"], "deduplicated")
+        noop.assert_not_called()
+        with patch.object(h, "health_issues", return_value=[{"number": 9, "body": opened[0][1]["body"]}]), \
+             patch.object(h, "issue_api", return_value={"state": "closed"}):
+            self.assertEqual(h.notify(report(), NOW)["status"], "recovered")
 
 
 class WorkflowTests(unittest.TestCase):
