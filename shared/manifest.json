@@ -2,7 +2,7 @@
   "bundle_sha256": "e1d959b28e4bf0a9e7c138c73a7785619ddc3de2f34148aa5f609801705c9656",
   "provenance_sha256": "f8d2d27af9b322f7f91818560197ba2326af08cc09eda9dd1f04671358624c4a",
   "schema_version": 1,
-  "shared_version": "fafe472309822d785fdcaf53dbd05470c1533778a670b0e3bc5fd6a72b684d48",
+  "shared_version": "9ada566c6f1985e3fa2ccfe2a0cbebf5ade66e12fad17bbee43b245dac2b1291",
   "source_files_sha256": {
     "shared/README.md": "81f32598da091f16cb6c50dd4814b088f211cb558fe5ccb895959cf13f512515",
     "shared/__init__.py": "72d5697377f9b7450ac2fea5bdcdb23d3e38afff30e14470b8c403ccf5496540",
@@ -26,11 +26,11 @@
       "repo": "MetaCubeX/meta-rules-dat"
     },
     "v2fly": {
-      "commit": "6b562c47662274fd1c274e0ff6add469d31e3d14",
+      "commit": "5d526cdba0b04c91c4324bf258c25025ac2dbae7",
       "license": "MIT",
       "ref": "master",
       "repo": "v2fly/domain-list-community",
-      "tarball_sha256": "8d848d0239e3a9b392b4a79a2052e1f9382d13331ca473c7a97124a8bb73bae3"
+      "tarball_sha256": "01fb066c70cc88846cdd848acaea490ab79c921e71f49e90a802ae521351168c"
     }
   }
 }

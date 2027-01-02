@@ -6,7 +6,7 @@
     },
     "licenses/v2fly.txt": {
       "sha256": "b9d84a22870d3f21c91a4c6e410c9cc51d00902f5233ad0c84011479244bf7d2",
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/6b562c47662274fd1c274e0ff6add469d31e3d14/LICENSE"
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/5d526cdba0b04c91c4324bf258c25025ac2dbae7/LICENSE"
     },
     "snapshots/sources/proxy.txt": {
       "sha256": "1305d43f9b9d7250eae059c19bc72835ea0486056182f8c256e03b7ea2cf5180",
@@ -22,7 +22,7 @@
     },
     "snapshots/v2fly/data.json": {
       "sha256": "67af6968efd08e9ef529c010ce69168e042ccd036de39974f3bb6b748b1b68e1",
-      "url": "https://codeload.github.com/v2fly/domain-list-community/tar.gz/6b562c47662274fd1c274e0ff6add469d31e3d14"
+      "url": "https://codeload.github.com/v2fly/domain-list-community/tar.gz/5d526cdba0b04c91c4324bf258c25025ac2dbae7"
     }
   },
   "repositories": {
@@ -35,11 +35,11 @@
       "repo": "MetaCubeX/meta-rules-dat"
     },
     "v2fly": {
-      "commit": "6b562c47662274fd1c274e0ff6add469d31e3d14",
+      "commit": "5d526cdba0b04c91c4324bf258c25025ac2dbae7",
       "license": "MIT",
       "ref": "master",
       "repo": "v2fly/domain-list-community",
-      "tarball_sha256": "8d848d0239e3a9b392b4a79a2052e1f9382d13331ca473c7a97124a8bb73bae3"
+      "tarball_sha256": "01fb066c70cc88846cdd848acaea490ab79c921e71f49e90a802ae521351168c"
     }
   },
   "schema_version": 3
